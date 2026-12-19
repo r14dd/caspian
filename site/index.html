@@ -1,0 +1,3575 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta id="theme-color-meta" name="theme-color" content="#050505">
+<script>
+/* Before first paint, as on riad.cc: the saved theme (the same key, the same values; blocked storage reads as dark) and the accent for the hour in Baku. */
+(function () {
+  var root = document.documentElement, saved = null;
+  try { saved = localStorage.getItem('portfolio-theme'); } catch (e) { /* storage blocked */ }
+  if (saved === 'light') {
+    root.classList.add('light');
+    document.getElementById('theme-color-meta').setAttribute('content', '#ffffff');
+  }
+  // the sun over Baku picks the period: night once it is 6 degrees below the horizon, morning until solar noon, evening under 10 degrees, afternoon between (riad.cc src/lib/sun.ts)
+  function bakuPeriod(now) {
+    var rad = Math.PI / 180, lat = 40.41 * rad, d = now.getTime() / 864e5 - 10957.5;
+    var g = (357.529 + 0.98560028 * d) * rad;
+    var l = (280.459 + 0.98564736 * d + 1.915 * Math.sin(g) + 0.02 * Math.sin(2 * g)) * rad;
+    var e = (23.439 - 3.6e-7 * d) * rad;
+    var ra = Math.atan2(Math.cos(e) * Math.sin(l), Math.cos(l)) / rad;
+    var dec = Math.asin(Math.sin(e) * Math.sin(l));
+    var ha = ((((280.46061837 + 360.98564736629 * d + 49.87 - ra) % 360) + 540) % 360) - 180;
+    var alt = Math.asin(Math.sin(lat) * Math.sin(dec) + Math.cos(lat) * Math.cos(dec) * Math.cos(ha * rad)) / rad;
+    if (alt < -6) return 'night';
+    if (ha < 0) return 'morning';
+    return alt >= 10 ? 'afternoon' : 'evening';
+  }
+  try { root.dataset.period = bakuPeriod(new Date()); } catch (e) { /* the default accent stands */ }
+})();
+</script>
+<title>The Caspian Sea retreating from Azerbaijan's coast, 1990–2026</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preload" href="fonts/Manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/CormorantGaramond-600-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/JetBrainsMono-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  /* Latin and Latin Extended only (English, Azerbaijani). Manrope and JetBrains Mono are variable files, one per range for every weight.
+     Manrope has no capital schwa (U+018F): one glyph from Schibsted Grotesk stands in for it at every weight, and the uppercase labels are
+     all set in JetBrains Mono, which has its own. The two symbols files hold the few arrows and math signs the page shows; the double arrow
+     and the logical or (U+21D4, U+2228), which Manrope lacks, come from Noto Sans Math. The statistics formulas use the reader's math font. */
+  @font-face {
+    font-family: "Cormorant Garamond";
+    src: url("fonts/CormorantGaramond-600-latin-ext.woff2") format("woff2");
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+    unicode-range:
+      U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329,
+      U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F,
+      U+A720-A7FF;
+  }
+  @font-face {
+    font-family: "Cormorant Garamond";
+    src: url("fonts/CormorantGaramond-600-latin.woff2") format("woff2");
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+    unicode-range:
+      U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
+      U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  }
+  @font-face {
+    font-family: "Manrope";
+    src: url("fonts/Manrope-latin-ext.woff2") format("woff2");
+    font-weight: 200 800;
+    font-style: normal;
+    font-display: swap;
+    unicode-range:
+      U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329,
+      U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F,
+      U+A720-A7FF;
+  }
+  @font-face {
+    font-family: "Manrope";
+    src: url("fonts/Manrope-latin.woff2") format("woff2");
+    font-weight: 200 800;
+    font-style: normal;
+    font-display: swap;
+    unicode-range:
+      U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
+      U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  }
+  @font-face {
+    font-family: "JetBrains Mono";
+    src: url("fonts/JetBrainsMono-latin-ext.woff2") format("woff2");
+    font-weight: 400 800;
+    font-style: normal;
+    font-display: swap;
+    unicode-range:
+      U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329,
+      U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F,
+      U+A720-A7FF;
+  }
+  @font-face {
+    font-family: "Manrope";
+    src: url("fonts/Manrope-symbols.woff2") format("woff2");
+    font-weight: 200 800;
+    font-style: normal;
+    font-display: swap;
+    unicode-range: U+03C1, U+2190, U+2192, U+2211, U+2248, U+2264;   /* ρ ← → ∑ ≈ ≤, which the Latin files lack */
+  }
+  @font-face {
+    font-family: "Manrope";
+    src: url("fonts/Manrope-schwa.woff2") format("woff2");
+    font-weight: 200 800;   /* the same range as the other Manrope faces, or the browser treats this as a separate face and never falls through to it */
+    font-style: normal;
+    font-display: swap;
+    unicode-range: U+018F;   /* Ə, from Schibsted Grotesk (variable; its lightest is 400), which Manrope lacks */
+  }
+  @font-face {
+    font-family: "Manrope";
+    src: url("fonts/Manrope-math.woff2") format("woff2");
+    font-weight: 200 800;
+    font-style: normal;
+    font-display: swap;
+    unicode-range: U+21D4, U+2228;   /* ⇔ ∨, from Noto Sans Math (one weight, regular), for the "Finding water" formulas */
+  }
+  @font-face {
+    font-family: "JetBrains Mono";
+    src: url("fonts/JetBrainsMono-symbols.woff2") format("woff2");
+    font-weight: 400 800;
+    font-style: normal;
+    font-display: swap;
+    unicode-range: U+03C1, U+2190, U+2192, U+2208, U+2211, U+2228, U+2248, U+2264;   /* ρ ← → ∈ ∑ ∨ ≈ ≤ */
+  }
+  @font-face {
+    font-family: "JetBrains Mono";
+    src: url("fonts/JetBrainsMono-latin.woff2") format("woff2");
+    font-weight: 400 800;
+    font-style: normal;
+    font-display: swap;
+    unicode-range:
+      U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
+      U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  }
+  /* Colour tokens: riad.cc's, value for value (src/styles/base.css). Dark is the default; html.light is the other mode. The pre-paint script in
+     <head> sets html.light from the visitor's saved choice and stamps data-period. Nothing outside this block names a chrome colour. */
+  :root {
+    --bg: #050505;
+    --bg-rgb: 5, 5, 5;
+    --text: #eeeeee;
+    --text-soft: #a1a1a1;
+    --muted: #888888;
+    --accent: #c9a55a;
+    --accent-rgb: 201, 165, 90;
+    --border: rgba(255, 255, 255, 0.06);
+    --surface: rgba(5, 5, 5, 0.6);
+    --surface-solid: rgba(5, 5, 5, 0.75);
+    --surface-panel: rgba(12, 12, 12, 0.9);
+    --overlay: rgba(255, 255, 255, 0.06);
+    --overlay-strong: rgba(255, 255, 255, 0.1);
+    --shadow: rgba(0, 0, 0, 0.4);
+    --selection: rgba(var(--accent-rgb), 0.2);
+    --marker: rgba(var(--accent-rgb), 0.45);
+    --ease-spring: cubic-bezier(0.16, 1, 0.3, 1);
+    --ease-out: cubic-bezier(0.33, 1, 0.68, 1);
+    --text-xs: 0.75rem;
+    --text-sm: 0.82rem;
+    --text-base: 1rem;
+    --text-md: 1.1rem;
+    --text-lg: 1.25rem;
+    --text-xl: 1.55rem;
+    --radius-sm: 4px;
+    --radius-md: 10px;
+    --radius-lg: 14px;
+    --radius-full: 999px;
+    --accent-hover: rgba(var(--accent-rgb), 0.45);
+    --accent-muted: rgba(var(--accent-rgb), 0.25);
+    --accent-subtle: rgba(var(--accent-rgb), 0.12);
+    color-scheme: dark;
+  }
+  /* Time-aware accent: only the accent changes with the hour in Baku. Afternoon is the default palette and needs no rule. */
+  :root[data-period='night'] { --accent: #8ca0d2; --accent-rgb: 140, 160, 210; }
+  :root[data-period='morning'] { --accent: #d2aa5a; --accent-rgb: 210, 170, 90; }
+  :root[data-period='evening'] { --accent: #d28c50; --accent-rgb: 210, 140, 80; }
+  html.light[data-period='night'] { --accent: #5a6ea0; --accent-rgb: 90, 110, 160; }
+  html.light[data-period='morning'] { --accent: #8a7030; --accent-rgb: 138, 112, 48; }
+  html.light[data-period='evening'] { --accent: #925c2e; --accent-rgb: 146, 92, 46; }
+  html.light {
+    --bg: #ffffff;
+    --bg-rgb: 255, 255, 255;
+    --text: #1c1917;
+    --text-soft: #3b3835;
+    --muted: #6b6560;
+    --accent: #876c30;
+    --accent-rgb: 135, 108, 48;
+    --border: rgba(0, 0, 0, 0.06);
+    --surface: rgba(255, 255, 255, 0.7);
+    --surface-solid: rgba(255, 255, 255, 0.85);
+    --surface-panel: rgba(255, 255, 255, 0.95);
+    --overlay: rgba(0, 0, 0, 0.04);
+    --overlay-strong: rgba(0, 0, 0, 0.08);
+    --shadow: rgba(0, 0, 0, 0.1);
+    --selection: rgba(var(--accent-rgb), 0.25);
+    --marker: rgba(var(--accent-rgb), 0.6);
+    color-scheme: light;
+  }
+  html.light { --bar-base: #8d8a84; }   /* the grey comparison bars, 3:1 on white */
+  @media print {
+    :root, :root[data-period], html.light { --bg: #ffffff; --text: #111111; --text-soft: #333333; --muted: #555555; --accent: #876c30; }
+  }
+  :root {
+    --font: "Manrope", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;   /* small labels and figures; the only face that is uppercased */
+    --serif: "Cormorant Garamond", Georgia, serif;   /* the h1 only, as on riad.cc */
+    /* this page's names, as aliases of the tokens above */
+    --ink: var(--text);
+    --mute: var(--muted);
+    --rule: var(--border);                 /* hairlines */
+    --frame: var(--border);                /* the page's hairline, kept by the map plate whose own --rule is paper */
+    --edge: var(--overlay-strong);         /* control outline */
+    --wash: var(--overlay);                /* hover fill */
+    --grid: var(--overlay-strong);         /* chart grid lines */
+    --axis: color-mix(in srgb, var(--muted) 75%, transparent);   /* chart baselines */
+    --r-sm: var(--radius-sm);
+    --r-card: var(--radius-md);
+    --r-pill: var(--radius-full);
+    /* data colours: the same in both modes, and each keeps its meaning */
+    --water: #3b6fb6;
+    --land: #e9e6df;
+    --seabed: #c8553d;
+    --uncovered: #e3a04f;
+    --shore: #ffe14d;
+    --bar-base: #b4b2ac;
+    /* the map plate: printed paper set into the page. Never redefined by html.light, so the pictures read the same in both modes. */
+    --plate-bg: #ffffff;
+    --plate-bg-rgb: 255, 255, 255;
+    --plate-ink: #111111;
+    --plate-ink-rgb: 17, 17, 17;
+    --plate-text: #1c1917;
+    --plate-soft: #3b3835;
+    --plate-mute: #6b6560;
+    --plate-rule: rgba(0, 0, 0, 0.07);
+    --plate-edge: rgba(28, 25, 23, 0.22);
+    --plate-wash: rgba(0, 0, 0, 0.04);
+    --plate-land-edge: #cfccc4;
+    --panel: 340px;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  html { background: var(--bg); font-synthesis: none; }   /* no faux bold or italic where a face has no such weight */
+  body {
+    background-color: var(--bg);
+    color: var(--text-soft);
+    font: 14px/1.45 var(--font);
+  }
+  ::selection { background: var(--selection); color: var(--text); }
+  button { font: inherit; color: inherit; }
+  [hidden] { display: none !important; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  html.light :focus-visible { box-shadow: 0 0 0 4px rgba(var(--accent-rgb), 0.25); }
+  /* the theme crossfade riad.cc runs for one toggle: ground lands a little before the text; the script adds the class for one change only */
+  html.theme-morphing, html.theme-morphing body, html.theme-morphing body *, html.theme-morphing body *::before, html.theme-morphing body *::after {
+    transition:
+      background-color var(--tint-ground-ms, 150ms) var(--ease-out),
+      border-color var(--tint-ms, 240ms) var(--ease-out),
+      color var(--tint-ms, 240ms) var(--ease-out),
+      fill var(--tint-ms, 240ms) var(--ease-out),
+      stroke var(--tint-ms, 240ms) var(--ease-out),
+      box-shadow var(--tint-ms, 240ms) var(--ease-out),
+      outline-color var(--tint-ms, 240ms) var(--ease-out) !important;
+  }
+
+  .app {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto minmax(0, 1fr) auto auto auto;
+    gap: 12px;
+    max-width: 1760px;
+    margin: 0 auto;
+    padding: 12px 24px 24px;
+  }
+
+  .head { display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: 6px 16px; }
+  /* the frame: a way back to the author's site and a line saying what this is, above the title */
+  .frame-top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 16px; min-width: 0; }
+  .frame-back { display: inline-flex; align-items: center; gap: 6px; font: 400 13px/1.25 var(--font); color: var(--mute); text-decoration: none; white-space: nowrap; transition: color 0.2s; }
+  .frame-back svg { flex: none; width: 12px; height: 12px; }
+  .frame-back:hover { color: var(--accent); }
+  .frame-eyebrow { font: 400 var(--text-xs)/1.25 var(--mono); letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); }
+  .frame-eyebrow .unit { text-transform: none; }   /* "60 m" stays a unit */
+  .frame-short { display: none; }
+  h1 {
+    margin: 0; font-family: var(--serif); font-size: 23px; line-height: 1.15; font-weight: 600; letter-spacing: -0.01em; color: var(--ink);
+    font-variant-numeric: lining-nums;   /* years and units in the title read as figures, not old-style text */
+    text-wrap: balance;
+  }
+  @media (min-width: 700px) {
+    h1 { font-size: clamp(26px, 2.5vw, 40px); }
+    html[lang="az"] h1 { font-size: clamp(22px, 2.05vw, 32px); }   /* the Azerbaijani title is a third longer */
+  }
+  .tabs { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+  .tab {
+    background: none;
+    border: 0;
+    border-bottom: 2px solid transparent;
+    padding: 4px 0;
+    color: var(--mute);
+    font: 400 var(--text-xs)/1.5 var(--mono);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: color 0.2s;
+  }
+  .tab:hover { color: var(--ink); }
+  .tab[aria-pressed="true"] { color: var(--ink); border-bottom-color: var(--ink); font-weight: 500; }
+  .status { color: var(--mute); font: 400 var(--text-xs)/1.45 var(--mono); letter-spacing: 0.01em; }
+  .status:empty { display: none; }
+  .head h1 { flex: 1 1 auto; min-width: 0; }
+  .head .seg { flex: none; }
+  /* the two round controls of riad.cc (navigation.css): fixed at the top right, the theme toggle and the language switch as one group */
+  .head-links { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 20px; }
+  .lang-switcher { position: fixed; top: 1.5rem; right: 1.5rem; z-index: 200; display: flex; align-items: center; gap: 0.5rem; }
+  .theme-toggle {
+    width: 44px; height: 44px; border-radius: 50%; padding: 0;
+    border: 1px solid var(--accent-subtle); background: var(--surface); color: var(--accent);
+    -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+    font-size: 1.05rem; display: flex; align-items: center; justify-content: center; cursor: pointer;
+    transition: box-shadow 0.25s var(--ease-out), border-color 0.25s var(--ease-out), transform 0.15s var(--ease-spring);
+  }
+  .theme-toggle:hover, .head #lang-seg:hover, .head #mode-seg button:hover { border-color: rgba(var(--accent-rgb), 0.3); box-shadow: 0 0 18px rgba(var(--accent-rgb), 0.15); }
+  .theme-toggle:active { transform: scale(0.92); }
+  .head #lang-seg {
+    align-items: center; gap: 2px; padding: 3px; min-height: 44px; border: 1px solid var(--accent-subtle); border-radius: var(--r-pill); background: var(--surface);
+    -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+    transition: box-shadow 0.25s var(--ease-out), border-color 0.25s var(--ease-out);
+  }
+  .head #lang-seg button { min-height: 36px; border-color: transparent; background: transparent; }
+  .head #lang-seg button:hover { border-color: transparent; background: var(--wash); box-shadow: none; }
+  .head #lang-seg button:active { transform: scale(0.95); }
+  .head #lang-seg button[aria-pressed="true"], .head #lang-seg button[aria-pressed="true"]:hover { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+  .to-lab {
+    flex: none; font: 400 var(--text-xs)/1.4 var(--mono); letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--accent); text-decoration: none; border-bottom: 1px solid transparent; transition: border-color 0.2s;
+  }
+  .to-lab:hover { border-bottom-color: var(--accent); }
+  .panel > .tabs { margin-bottom: 10px; }
+  /* pills with a hairline edge; the pressed one is filled ink */
+  .seg { display: inline-flex; gap: 6px; }
+  .opts .seg { flex-wrap: wrap; }   /* a narrow column puts the last view on a second row; a label never breaks */
+  .seg button {
+    background: var(--surface); border: 1px solid var(--edge); border-radius: var(--r-pill); padding: 4px 12px;
+    color: var(--mute); font-weight: 500; cursor: pointer; font-size: var(--text-sm); white-space: nowrap;
+    transition: background-color 0.2s, color 0.2s, border-color 0.2s var(--ease-out), box-shadow 0.2s var(--ease-out), transform 0.15s var(--ease-spring);
+  }
+  .seg button:hover { background: var(--wash); color: var(--ink); border-color: rgba(var(--accent-rgb), 0.5); box-shadow: 0 0 14px rgba(var(--accent-rgb), 0.2); }
+  .seg button:active { transform: scale(0.97); }
+  .seg button[aria-pressed="true"], .seg button[aria-pressed="true"]:hover { background: var(--ink); border-color: var(--ink); color: var(--bg); font-weight: 600; }
+  .head .seg button { border-color: var(--accent-subtle); color: var(--accent); }
+  .head .seg button:hover { background: transparent; }
+  .head .seg button[aria-pressed="true"], .head .seg button[aria-pressed="true"]:hover { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+
+  .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
+  .year { min-width: 3.3em; margin: 0; font-size: 56px; line-height: 1; font-weight: 700; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .year.range { min-width: 5.35em; }   /* room for "1995–2026", so the slider does not move under the pointer */
+  .year.prop { font-variant-numeric: normal; }   /* the drop label has a decimal point, which tabular figures spread out */
+  .play {
+    width: 76px;
+    padding: 7px 0;
+    background: var(--surface);
+    color: var(--ink);
+    border: 1px solid var(--edge);
+    border-radius: var(--r-pill);
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s, border-color 0.2s var(--ease-out), box-shadow 0.2s var(--ease-out), transform 0.15s var(--ease-spring);
+  }
+  .play:hover { background: var(--wash); border-color: rgba(var(--accent-rgb), 0.5); box-shadow: 0 0 14px rgba(var(--accent-rgb), 0.2); }
+  .play:active { transform: scale(0.97); }
+  .scrub { flex: 1 1 100%; min-width: 0; }   /* its own line, so a longer year label never moves the slider */
+  @media (min-width: 820px) { .panel > .controls { margin-bottom: 14px; gap: 8px 20px; } }
+  @media (min-width: 820px) { .panel .year { font-size: min(40px, 11.5cqw); } }   /* a narrow rail still holds "1995–2026" and Play on one line */
+  .scrub input { display: block; width: 100%; margin: 0; accent-color: var(--ink); }
+  .scrub input.dim { opacity: 0.45; }
+  /* past mode: the slider's track is the exposed-seabed series itself, filled up to the year shown */
+  .scrub { position: relative; }
+  .scrub #strip { display: none; position: absolute; left: 0; top: 0; width: 100%; height: 44px; pointer-events: none; }
+  .scrub.spark #strip { display: block; }
+  .scrub.spark input { position: relative; -webkit-appearance: none; appearance: none; height: 44px; background: transparent; cursor: ew-resize; }
+  .scrub.spark input::-webkit-slider-runnable-track { height: 44px; background: transparent; }
+  .scrub.spark input::-webkit-slider-thumb { -webkit-appearance: none; width: 3px; height: 44px; border: 0; border-radius: 0; background: var(--ink); }
+  .scrub.spark input::-moz-range-track { height: 44px; background: transparent; }
+  .scrub.spark input::-moz-range-thumb { width: 3px; height: 44px; border: 0; border-radius: 0; background: var(--ink); }
+  .scrub .ends { display: flex; justify-content: space-between; color: var(--mute); font: 400 12.5px/1.45 var(--mono); letter-spacing: 0.01em; font-variant-numeric: tabular-nums; }
+
+  .content { display: flex; justify-content: flex-start; gap: 28px; min-height: 0; }
+  .map { flex: none; align-self: flex-start; }
+  /* the plate: paper and ink that do not change with the mode, framed by the page's hairline. Each child gets the paper's own values
+     under the page's names, so every rule below keeps reading var(--ink), var(--mute), var(--rule) and gets paper. */
+  .stage { position: relative; border-radius: var(--radius-md); overflow: clip; }
+  .stage > * {
+    --bg: var(--plate-bg); --bg-rgb: var(--plate-bg-rgb); --text: var(--plate-text); --text-soft: var(--plate-soft); --muted: var(--plate-mute);
+    --border: var(--plate-rule); --ink: var(--plate-text); --mute: var(--plate-mute); --rule: var(--plate-rule); --edge: var(--plate-edge); --wash: var(--plate-wash);
+    --surface: var(--plate-bg); --surface-solid: var(--plate-bg); --surface-panel: var(--plate-bg);
+    --overlay: var(--plate-wash); --overlay-strong: var(--plate-rule); --shadow: rgba(0, 0, 0, 0.1);
+    --accent: var(--plate-ink); --accent-rgb: var(--plate-ink-rgb);   /* the accent is for the page's frame, never inside the map */
+    color-scheme: light;
+  }
+  .stage :focus-visible { outline-color: var(--plate-ink); box-shadow: none; }
+  #canvas { display: block; background: var(--plate-bg); border: 1px solid var(--frame); border-radius: var(--radius-md); }
+  .layer { position: absolute; left: 1px; top: 1px; overflow: hidden; pointer-events: none; }
+  div.layer { right: 1px; bottom: 1px; }
+  .stage[data-kind="map"] .pic, .stage[data-kind="future"] .pic, .stage[data-kind="test"] .pic { visibility: hidden; }
+  .stage[data-kind="photo"] #rcv { visibility: hidden; }
+  .stage[data-kind="rings"] #ocv { visibility: hidden; }
+  .stage.loading #canvas, .stage.loading .pic { opacity: 0.6; }
+  .note {
+    position: absolute;
+    left: 6px;
+    bottom: 6px;
+    max-width: calc(100% - 12px);
+    padding: 0 5px;
+    background: rgba(var(--plate-bg-rgb), 0.88);
+    border-radius: var(--r-sm);
+    color: var(--mute);
+    font-size: 12.5px;
+    line-height: 18px;
+    pointer-events: none;
+  }
+  .note:empty { display: none; }
+  /* islands the tracker found: corner brackets and a tag, the way a detector marks its finds */
+  .box { position: absolute; background: linear-gradient(var(--plate-ink),var(--plate-ink)) left top / 10px 2px no-repeat, linear-gradient(var(--plate-ink),var(--plate-ink)) left top / 2px 10px no-repeat, linear-gradient(var(--plate-ink),var(--plate-ink)) right top / 10px 2px no-repeat, linear-gradient(var(--plate-ink),var(--plate-ink)) right top / 2px 10px no-repeat, linear-gradient(var(--plate-ink),var(--plate-ink)) left bottom / 10px 2px no-repeat, linear-gradient(var(--plate-ink),var(--plate-ink)) left bottom / 2px 10px no-repeat, linear-gradient(var(--plate-ink),var(--plate-ink)) right bottom / 10px 2px no-repeat, linear-gradient(var(--plate-ink),var(--plate-ink)) right bottom / 2px 10px no-repeat; filter: drop-shadow(0 0 1px var(--plate-bg)); pointer-events: auto; cursor: pointer; }
+  .box.born { animation: snap .24s cubic-bezier(.2,.8,.2,1); }
+  @keyframes snap { from { transform: scale(1.6); opacity: 0; } }
+  @keyframes flash { from { opacity: 1; } to { opacity: 0; } }
+  #xcv { visibility: hidden; }   /* the outgoing year, faded out on top of the new one */
+  /* place names on the picture: a dot, a leader and the name, all ink with a white halo; none of it takes the pointer */
+  #names { z-index: 1; pointer-events: none; }
+  #names .nm-lines { position: absolute; left: 0; top: 0; width: 100%; height: 100%; overflow: visible; }
+  #names .nm-d { position: absolute; width: 4px; height: 4px; border-radius: 50%; background: var(--plate-ink); box-shadow: 0 0 0 1px var(--plate-bg); }
+  #names .nm-t { position: absolute; left: 0; top: 0; white-space: nowrap; font-size: 12.5px; line-height: 15px; font-weight: 600; letter-spacing: 0; color: var(--plate-ink); text-shadow: 2px 0 var(--plate-bg), -2px 0 var(--plate-bg), 0 2px var(--plate-bg), 0 -2px var(--plate-bg), 1.73px 1px var(--plate-bg), -1.73px 1px var(--plate-bg), 1.73px -1px var(--plate-bg), -1.73px -1px var(--plate-bg), 1px 1.73px var(--plate-bg), -1px 1.73px var(--plate-bg), 1px -1.73px var(--plate-bg), -1px -1.73px var(--plate-bg), 1px 1px var(--plate-bg), -1px 1px var(--plate-bg), 1px -1px var(--plate-bg), -1px -1px var(--plate-bg); }
+  #names .nm-t.hot { font-weight: 800; }
+  #fcv { opacity: 0; image-rendering: pixelated; }
+  #fcv.go { animation: flash .36s ease-out; }
+  @media (prefers-reduced-motion: reduce) { .box.born, #fcv.go { animation: none; } }
+  /* opening sequence: the class is on <html> for the first second only, so a block that is shown later does not replay it */
+  @keyframes rise { from { opacity: 0; transform: translateY(12px); } }
+  .intro .stage, .intro .controls, .intro .panel > :not(.opts), .intro .opts > * { animation: rise 240ms ease-out backwards; animation-delay: var(--d, 0ms); }
+  @media (prefers-reduced-motion: reduce) { .intro .stage, .intro .controls, .intro .panel > :not(.opts), .intro .opts > * { animation: none; } }
+  .box:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
+  .pill {
+    position: absolute;
+    padding: 0 5px;
+    background: var(--plate-ink);
+    border-radius: var(--r-sm);
+    color: var(--plate-bg);
+    font: 400 var(--text-xs)/16px var(--mono);
+    letter-spacing: 0.01em;
+    white-space: nowrap;
+  }
+  .panel { flex: 1 1 var(--panel); container: rail / inline-size; min-width: 0; min-height: 0; }
+
+  .opts { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; margin-bottom: 8px; font-size: 13px; color: var(--mute); }
+  .opts:not(:has(> :not([hidden]))) { display: none; }
+
+  .numbers { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; margin-bottom: 12px; }
+  #n-land { min-width: 0; }
+  .num .pm { display: inline-block; margin-left: 0.4em; color: var(--mute); font-size: 22px; font-weight: 400; white-space: nowrap; }
+  .num .label { display: flex; align-items: flex-start; gap: 6px; color: var(--mute); font: 400 12px/1.5 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; }
+  .num .label .swatch { flex: none; margin-top: 2px; }
+  .num { position: relative; container-type: inline-size; }
+  /* while a figure counts to its new value the real text (already final) is hidden and a copy counts over it; the DOM never holds an in-between number */
+  .num.tw .value { color: transparent !important; }
+  .num .ov { position: absolute; left: 0; font-size: min(48px, 20.7cqw); line-height: 1.1; font-weight: 700; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; white-space: nowrap; pointer-events: none; }
+  #n-land .ov { color: var(--seabed); }
+  #n-land .ov.grey { color: var(--mute); }
+  #n-land .ov.dark { color: var(--ink); }
+  #n-level .ov { color: var(--water); }
+  /* 48px where the column allows; "≈ 640 km²" is 4.65 em wide, so 20.7cqw keeps it on one line in any column */
+  .num .value { font-size: 48px; font-size: min(48px, 20.7cqw); line-height: 1.1; font-weight: 700; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .num .value .rel { display: block; font-size: 14px; font-weight: 400; line-height: 1.3; letter-spacing: 0; white-space: normal; color: var(--mute); }
+  .num .value.none { color: var(--mute); font-size: 22px; font-weight: 400; line-height: 1.5; letter-spacing: 0; }
+  .num .sub { margin-top: 2px; color: var(--mute); font-size: 13px; line-height: 1.35; }
+  #n-land .value { color: var(--seabed); }
+  #n-land .value.grey { color: var(--mute); }
+  #n-land .value.dark { color: var(--ink); }
+  #n-level .value { color: var(--water); }
+  #n-land .value.none, #n-level .value.none { color: var(--mute); }
+  #n-level .value, #n-level .ov { font-size: min(40px, 20.7cqw); }
+  #n-level .value.none { font-size: 22px; }
+  #n-land .value { display: inline-block; vertical-align: baseline; }
+  #n-land .value, #n-land .ov { font-size: min(80px, 20.7cqw); line-height: 1.05; letter-spacing: -0.035em; }
+  #n-land .value.none { font-size: 28px; line-height: 1.5; letter-spacing: 0; }
+  .line { margin: 0 0 12px; color: var(--mute); font-size: 13px; }
+  .caveat { margin: 0 0 12px; color: var(--mute); font-size: 12.5px; }
+  .lede { margin: 0 0 8px; color: var(--text-soft); font-size: 14px; }
+
+  .legend { margin: 0 0 8px; font-size: 14px; color: var(--mute); }
+  .legend ul { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 0; padding: 0; list-style: none; }
+  .legend li { display: flex; align-items: center; gap: 6px; }
+  .swatch { width: 14px; height: 14px; border: 1px solid var(--overlay-strong); }
+  .swatch.line { width: 20px; height: 0; border: 0; border-top: 3px solid; }
+  /* the layer toggles: the swatch is the checkbox, filled with the layer's colour when on, an outline of it when off */
+  .legend .tg:has(> li:not([hidden])) + #legend-rows { margin-top: 4px; }
+  .legend .tg:not(:has(> li:not([hidden]))) { display: none; }
+  .legend .tg label { display: flex; align-items: center; gap: 6px; cursor: pointer; }
+  #o-shore { --c: var(--shore); }
+  #o-new, #o-code { --c: var(--text-soft); }
+  input.swatch { appearance: none; -webkit-appearance: none; flex: none; width: 16px; height: 16px; margin: 0; border: 1px solid var(--muted); border-radius: var(--r-sm); background: transparent; cursor: pointer; }
+  input.swatch:checked { background: var(--c); border-color: var(--c); }
+  @media (forced-colors: active) {
+    input.swatch, input.swatch:checked { appearance: auto; -webkit-appearance: auto; background: revert; border: revert; border-radius: 0; }
+  }
+  .ramp-title { margin-bottom: 4px; }
+  .ramp-bar { display: flex; height: 12px; border: 1px solid var(--overlay-strong); }
+  .ramp-bar span { flex: 1 1 0; }
+  .ramp-ticks { position: relative; height: 18px; }
+  .ramp-ticks span { position: absolute; top: 2px; font: 400 12px/14px var(--mono); letter-spacing: 0.01em; font-variant-numeric: tabular-nums; transform: translateX(-50%); }
+  .ramp-ticks span:first-child { transform: none; }
+  .ramp-ticks span:last-child { transform: translateX(-100%); }
+  .ramp-note { margin-top: 2px; font-size: 12.5px; }
+
+  .chart-title { margin: 0 0 4px; font-size: 14px; font-weight: 600; color: var(--ink); }
+  .chart { position: relative; margin-bottom: 4px; }
+  .chart svg { display: block; width: 100%; cursor: pointer; touch-action: pan-y; }
+  .chart .grid line { stroke: var(--grid); stroke-width: 1; }
+  .chart .axis line { stroke: var(--axis); stroke-width: 1; }
+  .chart .halo { stroke: var(--bg); }
+  .chart .dot { fill: var(--bg); }
+  .chart text { fill: var(--mute); font: 400 12px/1.45 var(--mono); letter-spacing: 0.01em; }
+  .chart .band { stroke: none; fill-opacity: 0.2; }
+  .chart .series { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+  .chart .mark line, .chart .hover line { stroke: var(--text-soft); stroke-width: 1; }
+  .chart .hover line { stroke: var(--muted); }
+  #c-test .base { fill: var(--bar-base); }
+  .tip {
+    position: absolute;
+    top: 0;
+    padding: 2px 6px;
+    background: var(--surface-panel);
+    color: var(--text);
+    border: 1px solid var(--edge);
+    border-radius: var(--r-sm);
+    font: 400 var(--text-xs)/1.45 var(--mono);
+    letter-spacing: 0.01em;
+    white-space: nowrap;
+    pointer-events: none;
+  }
+  .tip.multi { white-space: pre; z-index: 2; }
+  /* code view: the water mask, the scan that reveals it, and its readout */
+  .stage { --scan: 1; }
+  .stage.code #scv, .stage.code #ocv, .stage.code #rcv, .stage.code #boxes { clip-path: inset(0 calc((1 - var(--scan)) * 100%) 0 0); }
+  .stage:not(.code) #scv { visibility: hidden; }
+  #scv { image-rendering: pixelated; }
+  .sweep { position: absolute; top: 1px; bottom: 1px; left: calc(1px + (100% - 2px) * var(--scan)); width: 2px; margin-left: -1px; background: var(--plate-bg); outline: 1px solid var(--plate-ink); pointer-events: none; z-index: 2; }
+  .mag { position: absolute; left: 0; top: 0; width: 90px; height: 90px; z-index: 2; border: 1px solid var(--plate-ink); box-shadow: 0 0 0 1px var(--plate-bg); pointer-events: none; opacity: 0; transition: opacity .3s; image-rendering: pixelated; }
+  .mag.on { opacity: 1; transition: none; }
+  .readout { position: absolute; left: 8px; top: 8px; z-index: 2; margin: 0; padding: 5px 8px; border: 0; border-radius: var(--r-sm); background: var(--plate-bg); color: var(--ink); font: 400 var(--text-xs)/1.5 var(--mono); letter-spacing: 0.01em; white-space: pre-line; text-align: left; pointer-events: none; }
+  .again { padding: 0; border: 0; background: none; color: var(--ink); font: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; cursor: pointer; }
+  .again:hover { text-decoration-thickness: 2px; }
+  /* point probe: what the code saw at one spot, year by year */
+  .stage.probe-on #canvas { cursor: crosshair; }
+  .probe-mark { position: absolute; width: 16px; height: 16px; margin: -8px 0 0 -8px; border: 2px solid var(--plate-ink); outline: 1px solid var(--plate-bg); pointer-events: none; z-index: 2; }
+  .probe { position: absolute; z-index: 3; padding: 6px 8px 7px; background: var(--plate-bg); color: var(--plate-text); border: 1px solid var(--edge); border-radius: var(--r-card); font-size: 12.5px; pointer-events: none; }
+  .probe .verdict { font: 500 13px/1.45 var(--mono); white-space: nowrap; }
+  .probe .now { color: var(--mute); font-family: var(--mono); letter-spacing: 0.01em; margin-bottom: 5px; white-space: nowrap; }
+  .probe .strip { display: flex; gap: 1px; padding-top: 4px; }
+  .probe .strip i { flex: none; width: 5px; height: 12px; border-radius: 1px; background: var(--land); box-shadow: inset 0 0 0 1px var(--plate-land-edge); }
+  .probe .strip i.w { background: var(--water); box-shadow: none; }
+  .probe .strip i.cur { outline: 2px solid var(--plate-ink); outline-offset: 1px; }
+  .probe .ends { display: flex; justify-content: space-between; color: var(--mute); font-family: var(--mono); letter-spacing: 0.01em; font-size: 12.5px; margin-top: 2px; }
+  .probe .pmag { display: block; width: 120px; height: 120px; margin-bottom: 6px; border: 1px solid var(--plate-ink); image-rendering: pixelated; }
+
+  .places { margin: 14px 0 0; padding-top: 10px; border-top: 1px solid var(--rule); }
+  .places ul { margin: 4px 0 6px; padding: 0; list-style: none; }
+  .place {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: baseline;
+    gap: 2px 10px;
+    width: 100%;
+    min-height: 36px;
+    padding: 6px 0 5px;
+    background: none;
+    border: 0;
+    border-bottom: 1px solid var(--rule);
+    text-align: left;
+    cursor: pointer;
+  }
+  .place:hover .nm { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  .place .nm { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 14px; }
+  .place .val { color: var(--ink); font: 500 14px/1.45 var(--mono); letter-spacing: 0; white-space: nowrap; }
+  .place .bar { grid-column: 1 / -1; display: block; height: 4px; }
+  .place .bar i { display: block; height: 100%; background: var(--seabed); }
+  .places .caveat { margin: 0 0 2px; }
+  .legend.test ul { flex-direction: column; flex-wrap: nowrap; gap: 6px; }
+  .legend.test li { align-items: flex-start; }
+  .legend.test .swatch { flex: none; margin-top: 2px; }
+  .test-lede { margin: 0 0 8px; color: var(--text-soft); font-size: 14px; }
+  .test-score { margin: 0 0 2px; font-size: 18px; line-height: 1.25; font-weight: 600; }
+  .test-sub { margin: 0 0 12px; color: var(--mute); font: 400 12.5px/1.45 var(--mono); letter-spacing: 0.01em; }
+  #c-test svg { cursor: default; }
+  #c-test .vals text { fill: var(--ink); }
+  #c-test g[tabindex] { outline: none; }
+  #c-test g[tabindex]:focus-visible rect.row { stroke: var(--ink); stroke-width: 2; fill: none; }
+  .ring {
+    position: absolute;
+    width: 26px;
+    height: 26px;
+    margin: -13px 0 0 -13px;
+    border: 2px solid var(--plate-ink);
+    border-radius: 50%;
+    box-shadow: 0 0 0 2px var(--plate-bg);
+    pointer-events: none;
+  }
+
+  @container rail (min-width: 560px) {
+    #past-charts { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto auto; grid-auto-flow: column; column-gap: 28px; }
+    .places ul { display: grid; grid-template-columns: 1fr 1fr; column-gap: 28px; }
+  }
+  .content:has(.stage[data-kind="future"]) .places { display: none; }   /* distances since 1995 say nothing about a lower sea to come */
+
+  /* how the machine sees it: one exhibit per method, each run live by its own file in lab/ */
+  .lab { margin-top: 56px; }
+  .lab-head { padding-top: 20px; border-top: 1px solid var(--rule); }
+  .lab-head h2, .lab-item h3, html .lab-stats h3 { font-family: var(--font); font-weight: 600; color: var(--ink); font-variant-numeric: lining-nums; }
+  .lab-head h2 { margin: 0; font-size: var(--text-xl); line-height: 1.2; }
+  .lab-head p { max-width: 42em; margin: 8px 0 0; font-size: 16px; line-height: 1.5; }
+  .lab-item { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--rule); }
+  .lab-text { margin-bottom: 20px; }
+  .lab-item h3, html .lab-stats h3 { margin: 0; font-size: var(--text-lg); line-height: 1.25; }
+  .lab-text .lab-say { max-width: 42em; margin: 8px 0 0; font-size: 15px; line-height: 1.5; }
+  @media (min-width: 1170px) {   /* narrower, the network diagram would lose its U shape (net.js WIDE_FROM) */
+    .lab-item { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 0 40px; }
+    .lab-text { position: sticky; top: 20px; align-self: start; margin: 0; }
+  }
+  .lab-host { min-height: 320px; }
+
+  /* The exhibits append their own <style> when they open, after this one, so a rule here that restyles one starts with "html ": that
+     makes it outrank the exhibit's own rule of the same shape. */
+  html .lab-whole, html .lab-k77, html .lab-net, html .lab-vote-root, html .lab-stats { color: var(--ink); }
+  html .lab-stats { background: var(--bg); }
+  html .lab-whole-msg, html .lab-k77-msg, html .lab-vote-msg { color: var(--mute); }
+  html .lab-whole-big, html .lab-k77-big, html .lab-stats-year { font-weight: 700; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+  html .lab-whole-pm, html .lab-k77-pm, html .lab-whole-legend, html .lab-k77-keys, html .lab-net-hint,
+  html .lab-net-numlab, html .lab-net-status, html .lab-net-legend, html .lab-vote-legend, html .lab-vote-count,
+  html .lab-vote-px, html .lab-vote-ctl label, html .lab-vote-seaword, html .lab-vote-defs, html .lab-stats-mute { color: var(--mute); }
+  html .lab-whole-chip, html .lab-k77-chip { background: rgba(var(--plate-bg-rgb), 0.92); color: var(--plate-text); border-radius: var(--r-sm); font-weight: 600; }   /* sits on a map picture: paper */
+  html .lab-whole-rows li, html .lab-whole-rows li:last-child { border-color: var(--rule); }
+  html .lab-whole-rows b { font-weight: 600; }
+  html .lab-whole-diff { border-left-color: var(--ink); color: var(--text-soft); }
+  html .lab-whole-notes li, html .lab-k77-notes li, html .lab-k77-lead { color: var(--text-soft); }
+  html .lab-net-cap { border-top-color: var(--rule); color: var(--text-soft); }
+  html .lab-net-fig canvas { border-color: var(--rule); }
+  html .lab-whole-map, html .lab-k77-stage, html .lab-vote-stage { border-color: var(--rule); }
+  html .lab-k77-tog input { accent-color: var(--ink); }
+
+  /* small figures and labels in the exhibits: JetBrains Mono, as in the page above */
+  html .lab-net-shape, html .lab-net-shown, html .lab-net-num, html .lab-net-wires text,
+  html .lab-vote-tbl th, html .lab-vote-tbl th.lab-vote-n, html .lab-vote-tbl .lab-vote-n, html .lab-vote-tbl td, html .lab-vote-rowbtn small,
+  html .lab-stats svg text, html .lab-stats-passl, html .lab-stats-val { font-family: var(--mono); letter-spacing: 0.01em; }
+  html .lab-net-num, html .lab-vote-tbl th, html .lab-vote-tbl th.lab-vote-n, html .lab-stats-val { font-weight: 500; }
+  html .lab-net-shape, html .lab-net-shown, html .lab-vote-tbl td, html .lab-vote-tbl .lab-vote-n,
+  html .lab-net-wires text, html .lab-stats svg text, html .lab-stats-passl { font-weight: 400; }
+  html .lab-net-wires text { font-size: 12px; fill: var(--ink); }
+  html .lab-stats svg text { font-size: 12px; fill: var(--mute); }
+  html .lab-vote-tbl, html .lab-vote-tbl td { font-size: 14px; }
+  html .lab-vote-tbl caption { color: var(--mute); font-family: var(--font); }
+  html .lab-vote-tbl th { color: var(--mute); border-bottom-color: var(--ink); }
+  html .lab-vote-rowbtn { font-family: var(--mono); }
+  html .lab-vote-rowbtn small { font-size: 12px; color: var(--mute); }
+  html .lab-vote-math .lab-vote-s { border-bottom-color: var(--rule); }
+  html .lab-vote-scope { border-top-color: var(--rule); color: var(--text-soft); }
+  html .lab-vote-tally, html .lab-stats-metric h5, html .lab-stats-groups b, html .lab-stats-cmp b { font-weight: 700; }
+  html .lab-stats-plot, html .lab-stats-read, html .lab-stats-groups, html .lab-stats-groups li,
+  html .lab-stats-metric, html .lab-stats-panel { border-color: var(--rule); }
+  html .lab-stats-read { border-radius: var(--r-card); }
+  html .lab-stats-chip b span { color: var(--ink); }
+  html .lab-stats-chip span, html .lab-stats-rows dt { color: var(--mute); }
+  html .lab-stats-groups ul li { color: var(--text-soft); }
+  html .lab-stats-fill.model, html .lab-stats-whisk, html .lab-stats-whisk i { background: var(--ink); }
+  html .lab-stats-track { border-left-color: var(--ink); }
+  html .lab-stats-pass { border-left-color: var(--mute); }
+  html .lab-vote-root math { font-family: var(--font); }   /* the vote formulas stay sans; the stats ones keep their math font */
+  html .lab-stats math, html .lab-vote-root math { font-synthesis: style; }   /* the italic variables are a slanted copy of the math font */
+
+  /* small labels in the exhibits: JetBrains Mono 12 px, uppercase, muted. The line under a diagram keeps its case: it names IoU. */
+  html .lab-net-name, html .lab-vote-math h4, html .lab-vote-tbl th {
+    font-family: var(--mono); font-size: 12px; font-weight: 400; letter-spacing: 0.08em; line-height: 1.5;
+    text-transform: uppercase; color: var(--mute);
+  }
+  html .lab-net-numlab { font-family: var(--mono); font-size: 12px; letter-spacing: 0.02em; }
+  html .lab-stats h4 { margin: 28px 0 8px; font-size: 16px; font-weight: 600; color: var(--ink); }   /* titles with figures and units in them: sentence case */
+  html .lab-stats-panel h4 { margin: 0 0 2px; }   /* the two chart panels keep their own tight spacing */
+  html .lab-vote-tbl th, html .lab-vote-tbl th.lab-vote-n { font-weight: 400; font-size: 12px; }
+
+  /* exhibit controls: the same pills as the header */
+  html .lab-net-seg { border: 0; gap: 6px; }
+  html .lab-net-seg button + button { border-left: 1px solid var(--edge); }
+  html .lab-vote-steps, html .lab-stats-seg { gap: 6px; }
+  html .lab-net-seg button, html .lab-vote-btn, html .lab-stats button, html .lab-vote-sel {
+    background: var(--surface); color: var(--ink); border: 1px solid var(--edge); border-radius: var(--r-pill);
+    font-family: var(--font); font-weight: 500;
+    transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+  }
+  html .lab-vote-sel { border-radius: var(--r-card); padding: 0 12px; }
+  html .lab-vote-steps .lab-vote-btn, html .lab-stats-seg button { margin: 0; }
+  html .lab-net-seg button:hover, html .lab-vote-btn:hover, html .lab-stats button:hover { background: var(--wash); border-color: var(--edge); color: var(--ink); }
+  html .lab-net-seg button[aria-pressed="true"], html .lab-vote-btn[aria-pressed="true"], html .lab-stats button[aria-pressed="true"],
+  html .lab-net-seg button[aria-pressed="true"]:hover, html .lab-vote-btn[aria-pressed="true"]:hover, html .lab-stats button[aria-pressed="true"]:hover {
+    background: var(--ink); border-color: var(--ink); color: var(--bg); font-weight: 600;
+  }
+  html .lab-stats button:disabled { color: var(--mute); border-color: var(--rule); background: var(--surface); }
+  html .lab-vote-btn:focus-visible, html .lab-vote-sel:focus-visible, html .lab-vote-stage:focus-visible,
+  html .lab-vote-rowbtn:focus-visible, html .lab-stats :focus-visible, html .lab-net-photo:focus-visible,
+  html .lab-k77-range:focus-visible { outline-color: var(--ink); }
+  #lab-fail ul, #lab-checks ul { max-width: 44em; margin: 0; padding: 0 0 0 18px; }
+  #lab-fail li, #lab-checks li { margin-bottom: 10px; font-size: 16px; line-height: 1.5; }
+  .lab + .method { margin-top: 40px; }
+
+  /* the film: the picture keeps its 16:9 box before it loads, so nothing below it moves */
+  .film-video { display: block; width: 100%; height: auto; margin-top: 20px; aspect-ratio: 16 / 9; background: var(--plate-ink); border: 1px solid var(--frame); border-radius: var(--radius-md); }
+  .film-video:focus-visible { outline-offset: 2px; }
+
+  @media (max-width: 480px) { .lang-switcher { top: 1rem; right: 1rem; gap: 0.35rem; } }
+  @media (max-width: 768px) {   /* riad.cc trades the blur for a near-opaque panel on phones, where fixed chrome is costly to repaint */
+    .theme-toggle, .head #lang-seg { -webkit-backdrop-filter: none; backdrop-filter: none; background: var(--surface-panel); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .theme-toggle, .head #lang-seg, .seg button, .play { transition: none; }
+    .theme-toggle:active, .seg button:active, .play:active { transform: none; }
+  }
+
+  .method { margin: 0; color: var(--mute); font-size: 12.5px; }
+  footer { margin-top: 4rem; padding-top: 2rem; text-align: center; border-top: 1px solid rgba(var(--accent-rgb), 0.1); }
+  .foot { margin: 0; color: var(--mute); font-size: var(--text-xs); line-height: 1.6; }
+  /* links in prose are riad.cc's: the text colour, an accent underline that is faint at rest and full on hover */
+  .foot a, .lab a:not(.to-lab), .method a { color: var(--text); text-decoration: none; border-bottom: 1px solid var(--accent-muted); transition: border-color 0.2s var(--ease-out), opacity 0.2s var(--ease-out); }
+  .foot a:hover, .lab a:not(.to-lab):hover, .method a:hover { border-bottom-color: var(--accent); opacity: 0.85; }
+
+  /* header: a frame row (back link, eyebrow), the title, and a row with the links and switches on the right */
+  @media (min-width: 700px) {
+    .app { padding-top: 4px; }   /* the frame row sits where the old top margin was */
+    .head { margin-bottom: -4px; }
+    .head .seg button { padding-top: 3px; padding-bottom: 3px; }
+    .head h1 { line-height: 1.12; flex: 1 1 100%; }
+    .frame-top, .head .status { flex: 1 1 100%; }
+    .play { padding: 6px 0; }
+  }
+  @media (min-width: 700px) and (max-width: 1199px) {
+    .head h1 { max-width: calc(100% - 12rem); margin-right: auto; min-height: 44px; }   /* tall enough that the row below starts under the group */   /* the fixed group sits to the right of the title */
+  }
+  @media (min-width: 1200px) {   /* wide enough for the title to share its row with the switches, which gives the picture its height back */
+    .head { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 20px; }
+    .frame-top { grid-column: 1; grid-row: 1; }
+    .head h1 { grid-column: 1; grid-row: 2; line-height: 1.05; font-size: clamp(26px, 2.35vw, 40px); }
+    html[lang="az"] .head h1 { font-size: clamp(22px, 1.9vw, 32px); }
+    .head-links, #mode-seg { justify-self: end; }
+    .head-links { grid-column: 2; grid-row: 1; }
+    #mode-seg { grid-column: 2; grid-row: 2; margin-right: 12rem; }   /* the fixed group sits below the links, to the right of this switch */
+    .head .status { grid-column: 1 / -1; grid-row: 3; }
+  }
+  @media (min-width: 820px) {
+    .map { position: sticky; top: 12px; }
+  }
+  @media (max-width: 819px), (max-height: 639px) {
+    .panel { overflow: visible; }
+  }
+  @media (max-width: 819px) {
+    .content { flex-direction: column; align-items: stretch; gap: 12px; }
+    .map { align-self: center; order: -6; }
+    .panel { display: contents; }
+    .panel > .tabs { order: -8; margin: 0; }
+    .panel > .controls { order: -7; margin: 0; }
+    .scrub { flex: 1 1 240px; }
+    .year { font-size: 40px; }
+    .head { flex-wrap: wrap; }
+  }
+  @media (max-width: 699px) {
+    .app { gap: 8px; padding: 0 12px 10px; }   /* the back link's 44 px row is the top margin */
+    .opts { display: contents; }
+    /* the picture first, full width; then the switches and keys that belong to it; then the numbers, charts and places */
+    .content { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px 12px; }
+    .panel > *, .opts > * { grid-column: 1 / -1; }
+    .map { grid-column: 1 / -1; order: -6; display: flex; justify-content: center; margin: 0 -12px; }
+    #view-seg { order: -5; }
+    #probe-hint, #t-intro { order: -4; }
+    #probe-hint { grid-column: 1; align-self: center; margin: 0; }
+    .opts .again { grid-column: 2; order: -3; }
+    #legend { order: -2; }
+    #isl-line { order: -1; }
+    /* title on its own, the two switches on the next row, the regions as a 2 x 2 grid */
+    .frame-top { order: 0; flex: 1 1 100%; max-width: calc(100% - 9.5rem); flex-wrap: wrap; align-items: center; gap: 0 12px; }   /* the fixed group takes the top right */
+    .lab-head h2 { max-width: calc(100% - 9.5rem); }
+    .lab-head p { margin-top: 14px; }   /* the first line clears the bottom of the group when a section lands at the top */   /* so that a heading at the top of the window is not under it */
+    .frame-back { min-height: 44px; }
+    .frame-full { display: none; }
+    .frame-short { display: inline; }
+    h1 { order: 1; flex: 1 1 100%; min-width: 0; }
+    #mode-seg { order: 2; }
+    .head-links { order: 2; }
+    .to-lab { display: inline-flex; align-items: center; min-height: 44px; }
+    .head #lang-seg { padding: 0; gap: 0; border: 0; outline: 1px solid var(--accent-subtle); outline-offset: -1px; }   /* the buttons are 44 px tall, so the pill's hairline is drawn inside them */
+    .head #lang-seg button { min-height: 44px; }
+    .panel > .tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 0 8px; }
+    .head { gap: 4px 12px; justify-content: flex-start; }
+    .lab { margin-top: 48px; }
+    .lab-item { margin-top: 36px; }
+    .tab { min-height: 44px; padding: 4px 0; text-align: left; }
+    .seg button { min-height: 44px; min-width: 44px; padding: 4px 12px; font-size: 14px; }
+    .play { min-height: 44px; width: 72px; }
+    .place { min-height: 44px; }
+    .year { min-width: 0; font-size: 26px; }   /* "1995–2026" must leave room for Play and a slider on one row at 360px */
+    .controls { gap: 0 8px; }
+    .scrub { flex: 1 1 100px; }
+    .scrub input { height: 44px; }
+    .again { min-height: 44px; min-width: 44px; font-size: 14px; }
+    .foot a { display: inline-flex; align-items: center; min-height: 44px; border-bottom: 0; text-decoration: underline; text-decoration-color: var(--accent-muted); text-underline-offset: 3px; }   /* a border would sit at the bottom of the 44 px box */
+    .foot a:hover { text-decoration-color: var(--accent); }
+    .legend .tg label { min-height: 44px; font-size: 14px; }
+    .legend .tg input.swatch { width: 22px; height: 22px; }
+    .probe .pmag { width: 96px; height: 96px; }
+    .opts .seg { flex: 1 1 100%; gap: 4px; }
+    .opts .seg button { flex: 1 1 auto; padding: 4px 8px; font-size: 13px; }   /* each button as wide as its label ("Satellite photo" stays on one line) and the four fill the row */
+  }
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="head">
+    <div class="frame-top">
+      <a class="frame-back" href="https://riad.cc"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M11 6H1.5M5.5 2 1.5 6l4 4" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>riad.cc</a>
+      <span class="frame-eyebrow" id="frame-eyebrow" lang="en"><span class="frame-full" id="frame-full"></span><span class="frame-short" id="frame-short"></span></span>
+    </div>
+    <h1 id="h1"></h1>
+    <div class="head-links">
+      <a class="to-lab" id="to-film" href="#film"></a>
+      <a class="to-lab" id="to-more" href="#more"></a>
+      <a class="to-lab" id="to-lab" href="#lab"></a>
+    </div>
+    <div class="seg" id="mode-seg" role="group" hidden>
+      <button type="button" data-mode="past" aria-pressed="true"></button>
+      <button type="button" data-mode="future" aria-pressed="false"></button>
+    </div>
+    <div class="lang-switcher" id="ctl" role="group">
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light mode"><span class="theme-icon" aria-hidden="true">☀️</span></button>
+      <div class="seg lang" id="lang-seg" role="group" aria-label="Language">
+        <button type="button" data-lang="en" lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="az" lang="az" aria-pressed="false">AZ</button>
+      </div>
+    </div>
+    <span class="status" id="status" aria-live="polite"></span>
+  </header>
+
+  <main class="content" id="content">
+    <div class="map" id="map">
+      <div class="stage" id="stage" data-kind="map" data-drawn-year="">
+        <canvas id="canvas" width="10" height="10" role="img"></canvas>
+        <canvas class="layer pic" id="pcv" width="10" height="10" aria-hidden="true"></canvas>
+        <canvas class="layer pic" id="scv" width="10" height="10" aria-hidden="true"></canvas>
+        <canvas class="layer pic" id="rcv" width="10" height="10" aria-hidden="true"></canvas>
+        <canvas class="layer pic" id="ocv" width="10" height="10" aria-hidden="true"></canvas>
+        <canvas class="layer" id="xcv" width="10" height="10" aria-hidden="true"></canvas>
+        <canvas class="layer pic" id="fcv" width="10" height="10" aria-hidden="true"></canvas>
+        <div class="layer" id="boxes"></div>
+        <div class="layer" id="names" aria-hidden="true"></div>
+        <div class="tip multi" id="box-tip" style="display:none" role="status"></div>
+        <div class="note" id="note" aria-live="polite"></div>
+        <div class="ring" id="ring" aria-hidden="true" hidden></div>
+        <div class="sweep" id="sweep" aria-hidden="true" hidden></div>
+        <canvas class="mag" id="mag" width="240" height="240" aria-hidden="true"></canvas>
+        <div class="readout" id="readout" hidden></div>
+        <div class="probe-mark" id="probe-mark" aria-hidden="true" hidden></div>
+        <div class="probe" id="probe" role="status" hidden></div>
+      </div>
+    </div>
+    <div class="panel" id="panel">
+      <div class="tabs" id="tabs" role="group"></div>
+      <section class="controls" id="controls">
+        <p class="year" id="year">&nbsp;</p>
+        <button class="play" id="play" type="button"></button>
+        <div class="scrub">
+          <canvas id="strip" aria-hidden="true"></canvas>
+          <input id="slider" type="range" min="0" max="0" step="1" value="0">
+          <div class="ends"><span id="y-first"></span><span id="y-last"></span></div>
+        </div>
+      </section>
+      <div class="opts" id="opts">
+        <div class="seg" id="view-seg" role="group" hidden>
+          <button type="button" data-view="rings" aria-pressed="true"></button>
+          <button type="button" data-view="photo" aria-pressed="false"></button>
+          <button type="button" data-view="map" aria-pressed="false"></button>
+          <button type="button" data-view="test" aria-pressed="false"></button>
+        </div>
+        <button type="button" class="again" id="rescan" hidden></button>
+      </div>
+      <p class="caveat" id="probe-hint" hidden></p>
+      <div class="numbers" id="numbers">
+        <div class="num" id="n-land">
+          <div class="label"><span class="swatch" id="n-land-sw"></span><span id="n-land-label"></span></div>
+          <div class="value"></div>
+          <span class="pm" id="n-land-pm" hidden></span>
+          <div class="sub" id="n-land-sub"></div>
+        </div>
+        <div class="num" id="n-level">
+          <div class="label" id="n-level-label"></div>
+          <div class="value"></div>
+          <div class="sub" id="n-level-sub"></div>
+        </div>
+      </div>
+      <p class="lede" id="lede" hidden></p>
+      <p class="line" id="isl-line"></p>
+      <p class="line" id="when" hidden></p>
+      <p class="caveat" id="caveat" hidden></p>
+      <p class="caveat" id="rmse" hidden></p>
+      <p class="test-lede" id="t-intro" hidden></p>
+      <div class="legend" id="legend">
+        <ul class="tg" id="tg">
+          <li id="o-shore" hidden><label><input type="checkbox" class="swatch" id="shore" checked><span id="l-shore"></span></label></li>
+          <li id="o-new"><label><input type="checkbox" class="swatch" id="newisl"><span id="l-new"></span></label></li>
+          <li id="o-code" hidden><label><input type="checkbox" class="swatch" id="codeview" checked><span id="l-code"></span></label></li>
+        </ul>
+        <div id="legend-rows"></div>
+      </div>
+      <div id="test-body" hidden>
+        <p class="test-score" id="t-score"></p>
+        <p class="test-sub" id="t-sub"></p>
+        <h2 class="chart-title" id="t-test"></h2>
+        <div class="chart" id="c-test"></div>
+        <p class="caveat" id="t-honest"></p>
+      </div>
+      <div id="past-charts">
+        <h2 class="chart-title" id="t-land"></h2>
+        <div class="chart" id="c-land"></div>
+        <h2 class="chart-title" id="t-level"></h2>
+        <div class="chart" id="c-level"></div>
+      </div>
+      <div id="fut-chart" hidden>
+        <h2 class="chart-title" id="t-fut"></h2>
+        <div class="chart" id="c-fut"></div>
+        <p class="caveat" id="t-fut-band" hidden></p>
+      </div>
+      <section class="places" id="places" hidden>
+        <h2 class="chart-title" id="t-places"></h2>
+        <ul id="places-list"></ul>
+        <p class="caveat" id="places-note"></p>
+        <p class="caveat" id="places-credit"></p>
+      </section>
+    </div>
+  </main>
+
+  <section class="lab" id="film" aria-labelledby="film-h">
+    <header class="lab-head">
+      <h2 id="film-h"></h2>
+      <p id="film-lead"></p>
+    </header>
+    <video class="film-video" id="film-video" controls preload="none" playsinline poster="film/poster.jpg" width="1920" height="1080" aria-labelledby="film-h">
+      <source src="film/caspian_film.mp4" type="video/mp4">
+      <track kind="captions" srclang="en" src="film/caspian_film.en.vtt" label="English" default>
+    </video>
+  </section>
+
+  <section class="lab" id="more" aria-labelledby="more-h">
+    <header class="lab-head">
+      <h2 id="more-h"></h2>
+      <p id="more-lead"></p>
+    </header>
+    <div id="more-list"></div>
+  </section>
+
+  <section class="lab" id="lab" aria-labelledby="lab-h">
+    <header class="lab-head">
+      <h2 id="lab-h"></h2>
+      <p id="lab-lead"></p>
+    </header>
+    <div id="lab-list"></div>
+    <div class="lab-item" id="lab-checks">
+      <div class="lab-text"><h3 id="lab-checks-h"></h3></div>
+      <ul id="lab-checks-list"></ul>
+    </div>
+    <div class="lab-item" id="lab-fail">
+      <div class="lab-text"><h3 id="lab-fail-h"></h3></div>
+      <ul id="lab-fail-list"></ul>
+    </div>
+  </section>
+
+  <p class="method" id="method"></p>
+  <footer>
+    <p class="foot" id="foot-author"></p>
+    <p class="foot" id="foot-tools"></p>
+    <p class="foot" id="foot-code"></p>
+    <p class="foot" id="foot"></p>
+  </footer>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  var NS = 'http://www.w3.org/2000/svg';
+  var STEP_MS = 400;
+  var FUT_STEP_MS = 900;
+  var GAP = 28;
+  var WATER = '#3b6fb6';
+  var SEABED = '#c8553d';
+  var UNCOVERED = '#e3a04f';
+  var PAD = 6;
+  var LABEL_GAP = 40;
+  var MAX_ACTIVE = 3;
+  var MIN_MAP = 280;
+
+  /* every visible string lives here */
+
+  // Azerbaijani year suffix: -ci / -cı / -cü / -cu follows the last spoken digit.
+  function az(y) {
+    var u = y % 10, t = Math.floor(y / 10) % 10;
+    var s = u ? { 1: 'ci', 2: 'ci', 3: 'cü', 4: 'cü', 5: 'ci', 6: 'cı', 7: 'ci', 8: 'ci', 9: 'cu' }[u]
+      : { 1: 'cu', 2: 'ci', 3: 'cu', 4: 'cı', 5: 'ci', 6: 'cı', 7: 'ci', 8: 'ci', 9: 'cı', 0: 'ci' }[t];
+    return y + '-' + s;
+  }
+
+  var T = {
+    en: {
+      title: function (p) { return 'The Caspian Sea retreating from Azerbaijan\'s coast, ' + p.a + '–' + p.b; },
+      h1Plain: 'The Caspian Sea is retreating from Azerbaijan\'s coast',
+      h1: function (p) { return 'The Caspian Sea has uncovered about ' + p.v + ' km² of Azerbaijan\'s coast since ' + p.b; },
+      frameFull: 'Caspian Sea · Landsat 1990–2026 · 60 {m} pixels', frameShort: 'Caspian Sea · Landsat',
+      past: 'Past', future: 'Future', pastFuture: 'Past or future',
+      regionGroup: 'Region', langGroup: 'Language', viewGroup: 'View',
+      regions: {},
+      viewRings: 'Shorelines', viewPhoto: 'Satellite photo', viewMap: 'Map', viewTest: 'Model test',
+      play: 'Play', pause: 'Pause',
+      year: 'Year', dropLabel: 'Drop in sea level',
+      today: 'Today',
+      drop: function (v) { return '−' + v + ' m'; },
+      dropText: function (v) { return v + (v === 1 ? ' metre' : ' metres') + ' below today'; },
+      yearsRange: function (p) { return p.a === p.b ? p.a + '' : p.a + '–' + p.b; },
+      landLabel: function (p) { return 'Seabed exposed since ' + p.b; },
+      beforeLabel: function (p) { return 'Before the ' + p.b + ' peak (sea still rising)'; },
+      moreLabel: 'More seabed uncovered',
+      levelLabel: 'Sea level',
+      noData: 'no data',
+      lower: function (p) { return 'lower than ' + p.b; },
+      higher: function (p) { return 'higher than ' + p.b; },
+      same: function (p) { return 'same as ' + p.b; },
+      egm: function (p) { return p.v + ' (EGM2008 height)'; },
+      egmShort: 'EGM2008 height',
+      coastUnc: 'The 2021 shoreline sits within one pixel of ESA WorldCover; the 1995 one has no independent check',
+      share: function (p) { return p.v + '% of the whole-coast total; the margin is worked out only for the whole coast'; },
+      lede: function (p) { return 'The sea is ' + p.v + ' m lower than at its ' + p.b + ' peak' + (p.room ? ': more than the height of a room.' : '.'); },
+      shore: 'Detected shoreline',
+      islands: function (p) { return 'Islands that appeared since ' + p.b; },
+      islCount: function (p) { return 'In this view: ' + p.n + (p.n === 1 ? ' island' : ' islands') + ' that appeared since ' + p.b; },
+      since: function (p) { return 'since ' + p.y; },
+      islTag: function (p) { return 'island ' + p.y + ' · ' + p.area; },
+      changed: function (p) { return '\nchanged ' + p.n + ' px since ' + p.y; },
+      islTip: function (p) { return 'First seen ' + p.born + ' · ' + p.area + ' in ' + p.y; },
+      fate: function (p) { return 'Fate: ' + p.f + (p.end ? ' (' + p.end + ')' : ''); },
+      fates: {},
+      loading: function (p) { return p.n == null ? 'loading' : 'loading ' + p.n + '/' + p.m; },
+      noPhoto: function (p) { return 'No photo for ' + p.y + ', showing the map'; },
+      noRings: 'Shorelines unavailable, showing the map',
+      noImage: function (p) { return 'No image for ' + p.y; },
+      dataError: 'Could not load data.json',
+      reached: function (p) { return 'Reached around ' + p.y + ' if the sea keeps falling at its recent rate' + (p.r ? ' (' + p.r + ' m a year).' : '.'); },
+      todayLine: function (p) { return 'Today\'s shoreline (' + p.y + '). Move the slider to see the sea fall further.'; },
+      caveat: 'A what-if, not a forecast: depths below today\'s shoreline come from a coarse global seabed map.',
+      rmse: function (p) { return 'Typical error: ± ' + p.v + ' m of depth'; },
+      water: 'Water', land: 'Land',
+      disagree: 'Where a second model (a neural network plus a water index) reads it differently',
+      agrees: function (p) { return '\nmodel 2 agrees on ' + p.pc + '%'; },
+      codeView: 'Detected water',
+      scanAgain: 'Replay',
+      reading: function (p) { return 'LANDSAT ' + p.y + ' · reading…'; },
+      readout: function (p) { return p.c ? p.y + ' · ' + p.m + ' m/px\nscanned ' + p.s + '\nwater ' + p.w + ' · ' + p.pc + '%' + (p.i == null ? '' : '\nislands ' + p.i + ' of ' + p.n) + (p.d == null ? '' : '\ndried ' + p.d) : 'LANDSAT ' + p.y + ' · ' + p.m + ' m per pixel\nscanned ' + p.s + ' px\nwater   ' + p.w + ' px · ' + p.pc + '%' + (p.i == null ? '' : '\nislands ' + p.i + ' of ' + p.n + ' present') + (p.d == null ? '' : '\ndried   ' + p.d + ' px since ' + p.b); },
+      probeHint: 'Point at any spot on the picture to see whether it was water or land in each year.',
+      probeSea: function (p) { return 'Water in all ' + p.n + ' years'; },
+      probeLand: function (p) { return 'Land in all ' + p.n + ' years'; },
+      probeDried: function (p) { return 'Water until ' + p.a + ', land since ' + p.b; },
+      probeFlooded: function (p) { return 'Land until ' + p.a + ', water since ' + p.b; },
+      probeMixed: function (p) { return 'Changed ' + p.n + ' times; last seen as water in ' + p.y; },
+      probeYear: function (p) { return p.y + ': ' + (p.w ? 'water' : 'land'); },
+      seabedLegend: function (p) { return 'Seabed exposed since ' + p.b; },
+      uncovered: 'Seabed that would be uncovered',
+      rampTitle: function (p) { return 'Detected shoreline, ' + p.a + ' → ' + p.b; },
+      rampNote: function (p) { return 'Drawn over the ' + p.y + ' satellite photo.'; },
+      line1995: function (p) { return p.b + ' shoreline'; },
+      tLand: function (p) { return 'Seabed exposed since ' + p.b + ', ' + p.r + ' (km²)'; },
+      tLevel: function (p) { return 'Sea level compared with ' + p.b + ' (metres)'; },
+      tFut: 'Extra seabed uncovered as the sea falls (km²)',
+      aLand: function (p) { return 'Line chart of seabed exposed since ' + p.b + ' in ' + p.r + ', in square kilometres, by year'; },
+      aLevel: function (p) { return 'Line chart of sea level compared with ' + p.b + ', in metres, by year'; },
+      aFut: function (p) { return 'Line chart of extra seabed uncovered, in square kilometres, as the sea falls by up to ' + p.m + (p.m === 1 ? ' metre' : ' metres'); },
+      futBand: function (p) { return 'Shaded: in ' + p.n + ' retests the forecast\'s total area came out between ' + p.lo + '% under and ' + p.hi + '% over what the satellite later showed. The band applies that range to this line.'; },
+      seaLower: function (v) { return 'Sea ' + v + ' m lower'; },
+      mapLabel: function (p) { return 'Map of ' + p.r + ', ' + p.y; },
+      photoLabel: function (p) { return 'Satellite photo of ' + p.r + ', ' + p.y + ', with the detected shoreline'; },
+      ringsLabel: function (p) { return 'Satellite photo of ' + p.r + ' with shorelines detected each year from ' + p.a + ' to ' + p.y; },
+      futLabel: function (p) { return 'Map of ' + p.r + ' with the sea ' + (p.d ? p.d + ' m lower' : 'at today\'s level'); },
+      method: function (p) { return 'How water is found: each summer\'s Landsat scenes vote per 60 m pixel, using an infrared water index and the USGS water flag. Exposed seabed is counted within ' + p.km + ' km of the ' + p.b + ' shoreline.'; },
+      filmLink: 'Film', filmH: 'The film',
+      filmLead: 'Two minutes, narrated: the same measurements, flown along the coast.',
+      themeToLight: 'Switch to light mode', themeToDark: 'Switch to dark mode', controls: 'Controls',
+      footCode: 'Code and method notes: ',
+      footAuthor: 'Made by Riad Mukhtarov.',
+      footTools: 'Tools: Python with NumPy, SciPy, rasterio and scikit-learn for the maps, PyTorch for the neural network; the page is plain HTML, CSS and JavaScript with no framework.',
+      foot1: 'Landsat imagery courtesy of the U.S. Geological Survey, accessed through Microsoft Planetary Computer.',
+      foot2: 'Sea level courtesy of NASA and the USDA/FAS (Global Water Monitor).',
+      foot3: 'Seabed depths: NOAA ETOPO 2022.',
+      foot4: 'A study window, not a border map.',
+      placesTitle: function (p) { return 'How far the water\'s edge has moved since ' + p.b + ', along the whole coast'; },
+      placesNote: function (p) { return 'Measured on ' + p.res + ' m satellite pixels; under ' + p.min + ' m cannot be told apart.'; },
+      placesCredit: 'Place names © OpenStreetMap contributors.',
+      placesList: 'Places and how far the water\'s edge has moved',
+      testIntro: function (p) { return 'The model saw the coast only up to ' + p.a + '. It was asked where new land would appear as the sea fell another ' + p.d + ' m. This is how it did by ' + p.b + '.'; },
+      testHit: 'Predicted, and it happened',
+      testMiss: 'Happened, but the model missed it',
+      testFalse: 'Predicted, but still water',
+      testScore: function (p) { return 'Match score: ' + p.v + ' out of 100'; },
+      testSub: function (p) { return 'F1 score ' + p.f + (p.own ? ' in this region. Whole coast: ' + p.c + ', 95% range ' : ' for the whole coast, 95% range ') + p.lo + '–' + p.hi; },
+      tTest: 'Match score, whole coast (F1, 0 to 1)',
+      barEven: 'Even retreat everywhere',
+      barSlope: 'Each beach keeps its slope',
+      barModel: 'Trained model',
+      testHonest: function (p) { return 'This version of the model was picked after earlier results were seen, so it was tested again on ' + p.n + ' cases it had not been scored on. It passed ' + p.k + '. It places new land well but misjudges the total area by up to 29%.'; },
+      testLabel: function (p) { return 'Map of ' + p.r + ' comparing the model\'s prediction made from data up to ' + p.a + ' with what happened by ' + p.b; },
+      noTestImage: 'No model test image for this region'
+    },
+    az: {
+      title: function (p) { return 'Xəzər dənizi Azərbaycan sahillərindən geri çəkilir, ' + p.a + '–' + p.b; },
+      h1Plain: 'Xəzər dənizi Azərbaycan sahillərindən geri çəkilir',
+      h1: function (p) { return 'Xəzər dənizi ' + az(p.b) + ' ildən bəri Azərbaycan sahilində təxminən ' + p.v + ' km² dəniz dibini üzə çıxarıb'; },
+      frameFull: 'Xəzər dənizi · Landsat 1990–2026 · 60 {m} piksel', frameShort: 'Xəzər dənizi · Landsat',
+      past: 'Keçmiş', future: 'Gələcək', pastFuture: 'Keçmiş və ya gələcək',
+      regionGroup: 'Bölgə', langGroup: 'Dil', viewGroup: 'Görünüş',
+      regions: { coast: 'Bütün sahil', absheron: 'Abşeron', kura: 'Kür deltası', gizil: 'Qızılağac körfəzi' },
+      viewRings: 'Sahil xətləri', viewPhoto: 'Peyk şəkli', viewMap: 'Xəritə', viewTest: 'Modelin sınağı',
+      play: 'Oynat', pause: 'Dayandır',
+      year: 'İl', dropLabel: 'Dəniz səviyyəsinin enməsi',
+      today: 'Bu gün',
+      drop: function (v) { return '−' + nf(v, dropDigits(v)) + ' m'; },
+      dropText: function (v) { return 'bugünkü səviyyədən ' + nf(v, dropDigits(v)) + ' metr aşağı'; },
+      yearsRange: function (p) { return p.a === p.b ? az(p.a) : p.a + '–' + az(p.b); },
+      landLabel: function (p) { return az(p.b) + ' ildən bəri üzə çıxan dəniz dibi'; },
+      beforeLabel: function (p) { return az(p.b) + ' ildəki ən yüksək səviyyədən əvvəl (dəniz hələ qalxırdı)'; },
+      moreLabel: 'Əlavə üzə çıxacaq dəniz dibi',
+      levelLabel: 'Dəniz səviyyəsi',
+      noData: 'məlumat yoxdur',
+      lower: function (p) { return az(p.b) + ' ildəkindən aşağı'; },
+      higher: function (p) { return az(p.b) + ' ildəkindən yuxarı'; },
+      same: function (p) { return az(p.b) + ' ildəki ilə eyni'; },
+      egm: function (p) { return p.v + ' (EGM2008 hündürlüyü)'; },
+      egmShort: 'EGM2008 hündürlüyü',
+      coastUnc: '2021-ci il sahil xətti ESA WorldCover xəritəsi ilə bir piksel dəqiqliyində üst-üstə düşür; 1995-ci il xətti müstəqil mənbə ilə yoxlanılmayıb',
+      share: function (p) { return 'bütün sahil üzrə ümumi sahənin ' + p.v + '%-i; xəta aralığı yalnız bütün sahil üçün hesablanıb'; },
+      lede: function (p) { return 'Dəniz ' + az(p.b) + ' ildəki ən yüksək səviyyəsindən ' + p.v + ' m aşağıdır' + (p.room ? ': bu, otağın hündürlüyündən çoxdur.' : '.'); },
+      shore: 'Aşkar edilmiş sahil xətti',
+      islands: function (p) { return az(p.b) + ' ildən sonra yaranmış adalar'; },
+      islCount: function (p) { return 'Bu görünüşdə ' + az(p.b) + ' ildən sonra yaranmış adalar: ' + p.n; },
+      since: function (p) { return az(p.y) + ' ildən'; },
+      islTag: function (p) { return 'ada ' + p.y + ' · ' + p.area; },
+      changed: function (p) { return '\ndəyişib ' + p.n + ' px · ' + az(p.y) + ' ildən'; },
+      islTip: function (p) { return 'İlk dəfə ' + az(p.born) + ' ildə görünüb · ' + az(p.y) + ' ildə ' + p.area; },
+      fate: function (p) { return 'Aqibəti: ' + p.f + (p.end ? ' (' + p.end + ')' : ''); },
+      fates: { 'went under water': 'su altında qalıb', 'merged with another island': 'başqa ada ilə birləşib', 'joined the mainland': 'quru ilə birləşib' },
+      loading: function (p) { return p.n == null ? 'yüklənir' : 'yüklənir ' + p.n + '/' + p.m; },
+      noPhoto: function (p) { return az(p.y) + ' il üçün peyk şəkli yoxdur, xəritə göstərilir'; },
+      noRings: 'Sahil xətləri yoxdur, xəritə göstərilir',
+      noImage: function (p) { return az(p.y) + ' il üçün təsvir yoxdur'; },
+      dataError: 'data.json yüklənmədi',
+      reached: function (p) { return 'Dəniz səviyyəsi son illərdəki sürətlə enməyə davam edərsə, bu həddə təxminən ' + p.y + (p.one ? ' ildə' : ' illərdə') + ' çatacaq' + (p.r ? ' (ildə ' + p.r + ' m).' : '.'); },
+      todayLine: function (p) { return 'Bugünkü sahil xətti (' + p.y + '). Dəniz səviyyəsinin daha da enməsini görmək üçün sürüşdürücünü çəkin.'; },
+      caveat: 'Proqnoz yox, ssenari: bugünkü sahil xəttindən aşağı dərinliklər aşağı dəqiqlikli qlobal dəniz dibi xəritəsindən götürülüb.',
+      rmse: function (p) { return 'Tipik xəta: dərinlikdə ± ' + p.v + ' m'; },
+      water: 'Su', land: 'Quru',
+      disagree: 'İkinci modelin (neyron şəbəkə və su indeksi) fərqli gördüyü yerlər',
+      agrees: function (p) { return '\n2-ci model: ' + p.pc + '% üst-üstə düşür'; },
+      codeView: 'Aşkar edilmiş su',
+      scanAgain: 'Yenidən oynat',
+      reading: function (p) { return 'LANDSAT ' + p.y + ' · oxunur…'; },
+      readout: function (p) { return p.c ? p.y + ' · ' + p.m + ' m/px\noxunub ' + p.s + '\nsu ' + p.w + ' · ' + p.pc + '%' + (p.i == null ? '' : '\nadalar ' + p.i + ' / ' + p.n) + (p.d == null ? '' : '\nquruyub ' + p.d) : 'LANDSAT ' + p.y + ' · piksel ' + p.m + ' m\noxunub  ' + p.s + ' px\nsu      ' + p.w + ' px · ' + p.pc + '%' + (p.i == null ? '' : '\nadalar  ' + p.i + ' / ' + p.n + ' qalıb') + (p.d == null ? '' : '\nquruyub ' + p.d + ' px · ' + az(p.b) + ' ildən'); },
+      probeHint: 'Şəklin istənilən nöqtəsini seçin: orada hər il su, yoxsa quru olduğu göstəriləcək.',
+      probeSea: function (p) { return 'Bütün ' + p.n + ' ildə su'; },
+      probeLand: function (p) { return 'Bütün ' + p.n + ' ildə quru'; },
+      probeDried: function (p) { return az(p.a) + ' ilədək su, ' + az(p.b) + ' ildən quru'; },
+      probeFlooded: function (p) { return az(p.a) + ' ilədək quru, ' + az(p.b) + ' ildən su'; },
+      probeMixed: function (p) { return p.n + ' dəfə dəyişib; sonuncu dəfə ' + az(p.y) + ' ildə su kimi görünüb'; },
+      probeYear: function (p) { return az(p.y) + ' il: ' + (p.w ? 'su' : 'quru'); },
+      seabedLegend: function (p) { return az(p.b) + ' ildən üzə çıxan dəniz dibi'; },
+      uncovered: 'Üzə çıxacaq dəniz dibi',
+      rampTitle: function (p) { return 'Aşkar edilmiş sahil xətti, ' + p.a + ' → ' + p.b; },
+      rampNote: function (p) { return 'Xətlər ' + az(p.y) + ' ilin peyk şəkli üzərində çəkilib.'; },
+      line1995: function (p) { return az(p.b) + ' il sahil xətti'; },
+      tLand: function (p) { return az(p.b) + ' ildən üzə çıxan dəniz dibi, ' + (p.r === 'Bütün sahil' ? 'bütün sahil' : p.r) + ' (km²)'; },
+      tLevel: function (p) { return az(p.b) + ' illə müqayisədə dəniz səviyyəsi (metr)'; },
+      tFut: 'Dəniz səviyyəsi endikcə üzə çıxan əlavə dəniz dibi (km²)',
+      aLand: function (p) { return p.r + ' üçün ' + az(p.b) + ' ildən üzə çıxan dəniz dibinin illər üzrə xətt qrafiki, kvadrat kilometrlə'; },
+      aLevel: function (p) { return 'Dəniz səviyyəsinin ' + az(p.b) + ' illə müqayisədə illər üzrə xətt qrafiki, metrlə'; },
+      aFut: function (p) { return 'Dəniz səviyyəsi ' + nf(p.m, dropDigits(p.m)) + ' metrədək endikcə üzə çıxan əlavə dəniz dibinin xətt qrafiki, kvadrat kilometrlə'; },
+      futBand: function (p) { return 'Kölgəli zolaq: ' + p.n + ' təkrar sınaqda proqnozun ümumi sahəsi peykin sonradan göstərdiyindən ' + p.lo + '% az ilə ' + p.hi + '% çox arasında olub. Zolaq həmin aralığı bu xəttə tətbiq edir.'; },
+      seaLower: function (v) { return 'Dəniz ' + v + ' m aşağıda'; },
+      mapLabel: function (p) { return 'Xəritə: ' + p.r + ', ' + p.y; },
+      photoLabel: function (p) { return 'Peyk şəkli: ' + p.r + ', ' + p.y + ', aşkar edilmiş sahil xətti ilə'; },
+      ringsLabel: function (p) { return 'Peyk şəkli: ' + p.r + ', ' + p.a + '–' + az(p.y) + ' illərdə aşkar edilmiş sahil xətləri ilə'; },
+      futLabel: function (p) { return 'Xəritə: ' + p.r + ', dəniz ' + (p.d ? nf(p.d, dropDigits(p.d)) + ' m aşağıda' : 'bugünkü səviyyədə'); },
+      method: function (p) { return 'Su necə müəyyən edilir: hər 60 m-lik piksel üçün qərar hər yayın Landsat təsvirlərinin səs çoxluğu ilə, infraqırmızı su indeksi və USGS-in su işarəsi əsasında verilir. Üzə çıxan dəniz dibi ' + az(p.b) + ' il sahil xəttindən ' + p.km + ' km-ə qədər məsafədə hesablanır.'; },
+      filmLink: 'Film', filmH: 'Film',
+      filmLead: 'Diktorun səsləndirdiyi iki dəqiqəlik film: eyni ölçmələr sahil boyunca uçuşla göstərilir. Film ingilis dilindədir, subtitrlər də ingiliscədir.',
+      themeToLight: 'İşıqlı temaya keç', themeToDark: 'Qaranlıq temaya keç', controls: 'İdarəetmə',
+      footCode: 'Kod və metod qeydləri: ',
+      footAuthor: 'Müəllif: Riad Muxtarov.',
+      footTools: 'Alətlər: xəritələr üçün Python (NumPy, SciPy, rasterio və scikit-learn), neyron şəbəkə üçün PyTorch; səhifə sadə HTML, CSS və JavaScript ilə, heç bir freymvork olmadan yazılıb.',
+      foot1: 'Landsat təsvirləri: ABŞ Geoloji Xidməti (USGS); Microsoft Planetary Computer vasitəsilə əldə edilib.',
+      foot2: 'Dəniz səviyyəsi: NASA və USDA/FAS (Global Water Monitor) məlumatları.',
+      foot3: 'Dəniz dibinin dərinlikləri: NOAA ETOPO 2022.',
+      foot4: 'Tədqiqat ərazisidir, sərhəd xəritəsi deyil.',
+      placesTitle: function (p) { return az(p.b) + ' ildən bəri suyun kənarı bütün sahil boyu nə qədər geri çəkilib'; },
+      placesNote: function (p) { return p.res + ' m-lik peyk piksellərində ölçülüb; ' + p.min + ' m-dən az fərq ayırd edilmir.'; },
+      placesCredit: 'Yer adları © OpenStreetMap iştirakçıları.',
+      placesList: 'Yerlər və sahil xəttinin nə qədər geri çəkilməsi',
+      testIntro: function (p) { return 'Model sahili yalnız ' + az(p.a) + ' ilə qədər görmüşdü. Ondan dəniz səviyyəsi daha ' + p.d + ' m endikcə yeni qurunun harada yaranacağını göstərməsi istənildi. ' + az(p.b) + ' ilə qədərki nəticə belədir.'; },
+      testHit: 'Model göstərdi və baş verdi',
+      testMiss: 'Baş verdi, amma model nəzərdən qaçırdı',
+      testFalse: 'Model göstərdi, amma hələ də sudur',
+      testScore: function (p) { return 'Uyğunluq balı: 100 baldan ' + p.v; },
+      testSub: function (p) { return (p.own ? 'Bu bölgə üçün F1 balı ' + p.f + '. Bütün sahil: ' + p.c + ', 95%-lik aralıq ' : 'Bütün sahil üçün F1 balı ' + p.f + ', 95%-lik aralıq ') + p.lo + '–' + p.hi; },
+      tTest: 'Uyğunluq balı, bütün sahil (F1, 0-dan 1-ə qədər)',
+      barEven: 'Hər yerdə bərabər çəkilmə',
+      barSlope: 'Hər sahil öz mailliyini saxlayır',
+      barModel: 'Öyrədilmiş model',
+      testHonest: function (p) { return 'Modelin bu variantı əvvəlki nəticələr görüldükdən sonra seçilib, ona görə də hələ qiymətləndirilməmiş ' + p.n + ' halda yenidən sınaqdan keçirilib və ' + p.k + ' halda uğurlu olub. Model yeni qurunun yerini yaxşı tapır, lakin ümumi sahəni 29%-ə qədər səhv qiymətləndirir.'; },
+      testLabel: function (p) { return 'Xəritə: ' + p.r + '. ' + az(p.a) + ' ilə qədərki məlumatlarla verilmiş model proqnozu ' + az(p.b) + ' ilə qədər baş verənlərlə müqayisədə'; },
+      noTestImage: 'Bu bölgə üçün model sınağı təsviri yoxdur'
+    }
+  };
+
+  var lang = 'en';
+  function t(key, p) {
+    var v = T[lang][key];
+    if (v === undefined) v = T.en[key];
+    return typeof v === 'function' ? v(p || {}) : v;
+  }
+  function nf(v, d) {
+    var s = v.toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d });
+    return lang === 'az' ? s.replace(/[.,]/g, function (c) { return c === '.' ? ',' : '.'; }) : s;
+  }
+
+  var $ = function (id) { return document.getElementById(id); };
+  var slider = $('slider');
+  var canvas = $('canvas');
+  var ctx = canvas.getContext('2d');
+  var pcv = $('pcv'), rcv = $('rcv'), ocv = $('ocv'), scv = $('scv');
+  var statusEl = $('status');
+  var noteEl = $('note');
+  var playBtn = $('play');
+  var content = $('content');
+  var panel = $('panel');
+  var stage = $('stage');
+  var boxLayer = $('boxes');
+  var boxTip = $('box-tip');
+
+  var data, years, baseline, byYear, regions, region;
+  var rings = null;            // data.rings, when the Shorelines view is available
+  var ringYears = [];
+  var ringsFirstIdx = 0;
+  var fut = null;              // future.json
+  var isl = null;              // islands, whole list plus index by year
+  var photosOn = false;
+  var mode = 'past';           // 'past' | 'future'
+  var view = 'rings';          // 'rings' | 'photo' | 'map' | 'test'
+  var idx = 0;                 // past: index into years
+  var fidx = 0;                // future: 0 = today, then one per step
+  var timer = null;
+  var charts = {};
+  var futChart = null;
+  var shown = null;            // what is on the canvas: {kind, idx, fidx, blank}
+  var paintedKey = '';
+  var baseKey = '';
+  var loadingNow = false;
+  var ringsData = {};
+  var placesDone = false;      // places.json has come back (or failed): its section changes the height above Methods
+  var places = null;           // places.json, when it has places to list
+  var namesEl = $('names'), nameKey = '', nameEls = {}, nameHot = '', nameGated = false;   // place names drawn on the picture
+  var hind = null;             // hindcast.json, when the Model test view is available
+  var ringTimer = null;
+  var histYears = null;        // history.json: the years behind the point probe
+  var hist = null;             // this region's per-pixel wet/dry bits
+  var second = null, sec = null;   // second opinion: which year and regions have one, and this region's model answer per pixel (1 = water)
+  var sharpYears = [], hdOn = false;   // years that have a 30 m photo, and whether this screen and region use them
+  var landVals = [];           // this region's exposed seabed by year, for the chart and the slider strip
+  var noScan = false;          // ?scan=0: show the code view without the sweep (for stills and tests)
+  var probeAt = null;          // where the probe is: {fx, fy} as fractions of the picture
+  var code = { key: '', cum: null, cumDry: null, scanKey: '', raf: 0, p: 1 };   // code view: mask on screen, water count by column, scan progress
+
+  function fmtArea(v) {
+    return nf(v, v >= 100 ? 0 : 1) + ' km²';
+  }
+  function fmtSmall(v) {
+    return v >= 10 ? fmtArea(v) : nf(v, 2) + ' km²';
+  }
+  function fmtLevel(v) {
+    return (v < 0 ? '−' : '') + nf(Math.abs(v), 2) + ' m';
+  }
+  // decimals needed to print a drop such as 1, 0.5 or 0.25 without rounding it
+  function dropDigits(v) {
+    return v % 1 === 0 ? 0 : Math.round(v * 10) === v * 10 ? 1 : 2;
+  }
+  function fmtDrop(v) {
+    return v === 0 ? t('today') : t('drop', v);
+  }
+  function fmtTick(v, step) {
+    var d = step >= 1 ? 0 : Math.ceil(-Math.log10(step) - 1e-9);
+    return (v < 0 ? '−' : '') + nf(Math.abs(v), d);
+  }
+  function niceStep(raw) {
+    var p = Math.pow(10, Math.floor(Math.log10(raw)));
+    var f = raw / p;
+    return (f <= 1 ? 1 : f <= 2 ? 2 : f <= 5 ? 5 : 10) * p;
+  }
+  function regionName(r) {
+    return (T[lang].regions && T[lang].regions[r.id]) || r.name;
+  }
+
+  /* images: one queue, the frame being asked for jumps it */
+
+  var cache = {};
+  var queue = [];
+  var active = 0;
+
+  function entry(url) {
+    return cache[url] || (cache[url] = { url: url, img: new Image(), ok: false, failed: false, started: false });
+  }
+  function begin(e) {
+    if (e.started) return;
+    e.started = true;
+    active++;
+    e.img.onload = function () { done(e, true); };
+    e.img.onerror = function () { done(e, false); };
+    e.img.src = e.url;
+  }
+  function done(e, ok) {
+    active--;
+    e.ok = ok;
+    e.failed = !ok;
+    e.img.onload = e.img.onerror = null;
+    if (cache[e.url] === e) {
+      pump();
+      request();
+    }
+  }
+  function pump() {
+    if (document.readyState !== 'complete') return;   // prefetch waits for the load event: an image started earlier would hold it open
+    while (active < MAX_ACTIVE && queue.length) begin(queue.shift());
+  }
+  window.addEventListener('load', pump);
+  function want(url) {
+    var e = entry(url);
+    begin(e);
+    return e;
+  }
+  function prefetch(urls) {
+    queue = urls.map(entry).filter(function (e) { return !e.started; });
+    pump();
+  }
+  function releaseAll() {
+    queue = [];
+    Object.keys(cache).forEach(function (u) {
+      var e = cache[u];
+      if (e.started && !e.ok && !e.failed) active--;
+      e.img.onload = e.img.onerror = null;
+      e.img.removeAttribute('src');
+    });
+    cache = {};
+  }
+
+  function frameUrl(i) { return 'frames/' + region.id + '/' + years[i] + '.png'; }
+  // The close-ups also exist at Landsat's native 30 m (twice the map grid); used when the screen can show the difference.
+  function photoUrl(y) {
+    var u = 'photos/' + region.id + '/' + y;
+    return hdOn && sharpYears.indexOf(y) >= 0 && !isFailed(u + '@2x.jpg') ? u + '@2x.jpg' : u + '.jpg';   // a sharp photo that fails falls back to the 60 m one
+  }
+  function setHd() {
+    var was = hdOn;
+    hdOn = !!region && region.step === 1 && sharpYears.length > 0 && window.matchMedia('(min-width: 820px)').matches && (window.devicePixelRatio || 1) * canvas.clientWidth > region.width * 1.1;
+    return was !== hdOn;
+  }
+  function drawPhoto(img) {
+    if (pcv.width !== img.naturalWidth || pcv.height !== img.naturalHeight) { pcv.width = img.naturalWidth; pcv.height = img.naturalHeight; }
+    pcv.getContext('2d').drawImage(img, 0, 0);
+  }
+  function overlayUrl(y) { return 'overlay/' + region.id + '/' + y + '.png'; }
+  function futureUrl(i) { return 'future/' + region.id + '/' + String(fut.steps[i].drop_m) + '.png'; }
+  function ringsUrl() { return 'rings/' + region.id + '.png'; }
+  function hindUrl() { return 'hindcast/' + region.id + '.png'; }
+  function testOn() { return !!hind && mode === 'past' && view === 'test'; }
+  function isFailed(u) { return !!(cache[u] && cache[u].failed); }
+
+  // What the requested state needs on screen, with fallbacks for files that really failed.
+  function plan() {
+    var shore = $('shore').checked;
+    var id = region.id;
+    var p;
+    if (mode === 'future') {
+      var u = fidx > 0 ? futureUrl(fidx - 1) : frameUrl(years.length - 1);
+      return { kind: 'future', urls: [u], key: 'f|' + id + '|' + fidx, idx: idx, fidx: fidx };
+    }
+    var note = '';
+    if (testOn()) {
+      return { kind: 'test', urls: [hindUrl()], key: 't|' + id, idx: idx, fidx: fidx };
+    }
+    if (view === 'rings' && rings) {
+      var bu = photoUrl(rings.photo_year);
+      if (!isFailed(bu) && !isFailed(ringsUrl())) {
+        return { kind: 'rings', urls: [bu, ringsUrl()], key: 'r|' + id + '|' + idx + '|' + bu, base: 'r|' + bu, idx: idx, fidx: fidx };
+      }
+      note = t('noRings');
+    } else if (view === 'photo' && photosOn) {
+      var pu = photoUrl(years[idx]);
+      if (!isFailed(pu)) {
+        var ou = overlayUrl(years[idx]);
+        p = { kind: 'photo', urls: [pu], key: 'p|' + pu + '|' + (shore ? 1 : 0), idx: idx, fidx: fidx };
+        if (shore && !isFailed(ou)) p.urls.push(ou);
+        return p;
+      }
+      note = t('noPhoto', { y: years[idx] });
+    }
+    return { kind: 'map', urls: [frameUrl(idx)], key: 'm|' + id + '|' + idx, idx: idx, fidx: fidx, note: note };
+  }
+
+  function request() {
+    if (!region || !data) return;
+    var p = plan();
+    var ents = p.urls.map(want);
+    var pending = ents.some(function (e) { return !e.ok && !e.failed; });
+    loadingNow = pending;
+    if (pending) {
+      if (p.kind === 'photo' && shown && !shown.blank && shown.kind === 'photo' && shown.idx === p.idx && stage.dataset.drawnYear === String(years[p.idx])) { stage.dataset.swap = '1'; return; }   // same year already on screen: swap quietly when the new file lands
+      stage.classList.add('loading');
+      noteEl.textContent = t('loading', progressOf(p));
+      return;
+    }
+    stage.classList.remove('loading');
+    delete stage.dataset.swap;
+    if (p.key !== paintedKey) paint(p);
+    var f = ents[0];
+    if (p.kind === 'test') {
+      noteEl.textContent = f.failed ? t('noTestImage') : '';
+    } else if (p.kind === 'map' || p.kind === 'future') {
+      noteEl.textContent = f.failed ? t('noImage', { y: p.kind === 'future' ? fmtDrop(fut.steps[p.fidx - 1] ? fut.steps[p.fidx - 1].drop_m : 0) : years[p.idx] }) : (p.note || '');
+    } else {
+      noteEl.textContent = '';
+    }
+  }
+
+  function progressOf(p) {
+    var urls;
+    if (p.kind === 'map') urls = years.map(function (_, i) { return frameUrl(i); });
+    else if (p.kind === 'photo') urls = years.map(function (y) { return photoUrl(y); });
+    else if (p.kind === 'future') urls = fut.steps.map(function (_, i) { return futureUrl(i); });
+    else return {};
+    var n = urls.filter(function (u) { return cache[u] && (cache[u].ok || cache[u].failed); }).length;
+    return { n: n, m: urls.length };
+  }
+
+  function startPrefetch() {
+    if (!region) return;
+    var urls = [];
+    var order = years.map(function (_, i) { return i; }).sort(function (a, b) { return Math.abs(a - idx) - Math.abs(b - idx); });
+    if (mode === 'future') {
+      fut.steps.forEach(function (_, i) { urls.push(futureUrl(i)); });
+    } else if (testOn()) {
+      urls.push(hindUrl());
+    } else if (view === 'rings' && rings) {
+      urls.push(photoUrl(rings.photo_year), ringsUrl());
+    } else if (view === 'photo') {
+      var shore = $('shore').checked;
+      order.forEach(function (i) {
+        urls.push(photoUrl(years[i]));
+        if (shore) urls.push(overlayUrl(years[i]));
+      });
+    } else {
+      order.forEach(function (i) { urls.push(frameUrl(i)); });
+    }
+    prefetch(urls);
+  }
+
+  /* drawing */
+
+  function clearAll() {
+    [canvas, pcv, rcv, ocv].forEach(function (c) {
+      c.getContext('2d').clearRect(0, 0, c.width, c.height);
+    });
+    paintedKey = '';
+    baseKey = '';
+    lastPhoto = null;
+    hideGhost();
+  }
+
+  function buildRings(img) {
+    var w = img.naturalWidth, h = img.naturalHeight;
+    var c = document.createElement('canvas');
+    c.width = w; c.height = h;
+    var cx = c.getContext('2d');
+    cx.drawImage(img, 0, 0);
+    var src = cx.getImageData(0, 0, w, h);
+    var d = src.data;
+    var lookup = {};
+    ringYears.forEach(function (y, k) {
+      var hex = rings.colors[y];
+      lookup[parseInt(hex.slice(1), 16)] = k + 1;
+    });
+    var n = ringYears.length;
+    var lvl = new Uint8Array(w * h);
+    var i, a;
+    for (i = 0; i < lvl.length; i++) {
+      a = d[4 * i + 3];
+      if (a) lvl[i] = lookup[(d[4 * i] << 16) | (d[4 * i + 1] << 8) | d[4 * i + 2]] || n;
+    }
+    // widen the 1 px line so it survives being shown smaller than its native size
+    var wide = new Uint8Array(lvl);
+    var x, y;
+    for (y = 0; y < h; y++) {
+      for (x = 0; x < w; x++) {
+        i = y * w + x;
+        if (!lvl[i]) continue;
+        if (x > 0 && !wide[i - 1]) wide[i - 1] = lvl[i];
+        if (x < w - 1 && !wide[i + 1]) wide[i + 1] = lvl[i];
+        if (y > 0 && !wide[i - w]) wide[i - w] = lvl[i];
+        if (y < h - 1 && !wide[i + w]) wide[i + w] = lvl[i];
+      }
+    }
+    var out = cx.createImageData(w, h);
+    var rgb = ringYears.map(function (yr) {
+      var v = parseInt(rings.colors[yr].slice(1), 16);
+      return [v >> 16, (v >> 8) & 255, v & 255];
+    });
+    for (i = 0; i < wide.length; i++) {
+      if (!wide[i]) continue;
+      var col = rgb[wide[i] - 1];
+      out.data[4 * i] = col[0]; out.data[4 * i + 1] = col[1]; out.data[4 * i + 2] = col[2];
+    }
+    return { lvl: wide, out: out, w: w, h: h };
+  }
+
+  function drawRings(img, upTo) {
+    var R = ringsData[region.id];
+    if (!R || R.w !== rcv.width || R.h !== rcv.height) {
+      try {
+        R = ringsData[region.id] = buildRings(img);
+      } catch (e) {
+        R = ringsData[region.id] = null;
+      }
+    }
+    var rc = rcv.getContext('2d');
+    if (!R) {                          // pixels unreadable (file:// origin): show every ring
+      rc.clearRect(0, 0, rcv.width, rcv.height);
+      rc.drawImage(img, 0, 0, rcv.width, rcv.height);
+      return;
+    }
+    var thr = 0;
+    ringYears.forEach(function (y) { if (y <= upTo) thr++; });
+    var a = R.out.data, l = R.lvl, i;
+    for (i = 0; i < l.length; i++) a[4 * i + 3] = l[i] && l[i] <= thr ? 255 : 0;
+    rc.putImageData(R.out, 0, 0);
+  }
+
+  // Changing year in the photo view: the outgoing picture (photo, code tint, outline) is copied onto #xcv and faded out over the new one.
+  // #pcv and the overlays already hold the new year, so everything that reads them sees the truth at once.
+  var xcv = $('xcv'), xAnim = null, lastPhoto = null, REDUCED = window.matchMedia('(prefers-reduced-motion: reduce)');
+  function hideGhost() {
+    if (xAnim) { xAnim.cancel(); xAnim = null; }
+    xcv.style.visibility = 'hidden';
+  }
+  function ghostFrom(p) {
+    var prev = lastPhoto;
+    lastPhoto = { r: region.id, idx: p.idx };
+    hideGhost();
+    if (!prev || prev.r !== region.id || prev.idx === p.idx || code.raf || REDUCED.matches || !xcv.animate) return;   // same year (the 30 m file arriving) or a sweep running: no fade
+    var w = pcv.width, h = pcv.height, g = xcv.getContext('2d');
+    if (xcv.width !== w || xcv.height !== h) { xcv.width = w; xcv.height = h; } else g.clearRect(0, 0, w, h);
+    g.drawImage(pcv, 0, 0);
+    if (stage.classList.contains('code')) { g.imageSmoothingEnabled = false; g.drawImage(scv, 0, 0, w, h); g.imageSmoothingEnabled = true; }
+    g.drawImage(ocv, 0, 0, w, h);
+    xcv.style.visibility = 'visible';
+    xAnim = xcv.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 150, easing: 'ease-out' });
+    xAnim.onfinish = function () { xAnim = null; xcv.style.visibility = 'hidden'; };
+  }
+
+  function paint(p) {
+    setTimeout(watchLab, 0);   // after this frame's layout
+    var f = cache[p.urls[0]];
+    if (p.kind !== 'photo') { lastPhoto = null; hideGhost(); }
+    var cw = canvas.width, ch = canvas.height;
+    if (p.kind === 'map' || p.kind === 'future' || p.kind === 'test') {
+      if (f.ok) ctx.drawImage(f.img, 0, 0, cw, ch);
+      else ctx.clearRect(0, 0, cw, ch);
+    } else if (p.kind === 'photo') {
+      ghostFrom(p);
+      drawPhoto(f.img);
+      var oc = ocv.getContext('2d');
+      oc.clearRect(0, 0, ocv.width, ocv.height);
+      var o = p.urls[1] && cache[p.urls[1]];
+      if (o && o.ok) oc.drawImage(o.img, 0, 0, ocv.width, ocv.height);
+      baseKey = '';
+    } else {
+      if (baseKey !== p.base) {
+        drawPhoto(f.img);
+        baseKey = p.base;
+      }
+      drawRings(cache[p.urls[1]].img, years[p.idx]);
+    }
+    stage.dataset.kind = p.kind;
+    paintedKey = p.key;
+    shown = { kind: p.kind, idx: p.idx, fidx: p.fidx, blank: false };
+    stage.dataset.drawnYear = p.kind === 'future' ? 'f' + p.fidx : String(years[p.idx]);
+    render();
+    drawBoxes();
+    drawCode();
+    drawNames();   // the readout is up (or gone) now
+    if (!paint.first) {
+      paint.first = true;
+      setTimeout(startPrefetch, 0);
+    }
+  }
+
+  function fit() {
+    if (!region) return;
+    var row = window.matchMedia('(min-width: 820px)').matches, phone = window.matchMedia('(max-width: 699px)').matches;
+    var availW, availH;
+    availH = window.innerHeight - ($(row ? 'content' : 'map').getBoundingClientRect().top + window.pageYOffset) - 12;   // the rest of the first screen; in a row the map is sticky, so measure its container
+    availH = Math.max(MIN_MAP, availH);
+    if (phone) availH = Math.max(MIN_MAP, Math.min(availH, 0.7 * window.innerHeight));   // the picture runs edge to edge; a tall region is capped so the controls under it stay in reach
+    availW = row ? content.clientWidth - 340 - GAP : phone ? $('map').clientWidth : content.clientWidth;   // 340 is --panel, the least the side column gets
+    var ratio = region.width / region.height;
+    var h = Math.min(availH, availW / ratio);
+    var w = Math.max(1, Math.floor(h * ratio));
+    var hh = Math.max(1, Math.floor(h));
+    if (canvas.style.width === w + 'px' && canvas.style.height === hh + 'px') return;
+    canvas.style.width = w + 'px';
+    canvas.style.height = hh + 'px';
+    [pcv, rcv, ocv, scv, $('fcv'), $('xcv')].forEach(function (c) {
+      c.style.width = (w - 2) + 'px';
+      c.style.height = (hh - 2) + 'px';
+    });
+    drawBoxes(true);
+  }
+
+  /* island boxes */
+
+  function indexIslands(d) {
+    var by = {};
+    var list = d.islands.filter(function (it) { return it.new === true; });
+    list.forEach(function (it) {
+      Object.keys(it.years).forEach(function (y) {
+        (by[y] = by[y] || []).push({ it: it, e: it.years[y] });
+      });
+      var ys = Object.keys(it.years).map(Number).sort(function (a, b) { return a - b; });
+      var b = it.years[ys[ys.length - 1]].box;
+      it.cx = (b[0] + b[2]) / 2;
+      it.cy = (b[1] + b[3]) / 2;
+    });
+    return { list: list, byYear: by };
+  }
+
+  function inRegion(it, r) {
+    return it.cx >= r.x0 && it.cx < r.x0 + r.width * r.step && it.cy >= r.y0 && it.cy < r.y0 + r.height * r.step;
+  }
+
+  var tipOwner = null;
+
+  function placeTip(x, y) {      // x, y in client coordinates
+    var st = stage.getBoundingClientRect();
+    var px = x - st.left + 12;
+    var py = y - st.top + 14;
+    if (px + boxTip.offsetWidth > st.width) px = Math.max(0, x - st.left - 12 - boxTip.offsetWidth);
+    if (py + boxTip.offsetHeight > st.height) py = Math.max(0, y - st.top - 14 - boxTip.offsetHeight);
+    boxTip.style.left = px + 'px';
+    boxTip.style.top = py + 'px';
+  }
+  function openTip(box, text, x, y) {
+    tipOwner = box;
+    boxTip.textContent = text;
+    boxTip.style.display = '';
+    if (x == null) {
+      var r = box.getBoundingClientRect();
+      x = r.left + r.width / 2;
+      y = r.bottom;
+    }
+    placeTip(x, y);
+  }
+  function closeTip() {
+    tipOwner = null;
+    boxTip.style.display = 'none';
+  }
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && tipOwner) closeTip();
+  });
+  document.addEventListener('pointerdown', function (e) {
+    if (tipOwner && !(e.target.closest && e.target.closest('.box'))) closeTip();
+  });
+
+  var boxKey = '';
+
+  function drawBoxes(force) {
+    paintBoxes(force);
+    drawNames(force);   // after the island tags, which the names keep clear of
+  }
+  function paintBoxes(force) {
+    var W = boxLayer.clientWidth;
+    var on = isl && region && mode === 'past' && view !== 'test' && $('newisl').checked && shown && !shown.blank &&
+      region.x0 != null && region.y0 != null && region.step;
+    var year = on ? years[shown.idx] : 0;
+    var key = on ? [region.id, year, W, boxLayer.clientHeight, lang].join('|') : 'off';
+    if (key === boxKey && !force) return;
+    if (key === boxKey && tipOwner) return;
+    boxKey = key;
+    boxLayer.textContent = '';
+    closeTip();
+    if (!on) return;
+    var H = boxLayer.clientHeight;
+    var sc = W / region.width;
+    if (!sc) return;
+    var list = [];
+    (isl.byYear[year] || []).forEach(function (o) {
+      var b = o.e.box;
+      var ix0 = (b[0] - region.x0) / region.step, iy0 = (b[1] - region.y0) / region.step;
+      var ix1 = (b[2] - region.x0) / region.step, iy1 = (b[3] - region.y0) / region.step;
+      if (ix1 < 0 || iy1 < 0 || ix0 > region.width || iy0 > region.height) return;
+      list.push({
+        it: o.it, e: o.e,
+        l: ix0 * sc - PAD, t: iy0 * sc - PAD,
+        w: (ix1 - ix0) * sc + 2 * PAD, h: (iy1 - iy0) * sc + 2 * PAD
+      });
+    });
+    list.sort(function (a, b) { return b.e.km2 - a.e.km2; });   // big first, so small boxes sit on top
+
+    list.forEach(function (o) {
+      var it = o.it;
+      var d = document.createElement('div');
+      d.className = year === it.born ? 'box born' : 'box';
+      d.tabIndex = 0;
+      d.setAttribute('role', 'button');
+      d.style.left = o.l + 'px';
+      d.style.top = o.t + 'px';
+      d.style.width = o.w + 'px';
+      d.style.height = o.h + 'px';
+      var text = t('islTip', { born: it.born, area: fmtSmall(o.e.km2), y: year });
+      if (it.fate) text += '\n' + t('fate', { f: (T[lang].fates && T[lang].fates[it.fate]) || it.fate, end: it.ended });
+      d.setAttribute('aria-label', text.replace('\n', '. '));
+      var stamp = 0;
+      d.addEventListener('pointerenter', function (ev) { if (ev.pointerType === 'mouse') openTip(d, text, ev.clientX, ev.clientY); });
+      d.addEventListener('pointermove', function (ev) { if (ev.pointerType === 'mouse' && tipOwner === d) placeTip(ev.clientX, ev.clientY); });
+      d.addEventListener('pointerleave', function (ev) {
+        if (ev.pointerType === 'mouse' && tipOwner === d && document.activeElement !== d) closeTip();
+      });
+      d.addEventListener('focus', function () { stamp = Date.now(); openTip(d, text); });
+      d.addEventListener('blur', function () { if (tipOwner === d) closeTip(); });
+      d.addEventListener('click', function (ev) {
+        if (Date.now() - stamp < 500) { openTip(d, text, ev.clientX || null, ev.clientY); return; }   // the tap that focused it
+        if (tipOwner === d) closeTip(); else openTip(d, text, ev.clientX || null, ev.clientY);
+      });
+      boxLayer.appendChild(d);
+    });
+
+    var kept = [];
+    list.forEach(function (o) {
+      var near = kept.some(function (k) {
+        var gx = Math.max(k.l - (o.l + o.w), o.l - (k.l + k.w), 0);
+        var gy = Math.max(k.t - (o.t + o.h), o.t - (k.t + k.h), 0);
+        return Math.hypot(gx, gy) < LABEL_GAP;
+      });
+      if (near) return;
+      var p = document.createElement('div');
+      p.className = 'pill';
+      p.textContent = t('islTag', { y: o.it.born, area: fmtSmall(o.e.km2) });
+      boxLayer.appendChild(p);
+      var pw = p.offsetWidth, phh = p.offsetHeight;
+      var top = o.t - phh - 2;
+      if (top < 0) top = o.t + o.h + 2;
+      var pl = Math.max(0, Math.min(o.l, W - pw));
+      var pt = Math.min(top, H - phh);
+      var clash = kept.some(function (k) {
+        return pl < k.pl + k.pw + 2 && k.pl < pl + pw + 2 && pt < k.pt + k.ph + 2 && k.pt < pt + phh + 2;
+      });
+      if (clash) { boxLayer.removeChild(p); return; }
+      p.style.left = pl + 'px';
+      p.style.top = pt + 'px';
+      o.pl = pl; o.pt = pt; o.pw = pw; o.ph = phh;
+      kept.push(o);
+    });
+  }
+
+  /* charts */
+
+  function makeChart(host, o) {
+    var svg = document.createElementNS(NS, 'svg');
+    var tip = document.createElement('div');
+    tip.className = 'tip';
+    tip.style.display = 'none';
+    host.appendChild(svg);
+    host.appendChild(tip);
+    svg.setAttribute('role', 'img');
+
+    var m = { l: 48, r: 16, t: 8, b: o.xLabels ? 24 : 6 };
+    var W = 0, pw = 0;
+    var xs = o.xs;
+    var x0 = xs[0], x1 = xs[xs.length - 1];
+    var px, py;
+    var markLine, markDot, hoverG, hoverLine, hoverDot;
+
+    function draw() {
+      W = Math.max(host.clientWidth, 200);
+      svg.setAttribute('aria-label', o.label());
+      var H = o.height;
+      pw = W - m.l - m.r;
+      var ph = H - m.t - m.b;
+      var vals = o.values.filter(function (v) { return v !== null; });
+      var lo = vals.length ? Math.min.apply(null, vals) : 0;
+      var hi = vals.length ? Math.max.apply(null, vals) : 1;
+      if (o.band) vals.forEach(function (v) { var bd = o.band(v); lo = Math.min(lo, bd[0]); hi = Math.max(hi, bd[1]); });   // the axis holds the band's edges too
+      if (o.fromZero) { lo = Math.min(0, lo); hi = Math.max(0, hi); }
+      if (hi === lo) hi = lo + 1;
+      var step = niceStep((hi - lo) / 3);
+      var d0 = Math.floor(lo / step + 1e-9) * step;
+      var d1 = Math.ceil(hi / step - 1e-9) * step;
+      px = function (x) { return m.l + pw * (x - x0) / (x1 - x0); };
+      py = function (v) { return m.t + ph * (1 - (v - d0) / (d1 - d0)); };
+
+      var s = '<g class="grid">';
+      var k, tk;
+      for (k = 0; d0 + k * step <= d1 + step / 1000; k++) {
+        tk = d0 + k * step;
+        s += '<line x1="' + m.l + '" x2="' + (W - m.r) + '" y1="' + py(tk) + '" y2="' + py(tk) + '"/>';
+      }
+      var xt = o.ticks(pw);
+      xt.forEach(function (x) {
+        s += '<line x1="' + px(x) + '" x2="' + px(x) + '" y1="' + m.t + '" y2="' + (m.t + ph) + '"/>';
+      });
+      s += '</g><g class="axis"><line x1="' + m.l + '" x2="' + (W - m.r) + '" y1="' + (m.t + ph) + '" y2="' + (m.t + ph) + '"/></g>';
+
+      s += '<g>';
+      for (k = 0; d0 + k * step <= d1 + step / 1000; k++) {
+        tk = d0 + k * step;
+        s += '<text x="' + (m.l - 6) + '" y="' + py(tk) + '" dy="0.32em" text-anchor="end">' + fmtTick(tk, step) + '</text>';
+      }
+      if (o.xLabels) {
+        xt.forEach(function (x) {
+          s += '<text x="' + px(x) + '" y="' + (H - 6) + '" text-anchor="middle">' + o.fmtTick(x) + '</text>';
+        });
+      }
+      s += '</g>';
+
+      var d = '', run = [], dots = '';
+      function flush() {
+        if (run.length === 1) {
+          dots += '<circle cx="' + run[0][0] + '" cy="' + run[0][1] + '" r="2" fill="' + o.color + '"/>';
+        } else if (run.length > 1) {
+          d += 'M' + run.map(function (p) { return p[0].toFixed(1) + ' ' + p[1].toFixed(1); }).join('L');
+        }
+        run = [];
+      }
+      xs.forEach(function (x, i) {
+        var v = o.values[i];
+        if (v === null) flush();
+        else run.push([px(x), py(v)]);
+      });
+      flush();
+      if (o.band) {   // shaded range around the line, in the line's colour; the line is drawn over it
+        var bu = [], bl = [];
+        xs.forEach(function (x, i) {
+          if (o.values[i] === null) return;
+          var bd = o.band(o.values[i]);
+          bu.push(px(x).toFixed(1) + ' ' + py(bd[1]).toFixed(1));
+          bl.unshift(px(x).toFixed(1) + ' ' + py(bd[0]).toFixed(1));
+        });
+        s += '<path class="band" fill="' + o.color + '" d="M' + bu.concat(bl).join('L') + 'Z"/>';
+      }
+      s += '<path class="series" stroke="' + o.color + '" d="' + d + '"/>' + dots;
+      if (o.dots) {
+        xs.forEach(function (x, i) {
+          s += '<circle class="dot" cx="' + px(x) + '" cy="' + py(o.values[i]) + '" r="2.5" stroke="' + o.color + '" stroke-width="1.5"/>';
+        });
+      }
+
+      s += '<g class="hover" style="display:none"><line y1="' + m.t + '" y2="' + (m.t + ph) + '"/>' +
+        '<circle class="halo" r="4" fill="' + o.color + '" stroke-width="2"/></g>';
+      s += '<g class="mark"><line y1="' + m.t + '" y2="' + (m.t + ph) + '"/>' +
+        '<circle class="halo" r="4" fill="' + o.color + '" stroke-width="2"/></g>';
+
+      svg.setAttribute('width', W);
+      svg.setAttribute('height', H);
+      svg.innerHTML = s;
+      hoverG = svg.querySelector('.hover');
+      hoverLine = hoverG.querySelector('line');
+      hoverDot = hoverG.querySelector('circle');
+      markLine = svg.querySelector('.mark line');
+      markDot = svg.querySelector('.mark circle');
+      place(markLine, markDot, o.getIdx());
+    }
+
+    function place(line, dot, i) {
+      var x = px(xs[i]);
+      var v = o.values[i];
+      line.setAttribute('x1', x);
+      line.setAttribute('x2', x);
+      if (v === null) {
+        dot.style.display = 'none';
+      } else {
+        dot.style.display = '';
+        dot.setAttribute('cx', x);
+        dot.setAttribute('cy', py(v));
+      }
+    }
+
+    function nearest(e) {
+      var r = svg.getBoundingClientRect();
+      var xv = x0 + (e.clientX - r.left - m.l) / pw * (x1 - x0);
+      var best = 0;
+      xs.forEach(function (x, i) {
+        if (Math.abs(x - xv) < Math.abs(xs[best] - xv)) best = i;
+      });
+      return best;
+    }
+
+    svg.addEventListener('pointermove', function (e) {
+      var i = nearest(e);
+      var v = o.values[i];
+      place(hoverLine, hoverDot, i);
+      hoverG.style.display = '';
+      tip.textContent = o.fmtX(xs[i]) + ': ' + (v === null ? t('noData') : o.fmtTip(v));
+      tip.style.display = '';
+      var x = px(xs[i]);
+      tip.style.left = x + 'px';
+      tip.style.transform = x > W / 2 ? 'translateX(calc(-100% - 8px))' : 'translateX(8px)';
+    });
+    svg.addEventListener('pointerleave', function () {
+      hoverG.style.display = 'none';
+      tip.style.display = 'none';
+    });
+    svg.addEventListener('click', function (e) {
+      o.onPick(nearest(e));
+    });
+
+    var lastW = 0;
+    new ResizeObserver(function () {
+      if (host.clientWidth === lastW) return;
+      lastW = host.clientWidth;
+      draw();
+    }).observe(host);
+
+    draw();
+    return {
+      mark: function (i) { place(markLine, markDot, i); },
+      redraw: draw,
+      setValues: function (v) { o.values = v; draw(); }
+    };
+  }
+
+  /* places: how far the water's edge has moved at named places */
+
+  var PLACES_MAX = 12;
+  var RING_MS = 4000;
+
+  function fmtDist(m) {
+    return m >= 1000 ? nf(m / 1000, 1) + ' km' : nf(m, 0) + ' m';
+  }
+
+  /* point probe */
+
+  function loadHistory(r) {
+    hist = null;
+    hideProbe();
+    drawCode();
+    stage.classList.remove('probe-on');
+    if (!histYears) return;
+    var parts = [null, null], left = 2;
+    ['a', 'b'].forEach(function (name, k) {
+      var img = new Image();
+      img.onload = function () {
+        var c = document.createElement('canvas');
+        c.width = img.naturalWidth; c.height = img.naturalHeight;
+        var cx = c.getContext('2d', { willReadFrequently: true });
+        cx.drawImage(img, 0, 0);
+        parts[k] = cx.getImageData(0, 0, c.width, c.height);
+        if (--left || region !== r) return;
+        hist = { a: parts[0].data, b: parts[1].data, w: parts[0].width, h: parts[0].height };
+        stage.classList.add('probe-on');
+        drawCode();
+        render();
+      };
+      img.src = 'history/' + r.id + '_' + name + '.png';
+    });
+  }
+  function loadSecond(r) {
+    sec = null;
+    if (!second) return;             // second.json still on its way: start() calls this again
+    stage.dataset.second = '';
+    if (second.regions.indexOf(r.id) < 0) return;
+    stage.dataset.second = 'wait';   // share.js waits on this before taking a still
+    var img = new Image();
+    img.onerror = function () { if (region === r) stage.dataset.second = ''; };
+    img.onload = function () {
+      if (region !== r) return;
+      var c = document.createElement('canvas');
+      c.width = img.naturalWidth; c.height = img.naturalHeight;
+      var cx = c.getContext('2d', { willReadFrequently: true });
+      cx.drawImage(img, 0, 0);
+      var px = cx.getImageData(0, 0, c.width, c.height).data, d = new Uint8Array(c.width * c.height);
+      for (var i = 0; i < d.length; i++) d[i] = px[i * 4] > 127 ? 1 : 0;
+      sec = { id: r.id, w: c.width, h: c.height, d: d };
+      stage.dataset.second = '1';
+      if (codeOk()) { drawCode(); render(); }
+    };
+    img.src = 'second/' + r.id + '_' + second.year + '.png';
+  }
+  function secOn() { return !!sec && !!hist && sec.id === region.id && sec.w === hist.w && sec.h === hist.h && shown.kind === 'photo' && codeYear() === second.year; }
+  /* code view: tint what the code called water, reveal it with a scan, count as it goes */
+
+  function codeOk() { return !!hist && $('codeview').checked && !!shown && !shown.blank && (shown.kind === 'photo' || shown.kind === 'rings'); }
+  function codeYear() { return shown.kind === 'rings' ? rings.photo_year : years[shown.idx]; }   // the mask must match the photo underneath
+  function drawCode(rescan) {
+    var on = codeOk();
+    stage.classList.toggle('code', on);
+    $('readout').hidden = !on;
+    if (!on) { stopScan(); code.key = ''; code.scanKey = ''; code.cum = code.cumDry = code.cumDis = null; code.prev = null; code.changed = null; return; }
+    var k = histYears.indexOf(codeYear());
+    var k0 = shown.kind === 'photo' && codeYear() > baseline ? histYears.indexOf(baseline) : -1;   // third class: water in the baseline year, land now
+    var s2 = secOn() ? sec.d : null;
+    var key = region.id + '|' + k + '|' + k0 + '|' + (s2 ? 1 : 0);
+    if (key !== code.key) {
+      var pv = code.prev, stepped = pv && pv.r === region.id && pv.kind === shown.kind && pv.k !== k;   // only a change of year, not a new region, view or layer
+      var kp = stepped && !noScan && shown.kind === 'photo' && k > 0 ? k - 1 : -1;
+      code.prev = { r: region.id, kind: shown.kind, k: k };   // while stepping through years: flash what changed since the year before
+      var srcP = kp < 24 ? hist.a : hist.b, bitP = kp < 24 ? kp : kp - 24, fimg = kp >= 0 ? $('fcv').getContext('2d').createImageData(hist.w, hist.h) : null, nch = 0;
+      var w = hist.w, h = hist.h, src = k < 24 ? hist.a : hist.b, bit = k < 24 ? k : k - 24;
+      var src0 = k0 < 24 ? hist.a : hist.b, bit0 = k0 < 24 ? k0 : k0 - 24;
+      var cumDis = s2 ? new Uint32Array(hist.w + 1) : null;
+      var cls = new Uint8Array(w * h);   // class per pixel (1 water, 2 dried), for the magnifier
+      var img = scv.getContext('2d').createImageData(w, h), d = img.data, cum = new Uint32Array(w + 1), cumDry = k0 >= 0 && k >= 0 ? new Uint32Array(w + 1) : null;
+      for (var x = 0; x < w; x++) {
+        var n = 0, nd = 0, n2 = 0;
+        for (var y = 0; y < h; y++) {
+          var i = (y * w + x) * 4;
+          if (fimg) {
+            var was = (srcP[i] | srcP[i + 1] << 8 | srcP[i + 2] << 16) >> bitP & 1, is = (src[i] | src[i + 1] << 8 | src[i + 2] << 16) >> bit & 1;
+            if (was !== is) { var f = fimg.data; nch++; if (was) { f[i] = 0xFF; f[i + 1] = 0xE1; f[i + 2] = 0x4D; } else { f[i] = 0x3B; f[i + 1] = 0x6F; f[i + 2] = 0xB6; } f[i + 3] = 255; }
+          }
+          if (k >= 0 && (src[i] | src[i + 1] << 8 | src[i + 2] << 16) >> bit & 1) { d[i] = 0x3B; d[i + 1] = 0x6F; d[i + 2] = 0xB6; d[i + 3] = 150; n++; cls[y * w + x] = 1; }
+          else if (cumDry && (src0[i] | src0[i + 1] << 8 | src0[i + 2] << 16) >> bit0 & 1) { d[i] = 0xC8; d[i + 1] = 0x55; d[i + 2] = 0x3D; d[i + 3] = 175; nd++; cls[y * w + x] = 2; }
+          if (s2 && (cls[y * w + x] === 1 ? 1 : 0) !== s2[y * w + x]) { d[i] = 0x7D; d[i + 1] = 0x3C; d[i + 2] = 0xC8; d[i + 3] = 255; n2++; }   // the two methods disagree here
+        }
+        cum[x + 1] = cum[x] + n;
+        if (cumDry) cumDry[x + 1] = cumDry[x] + nd;
+        if (cumDis) cumDis[x + 1] = cumDis[x] + n2;
+      }
+      scv.getContext('2d').putImageData(img, 0, 0);
+      var fc = $('fcv'); fc.classList.remove('go'); if (!(pv && pv.r === region.id && pv.kind === shown.kind && pv.k === k)) code.changed = null;   // keep the count when only a layer arrived
+      if (fimg) { fc.getContext('2d').putImageData(fimg, 0, 0); void fc.offsetWidth; fc.classList.add('go'); code.changed = nch; }
+      code.key = key; code.cum = cum; code.cumDry = cumDry; code.cumDis = cumDis; code.cls = cls;
+    }
+    var sk = region.id + '|' + shown.kind;
+    if (rescan || sk !== code.scanKey) { code.scanKey = sk; startScan(); } else if (!code.raf) setScan(1);
+    if (probeAt && probeOk()) drawProbe();   // render() ran before this year's mask existed
+  }
+  function setScan(p) {
+    code.p = p;
+    drawMag(p);
+    if (probeAt && pmag.isConnected && hist) drawProbeMag();
+    stage.style.setProperty('--scan', p);
+    $('sweep').hidden = p >= 1;
+    var w = hist.w, col = Math.min(w, Math.round(p * w)), seen = col * hist.h, wet = code.cum[col];
+    var isles = null, islAll = 0;
+    if (isl && region.step && $('newisl').checked) {
+      islAll = isl.list.filter(function (it) { return inRegion(it, region); }).length;   // same total as the line under the numbers
+      isles = (isl.byYear[years[shown.idx]] || []).filter(function (o) {
+        var cx = ((o.e.box[0] + o.e.box[2]) / 2 - region.x0) / region.step, cy = ((o.e.box[1] + o.e.box[3]) / 2 - region.y0) / region.step;
+        return cx >= 0 && cx < col && cy >= 0 && cy < region.height;
+      }).length;
+    }
+    var tight = stage.clientWidth < 420, tiny = stage.clientWidth < 340;   // the short form on a phone and on the narrow whole-coast picture
+    var pad = function (v) { v = nf(v, 0); return tight ? v : ('          ' + v).slice(-Math.max(9, v.length)); };
+    if (code.hold) { $('readout').textContent = t('reading', { y: codeYear() }); gateNames(); return; }
+    $('readout').textContent = (function (s) { if (code.cumDis && !tiny && seen) s += t('agrees', { pc: nf(100 * (1 - code.cumDis[col] / seen), 1) }); return code.changed == null || tight || p < 1 ? s : s + t('changed', { n: nf(code.changed, 0), y: codeYear() - 1 }); })(t('readout', { c: tight, y: codeYear(), m: 60 * (region.step || 1), s: pad(seen), w: pad(wet), pc: seen ? nf(100 * wet / seen, 1) : nf(0, 1), i: isles, n: islAll, d: code.cumDry ? pad(code.cumDry[col]) : null, b: baseline }));
+    gateNames();   // after the text: the names keep clear of the box at its final size
+    if (p >= 1) drawNames();
+  }
+  // Magnifier beside the scan line: 15 x 15 map cells (60 m each; the sharp photo has 2 x 2 pixels per cell) where the line crosses the shore, each cell tinted by its class,
+  // with every water / land edge traced in the shoreline yellow.
+  function drawMag(p) {
+    var m = $('mag'), w = hist.w, h = hist.h, col = Math.min(w - 1, Math.round(p * w));
+    if (!(p > 0 && p < 1) || !code.cls) { m.classList.remove('on'); return; }
+    var ty = -1, best = 1e9;                               // this column's water / land edge nearest to where the magnifier already is
+    for (var yy = 1; yy < h; yy++) {
+      if ((code.cls[yy * w + col] === 1) === (code.cls[(yy - 1) * w + col] === 1)) continue;
+      var dd = code.magY == null ? yy : Math.abs(yy - code.magY);
+      if (dd < best) { best = dd; ty = yy; }
+    }
+    if (ty < 0) { m.classList.remove('on'); return; }      // open sea or all land: nothing to trace
+    var size = stage.clientWidth < 420 ? 90 : 120, W = stage.clientWidth, H = stage.clientHeight;
+    var lim = 6 * h / H;                                   // at most 6 screen pixels a frame, so it glides along the shore
+    code.magY = code.magY == null ? ty : code.magY + Math.max(-lim, Math.min(lim, ty - code.magY));
+    var cy = Math.max(7, Math.min(h - 8, Math.round(code.magY))), cx = Math.max(7, Math.min(w - 8, col - 4));   // a little behind the line, so most of it is already read
+    var lx = 1 + (W - 2) * p, left = lx + 16 + size > W - 4 ? lx - 16 - size : lx + 16;
+    m.style.width = m.style.height = size + 'px';
+    m.style.left = Math.max(4, left) + 'px';
+    m.style.top = Math.max(4, Math.min(H - size - 6, 1 + (H - 2) * cy / h - size / 2)) + 'px';
+    paintMag(m, cx, cy, col, code.cls, null);
+    m.classList.add('on');
+  }
+  // What both magnifiers draw: 15 x 15 map cells centred on (cx, cy) from the photo canvas, each cell tinted by its class (cls may be null),
+  // water / land edges traced in the shoreline yellow. Cells right of column col count as unread. mark {i, j}: a cell to box.
+  function paintMag(m, cx, cy, col, cls, mark) {
+    var N = 15, w = hist.w, g = m.getContext('2d'), c = m.width / N, sx = pcv.width / w, sy = pcv.height / hist.h;
+    g.imageSmoothingEnabled = false;
+    g.drawImage(pcv, (cx - 7) * sx, (cy - 7) * sy, N * sx, N * sy, 0, 0, m.width, m.height);
+    var at = function (i, j) { return cls ? cls[(cy - 7 + j) * w + cx - 7 + i] : 0; };
+    for (var j = 0; j < N; j++) for (var i = 0; i < N; i++) {
+      var k = at(i, j);
+      if (cx - 7 + i > col) continue;                      // right of the line is still unread
+      if (k) { g.fillStyle = k === 1 ? 'rgba(59,111,182,.59)' : 'rgba(200,85,61,.69)'; g.fillRect(i * c, j * c, c, c); }
+    }
+    g.strokeStyle = 'rgba(255,255,255,.25)'; g.lineWidth = 1; g.beginPath();
+    for (var q = 1; q < N; q++) { g.moveTo(q * c, 0); g.lineTo(q * c, m.height); g.moveTo(0, q * c); g.lineTo(m.width, q * c); }
+    g.stroke();
+    g.strokeStyle = '#ffe14d'; g.lineWidth = 4; g.beginPath();
+    for (j = 0; j < N; j++) for (i = 0; i < N; i++) {
+      if (cx - 7 + i > col) continue;
+      var a = at(i, j) === 1;
+      if (i + 1 < N && cx - 6 + i <= col && a !== (at(i + 1, j) === 1)) { g.moveTo((i + 1) * c, j * c); g.lineTo((i + 1) * c, (j + 1) * c); }
+      if (j + 1 < N && a !== (at(i, j + 1) === 1)) { g.moveTo(i * c, (j + 1) * c); g.lineTo((i + 1) * c, (j + 1) * c); }
+    }
+    g.stroke();
+    if (mark) {                                            // the clicked cell: the same black box with a white halo as on the picture
+      g.lineJoin = 'miter'; g.strokeStyle = '#fff'; g.lineWidth = 4; g.strokeRect(mark.i * c + 2, mark.j * c + 2, c - 4, c - 4);
+      g.strokeStyle = '#111'; g.lineWidth = 2; g.strokeRect(mark.i * c + 2, mark.j * c + 2, c - 4, c - 4);
+    }
+  }
+  function stopScan() {
+    if (code.raf) cancelAnimationFrame(code.raf);
+    code.raf = 0; code.hold = false;
+    $('mag').classList.remove('on');
+    stage.style.setProperty('--scan', 1);
+    $('sweep').hidden = true;
+    gateNames();
+  }
+  function startScan() {
+    stopScan();
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || noScan) { setScan(1); return; }
+    var t0 = 0, HOLD = 500, DUR = 3200;   // a beat on the untouched photo, then a steady sweep
+    var step = function (now) {
+      if (!codeOk()) { stopScan(); return; }
+      if (!t0) t0 = now;
+      var p = Math.max(0, Math.min(1, (now - t0 - HOLD) / DUR));
+      code.hold = now - t0 < HOLD;
+      setScan(p);
+      code.raf = p < 1 ? requestAnimationFrame(step) : 0;
+    };
+    code.hold = true; code.magY = null;
+    setScan(0);
+    code.raf = requestAnimationFrame(step);
+  }
+  $('rescan').addEventListener('click', function () { if (codeOk()) drawCode(true); });
+  $('codeview').addEventListener('change', function () { drawCode(); drawNames(); render(); syncUrl(); });
+
+  function probeOk() { return !!hist && mode === 'past' && view !== 'test'; }
+  function hideProbe() {
+    probeAt = null;
+    $('probe').hidden = true;
+    $('probe-mark').hidden = true;
+  }
+  function moveProbe(x, y) {     // x, y in client coordinates
+    if (!probeOk()) return;
+    var r = canvas.getBoundingClientRect();
+    var fx = (x - r.left - 1) / (r.width - 2), fy = (y - r.top - 1) / (r.height - 2);
+    if (!(fx >= 0 && fx < 1 && fy >= 0 && fy < 1)) { hideProbe(); return; }
+    probeAt = { fx: fx, fy: fy };
+    drawProbe();
+  }
+  var pmag = document.createElement('canvas');   // the probe card's magnifier; the card is rebuilt on every move, this node is reused
+  pmag.className = 'pmag'; pmag.width = pmag.height = 240; pmag.setAttribute('aria-hidden', 'true');
+  function magOk() { return !!shown && !shown.blank && (shown.kind === 'photo' || shown.kind === 'rings') && pcv.width > 10; }   // only where the photo is what is on screen
+  function drawProbeMag() {
+    var w = hist.w, h = hist.h, x = Math.min(w - 1, Math.floor(probeAt.fx * w)), y = Math.min(h - 1, Math.floor(probeAt.fy * h));
+    var cx = Math.max(7, Math.min(w - 8, x)), cy = Math.max(7, Math.min(h - 8, y));   // near the edge the window stops at the edge and the box moves off centre
+    var tint = code.cum && shown.kind !== 'rings';        // in Shorelines the mask belongs to the photo year, not the slider year the card reports: photo and grid only
+    paintMag(pmag, cx, cy, code.cum && code.p < 1 ? Math.round(code.p * w) : w, tint ? code.cls : null, { i: x - cx + 7, j: y - cy + 7 });
+  }
+  function drawProbe() {
+    var i = (Math.floor(probeAt.fy * hist.h) * hist.w + Math.floor(probeAt.fx * hist.w)) * 4;
+    var lo = hist.a[i] | hist.a[i + 1] << 8 | hist.a[i + 2] << 16;
+    var hi = hist.b[i] | hist.b[i + 1] << 8 | hist.b[i + 2] << 16;
+    var bits = histYears.map(function (_, k) { return k < 24 ? lo >> k & 1 : hi >> (k - 24) & 1; });
+    var n = bits.length, wet = 0, changes = 0, at = 0, lastWet = 0;
+    bits.forEach(function (b, k) {
+      wet += b;
+      if (b) lastWet = k;
+      if (k && b !== bits[k - 1]) { changes++; at = k; }
+    });
+    var verdict = wet === n ? t('probeSea', { n: n }) : wet === 0 ? t('probeLand', { n: n })
+      : changes === 1 ? t(bits[0] ? 'probeDried' : 'probeFlooded', { a: histYears[at - 1], b: histYears[at] })
+      : t('probeMixed', { n: changes, y: histYears[lastWet] });
+    var cur = histYears.indexOf(years[idx]);
+    var card = $('probe'), mark = $('probe-mark');
+    card.textContent = '';
+    if (magOk()) { card.appendChild(pmag); drawProbeMag(); }
+    var add = function (cls, text) { var d = document.createElement('div'); d.className = cls; if (text) d.textContent = text; card.appendChild(d); return d; };
+    add('verdict', verdict);
+    if (cur >= 0) add('now', t('probeYear', { y: histYears[cur], w: bits[cur] }));
+    var strip = add('strip');
+    bits.forEach(function (b, k) {
+      var c = document.createElement('i');
+      c.className = (b ? 'w' : '') + (k === cur ? ' cur' : '');
+      strip.appendChild(c);
+    });
+    var ends = add('ends');
+    [histYears[0], histYears[n - 1]].forEach(function (y) { var e = document.createElement('span'); e.textContent = y; ends.appendChild(e); });
+    mark.style.left = 'calc(1px + (100% - 2px) * ' + probeAt.fx + ')';
+    mark.style.top = 'calc(1px + (100% - 2px) * ' + probeAt.fy + ')';
+    mark.hidden = false;
+    card.hidden = false;
+    var st = stage.getBoundingClientRect();
+    var px = 1 + (st.width - 2) * probeAt.fx + 16, py = 1 + (st.height - 2) * probeAt.fy + 16;
+    if (px + card.offsetWidth > st.width) px = Math.max(0, px - 32 - card.offsetWidth);
+    if (py + card.offsetHeight > st.height) py = Math.max(0, py - 32 - card.offsetHeight);
+    card.style.left = px + 'px';
+    card.style.top = py + 'px';
+  }
+  canvas.addEventListener('pointermove', function (e) { if (e.pointerType === 'mouse') moveProbe(e.clientX, e.clientY); });
+  canvas.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') hideProbe(); });
+  canvas.addEventListener('pointerdown', function (e) { if (e.pointerType !== 'mouse') moveProbe(e.clientX, e.clientY); });
+  document.addEventListener('pointerdown', function (e) { if (probeAt && e.target !== canvas) hideProbe(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && probeAt) hideProbe(); });
+
+  function hideRing() {
+    clearTimeout(ringTimer);
+    $('ring').hidden = true;
+  }
+
+  function regionFor(pl) {
+    var holds = function (r) {
+      var x = pl.x - r.x0, y = pl.y - r.y0;
+      return x >= 0 && y >= 0 && x < r.width * r.step && y < r.height * r.step;
+    };
+    if (region && region.id !== 'coast' && holds(region)) return region;
+    return regions.filter(function (r) { return r.id !== 'coast' && holds(r); })[0] ||
+      regions.filter(function (r) { return r.id === 'coast'; })[0] || region;
+  }
+
+  function showPlace(pl) {
+    var r = regionFor(pl);
+    if (r !== region) { setPlaying(false); setRegion(r); }
+    var ring = $('ring');
+    ring.style.left = 'calc(1px + (100% - 2px) * ' + ((pl.x - r.x0) / r.step / r.width) + ')';
+    ring.style.top = 'calc(1px + (100% - 2px) * ' + ((pl.y - r.y0) / r.step / r.height) + ')';
+    ring.hidden = false;
+    clearTimeout(ringTimer);
+    ringTimer = setTimeout(hideRing, RING_MS);
+    var box = stage.getBoundingClientRect();
+    if (box.top < 0 || box.bottom > window.innerHeight) stage.scrollIntoView({ block: 'nearest' });
+  }
+
+  // The places the side list shows; the names on the picture are drawn from the same set.
+  function listedPlaces() {
+    return places ? places.places.filter(function (p) { return p.measurable && p.retreat_m > 0; }).slice(0, PLACES_MAX) : [];
+  }
+
+  var NAME_CANDS = [[12, -12], [12, 12], [-12, -12], [-12, 12], [14, 0], [-14, 0], [0, -16], [0, 16], [30, -24], [30, 24], [-30, -24], [-30, 24], [44, 0], [-44, 0]];   // leader offsets, tried in order
+
+  function nameRect(it, c) {
+    var gap = 3, l, t;
+    if (c[0] > 0) { l = it.x + c[0] + gap; t = it.y + c[1] - it.h / 2; }
+    else if (c[0] < 0) { l = it.x + c[0] - gap - it.w; t = it.y + c[1] - it.h / 2; }
+    else { l = it.x - it.w / 2; t = c[1] < 0 ? it.y + c[1] - gap - it.h : it.y + c[1] + gap; }
+    return { l: l, t: t, r: l + it.w, b: t + it.h, ex: it.x + c[0], ey: it.y + c[1] };
+  }
+  function rectsMeet(a, b, pad) { return !(a.r + pad <= b.l || b.r + pad <= a.l || a.b + pad <= b.t || b.b + pad <= a.t); }
+  function inRect(x, y, r, pad) { return x >= r.l - pad && x <= r.r + pad && y >= r.t - pad && y <= r.b + pad; }
+
+  // Names only while the sweep is not running; the readout box is read once the sweep is over, so it is the size it stays.
+  function gateNames() {
+    var sweeping = !$('sweep').hidden;
+    namesEl.style.visibility = sweeping ? 'hidden' : '';
+    if (sweeping) nameGated = true;
+    else if (nameGated) { nameGated = false; drawNames(); }
+  }
+
+  function drawNames(force) {
+    var ro = $('readout'), rh = !ro.hidden;
+    var on = !!places && !!region && mode === 'past' && !!shown && !shown.blank && (shown.kind === 'photo' || shown.kind === 'rings') && region.x0 != null && region.y0 != null && !!region.step;
+    var W = namesEl.clientWidth, H = namesEl.clientHeight;
+    var max = window.matchMedia('(max-width: 699px)').matches ? 3 : 6;
+    var key = on && W && H ? [region.id, W, H, lang, max, rh ? ro.offsetWidth + 'x' + ro.offsetHeight : 0, boxKey].join('|') : 'off';
+    if (key === nameKey && !force) return;
+    nameKey = key;
+    namesEl.textContent = '';
+    nameEls = {};
+    if (key === 'off') return;
+    var list = listedPlaces().filter(function (p) {
+      var x = p.x - region.x0, y = p.y - region.y0;
+      return x >= 0 && y >= 0 && x < region.width * region.step && y < region.height * region.step;
+    }).sort(function (a, b) { return b.retreat_m - a.retreat_m; }).slice(0, max);
+    var svg = document.createElementNS(NS, 'svg');
+    svg.setAttribute('class', 'nm-lines');
+    namesEl.appendChild(svg);
+    var items = list.map(function (p) {
+      var el = document.createElement('span');
+      el.className = 'nm-t';
+      el.textContent = lang === 'az' ? p.name_az : p.name_en;
+      namesEl.appendChild(el);
+      return { p: p, el: el, w: el.offsetWidth, h: el.offsetHeight, x: (p.x - region.x0) / region.step / region.width * W, y: (p.y - region.y0) / region.step / region.height * H };
+    });
+    var blocks = [];   // the readout, the island boxes and tags, and every label already placed
+    if (rh) blocks.push({ l: ro.offsetLeft - 1, t: ro.offsetTop - 1, r: ro.offsetLeft - 1 + ro.offsetWidth, b: ro.offsetTop - 1 + ro.offsetHeight });
+    Array.prototype.forEach.call(boxLayer.children, function (d) { blocks.push({ l: d.offsetLeft, t: d.offsetTop, r: d.offsetLeft + d.offsetWidth, b: d.offsetTop + d.offsetHeight }); });
+    var trail = [];    // points along the leaders already drawn
+    items.forEach(function (it) {
+      var got = null;
+      if (!blocks.some(function (b) { return inRect(it.x, it.y, b, 5); })) {
+        NAME_CANDS.some(function (c) {
+          var r = nameRect(it, c);
+          if (r.l < 3 || r.t < 3 || r.r > W - 3 || r.b > H - 3) return false;
+          if (blocks.some(function (b) { return rectsMeet(r, b, 3); })) return false;
+          if (items.some(function (o) { return inRect(o.x, o.y, r, 5); })) return false;   // no label sits on anyone's dot
+          if (trail.some(function (q) { return inRect(q[0], q[1], r, 2); })) return false;
+          for (var k = 1; k <= 4; k++) {
+            var qx = it.x + (r.ex - it.x) * k / 4, qy = it.y + (r.ey - it.y) * k / 4;
+            if (blocks.some(function (b) { return inRect(qx, qy, b, 2); })) return false;
+          }
+          got = r;
+          return true;
+        });
+      }
+      if (!got) { it.el.remove(); return; }
+      it.el.style.left = got.l + 'px';
+      it.el.style.top = got.t + 'px';
+      blocks.push(got);
+      for (var k = 0; k <= 4; k++) trail.push([it.x + (got.ex - it.x) * k / 4, it.y + (got.ey - it.y) * k / 4]);
+      [['#fff', 3], ['#111', 1]].forEach(function (st) {
+        var ln = document.createElementNS(NS, 'line');
+        ln.setAttribute('x1', it.x); ln.setAttribute('y1', it.y); ln.setAttribute('x2', got.ex); ln.setAttribute('y2', got.ey);
+        ln.setAttribute('stroke', st[0]); ln.setAttribute('stroke-width', st[1]);
+        svg.appendChild(ln);
+      });
+      var d = document.createElement('span');
+      d.className = 'nm-d';
+      d.style.left = (it.x - 2) + 'px';
+      d.style.top = (it.y - 2) + 'px';
+      namesEl.appendChild(d);
+      var key2 = it.p.x + ',' + it.p.y;
+      nameEls[key2] = it.el;
+      if (nameHot === key2) it.el.classList.add('hot');
+    });
+  }
+
+  // A row of the side list under the pointer or focus makes its name on the picture bold.
+  function hotName(p, on) {
+    var k = p.x + ',' + p.y;
+    nameHot = on ? k : '';
+    if (nameEls[k]) nameEls[k].classList.toggle('hot', on);
+  }
+
+  function renderPlaces() {
+    var sec = $('places');
+    var list = listedPlaces();
+    nameKey = '';
+    drawNames();
+    sec.hidden = !list.length;
+    if (!list.length) return;
+    var top = Math.max.apply(null, list.map(function (p) { return p.retreat_m; }));
+    var ul = $('places-list');
+    ul.textContent = '';
+    ul.setAttribute('aria-label', t('placesList'));
+    list.forEach(function (p) {
+      var li = document.createElement('li');
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'place';
+      var nm = document.createElement('span');
+      nm.className = 'nm';
+      nm.textContent = lang === 'az' ? p.name_az : p.name_en;
+      var val = document.createElement('span');
+      val.className = 'val';
+      val.textContent = fmtDist(p.retreat_m);
+      var bar = document.createElement('span');
+      bar.className = 'bar';
+      bar.setAttribute('aria-hidden', 'true');
+      var fill = document.createElement('i');
+      fill.style.width = (p.retreat_m / top * 100) + '%';
+      bar.appendChild(fill);
+      b.appendChild(nm);
+      b.appendChild(val);
+      b.appendChild(bar);
+      b.addEventListener('click', function () { showPlace(p); });
+      b.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') hotName(p, true); });
+      b.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') hotName(p, false); });
+      b.addEventListener('focus', function () { hotName(p, true); });
+      b.addEventListener('blur', function () { hotName(p, false); });
+      li.appendChild(b);
+      ul.appendChild(li);
+    });
+    $('t-places').textContent = t('placesTitle', { b: places.baseline_year });
+    $('places-note').textContent = t('placesNote', { res: places.resolution_m || 60, min: 2 * (places.resolution_m || 60) });
+    $('places-credit').textContent = t('placesCredit');
+  }
+
+  function loadPlaces() {
+    fetch('places.json')
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (j) {
+        places = j && Array.isArray(j.places) ? j : null;
+        renderPlaces();
+        placesDone = true;
+      })
+      .catch(function () { placesDone = true; /* the section stays hidden */ });
+  }
+
+  /* page state */
+
+  // tw = { v, f, year, ctx, hand }: the figure's number, how to print it, and whether this change came from a hand on the slider.
+  var numState = {};
+  function setNumber(id, text, cls, rel, tw) {
+    var box = $(id), v = box.querySelector('.value'), st = numState[id] || (numState[id] = {});
+    var from = st.raf ? st.cur : st.v;   // a count in flight carries on from where it is
+    if (st.raf) { cancelAnimationFrame(st.raf); st.raf = 0; }
+    var old = box.querySelector('.ov');
+    if (old) old.remove();
+    box.classList.remove('tw');
+    v.textContent = text;
+    if (rel) {
+      var r = document.createElement('span');
+      r.className = 'rel';
+      r.textContent = rel;
+      v.appendChild(r);
+    }
+    v.className = 'value' + (cls ? ' ' + cls : '');
+    var go = !!tw && tw.hand && from != null && st.ctx === tw.ctx && st.year !== tw.year && from !== tw.v && !REDUCED.matches;
+    st.v = tw ? tw.v : null; st.ctx = tw ? tw.ctx : null; st.year = tw ? tw.year : null;
+    if (!go) return;
+    var ov = document.createElement('span'), t0 = 0;
+    ov.className = 'ov' + (cls ? ' ' + cls : '');
+    ov.setAttribute('aria-hidden', 'true');
+    ov.style.top = v.offsetTop + 'px';
+    ov.textContent = tw.f(from);
+    box.appendChild(ov);
+    box.classList.add('tw');
+    var step = function (now) {
+      if (!t0) t0 = now;
+      var k = Math.min(1, (now - t0) / 200);
+      st.cur = from + (tw.v - from) * (1 - (1 - k) * (1 - k));
+      ov.textContent = tw.f(st.cur);
+      if (k < 1) { st.raf = requestAnimationFrame(step); return; }
+      st.raf = 0;
+      ov.remove();
+      box.classList.remove('tw');
+    };
+    st.cur = from;
+    st.raf = requestAnimationFrame(step);
+  }
+
+  function pos() { return mode === 'future' ? fidx : idx; }
+  function minPos() { return mode === 'past' && view === 'rings' && rings ? ringsFirstIdx : 0; }
+  function maxPos() { return mode === 'future' ? fut.steps.length : years.length - 1; }
+
+  function futureVisible() { return !!(fut && fut.hidden !== true); }
+
+  function show(i) {
+    i = Math.max(minPos(), Math.min(maxPos(), i));
+    if (mode === 'future') fidx = i; else idx = i;
+    renderControls();
+    if (!shown) resetShown();
+    request();
+    if (shown && shown.blank) render();
+    syncUrl();
+  }
+
+  function resetShown() {
+    shown = { kind: plan().kind, idx: idx, fidx: fidx, blank: true };
+    stage.dataset.drawnYear = '';
+  }
+
+  // The outline toggle exists in the past-mode photo view, and only while the photo itself is what is drawn (a failed photo falls back to the flat map).
+  function shoreOn(kind) { return view === 'photo' && mode === 'past' && kind === 'photo'; }
+
+  // Controls follow what was asked for.
+  function renderControls() {
+    var fu = mode === 'future';
+    slider.min = minPos();
+    slider.max = maxPos();
+    slider.value = pos();
+    slider.setAttribute('aria-label', fu ? t('dropLabel') : t('year'));
+    var vt;
+    if (fu) {
+      vt = fidx === 0 ? t('today') : t('dropText', fut.steps[fidx - 1].drop_m);
+    } else {
+      vt = String(years[idx]);
+    }
+    slider.setAttribute('aria-valuetext', vt);
+    slider.classList.toggle('dim', !fu && view === 'rings' && !!rings && idx === years.length - 1 && !timer);
+    $('y-first').textContent = fu ? t('today') : years[minPos()];
+    $('y-last').textContent = fu ? fmtDrop(fut.steps[fut.steps.length - 1].drop_m) : years[years.length - 1];
+    Array.prototype.forEach.call($('view-seg').children, function (b) {
+      b.setAttribute('aria-pressed', b.dataset.view === view ? 'true' : 'false');
+    });
+    Array.prototype.forEach.call($('mode-seg').children, function (b) {
+      b.setAttribute('aria-pressed', b.dataset.mode === mode ? 'true' : 'false');
+    });
+    Array.prototype.forEach.call($('tabs').children, function (b) {
+      b.setAttribute('aria-pressed', region && b.dataset.id === region.id ? 'true' : 'false');
+    });
+    var te = testOn();
+    $('o-shore').hidden = !shoreOn(shown && !shown.blank ? shown.kind : 'photo');
+    $('view-seg').hidden = (!photosOn && !hind) || mode !== 'past';
+    $('view-seg').children[0].hidden = $('view-seg').children[1].hidden = !photosOn;
+    $('o-new').hidden = mode !== 'past' || te;
+    playBtn.hidden = te;
+    document.querySelector('.scrub').hidden = te;
+    $('opts').hidden = mode !== 'past';
+    playBtn.textContent = timer ? t('pause') : t('play');
+  }
+
+  // Everything below follows what is on the canvas, so the label never leads the picture.
+  function drawStrip(cur) {
+    var sc = document.querySelector('.scrub'), on = mode === 'past' && landVals.length > 1;
+    sc.classList.toggle('spark', on);
+    if (!on) return;
+    var c = $('strip'), W = c.clientWidth, H = c.clientHeight, dpr = window.devicePixelRatio || 1;
+    if (!W) return;
+    if (c.width !== Math.round(W * dpr)) { c.width = Math.round(W * dpr); c.height = Math.round(H * dpr); }
+    var lo = +$('slider').min || 0, hi = Math.min(landVals.length - 1, +$('slider').max || landVals.length - 1);   // the slider may start later than the series (Shorelines view)
+    if (hi <= lo) return;
+    var g = c.getContext('2d'), n = hi - lo + 1, max = Math.max.apply(null, landVals.map(function (v) { return v || 0; })) || 1;
+    var X = function (i) { return (1.5 + (W - 3) * (i - lo) / (n - 1)) * dpr; };   // where the 3 px thumb sits for year i
+    var Y = function (v) { return (H - 2 - (H - 8) * (v || 0) / max) * dpr; };
+    g.clearRect(0, 0, c.width, c.height);
+    var cs = getComputedStyle(document.documentElement);
+    [[lo, hi, cs.getPropertyValue('--overlay-strong')], [lo, Math.max(lo, Math.min(hi, cur)), SEABED]].forEach(function (a) {
+      g.beginPath(); g.moveTo(X(a[0]), H * dpr);
+      for (var i = a[0]; i <= a[1]; i++) g.lineTo(X(i), Y(landVals[i]));
+      g.lineTo(X(a[1]), H * dpr); g.closePath(); g.fillStyle = a[2]; g.fill();
+    });
+    g.fillStyle = cs.getPropertyValue('--muted'); g.fillRect(0, (H - 1) * dpr, c.width, dpr);
+  }
+
+  function render() {
+    drawStrip(+$('slider').value);
+    $('probe-hint').hidden = !probeOk();
+    $('o-code').hidden = !hist || mode !== 'past' || view === 'test' || view === 'map';
+    $('l-code').textContent = t('codeView');
+    $('rescan').hidden = !codeOk();
+    $('rescan').textContent = t('scanAgain');
+    if (codeOk() && !code.raf && code.cum) setScan(code.p);
+    $('probe-hint').textContent = t('probeHint');
+    if (probeAt) { if (probeOk()) drawProbe(); else hideProbe(); }
+    var s = shown;
+    var fu = s.kind === 'future';
+    var te = s.kind === 'test';
+    var y = years[s.idx];
+    var rname = regionName(region);
+    var label;
+    if (te) {
+      label = hind.origin_year + ' → ' + hind.target_year;
+    } else if (fu) {
+      label = fmtDrop(s.fidx > 0 ? fut.steps[s.fidx - 1].drop_m : 0);
+    } else if (s.kind === 'rings') {
+      label = y > ringYears[0] ? ringYears[0] + '–' + y : String(y);
+    } else {
+      label = String(y);
+    }
+    $('year').textContent = label;
+    $('year').classList.toggle('prop', fu);
+    $('year').classList.toggle('range', s.kind === 'rings');
+    var ap = { r: rname, y: y, a: te ? hind.origin_year : ringYears[0], b: te ? hind.target_year : 0, d: fu && s.fidx > 0 ? fut.steps[s.fidx - 1].drop_m : 0 };
+    canvas.setAttribute('aria-label', t(te ? 'testLabel' : fu ? 'futLabel' : s.kind === 'rings' ? 'ringsLabel' : s.kind === 'photo' ? 'photoLabel' : 'mapLabel', ap));
+
+    $('numbers').hidden = te;
+    var st = fu ? null : byYear[y];
+    var sw = $('n-land-sw');
+    var lSub = $('n-land-sub'), vSub = $('n-level-sub');
+    if (fu) {
+      var step = s.fidx > 0 ? fut.steps[s.fidx - 1] : null;
+      $('n-land-label').textContent = t('moreLabel');
+      sw.style.background = UNCOVERED;
+      $('n-land-pm').hidden = true;
+      setNumber('n-land', fmtArea(step ? futArea(step, region.id) : 0), 'dark');
+      lSub.textContent = '';
+      $('n-level-label').textContent = t('levelLabel');
+      setNumber('n-level', fmtLevel(step ? step.level_m : fut.now_level_m));
+      vSub.textContent = t('egmShort');
+    } else {
+      var before = y < baseline;
+      var tctx = region.id + '|' + s.kind, hand = !timer;   // a count only when a hand changed the year, never during Play
+      var val = st && st.by_region ? st.by_region[region.id] : null;
+      $('n-land-label').textContent = before ? t('beforeLabel', { b: baseline }) : t('landLabel', { b: baseline });
+      sw.style.background = before ? 'var(--muted)' : SEABED;
+      if (val == null) {
+        setNumber('n-land', t('noData'), 'none');
+      } else {
+        var shownV = region.id === 'coast' ? Math.round(val / 10) * 10 : Math.round(val);
+        setNumber('n-land', '≈ ' + nf(shownV, 0) + ' km²', before ? 'grey' : '', null, { v: val, year: y, ctx: tctx, hand: hand, f: function (x) { return '≈ ' + nf(region.id === 'coast' ? Math.round(x / 10) * 10 : Math.round(x), 0) + ' km²'; } });
+      }
+      $('n-land-pm').hidden = region.id !== 'coast' || val == null || y <= baseline;
+      $('n-land-pm').textContent = '± ' + data.uncertainty_km2 + ' km²';
+      if (region.id === 'coast') {
+        lSub.textContent = t('coastUnc');
+      } else if (val != null && st.by_region.coast) {
+        lSub.textContent = t('share', { v: Math.round(val / st.by_region.coast * 100) });
+      } else {
+        lSub.textContent = '';
+      }
+      $('n-level-label').textContent = t('levelLabel');
+      var lc = st ? st.level_change_m : null;
+      if (lc == null) {
+        setNumber('n-level', t('noData'), 'none');
+      } else if (lc === 0) {
+        setNumber('n-level', '0 m', '', t('same', { b: baseline }));
+      } else {
+        setNumber('n-level', nf(Math.abs(lc), 2) + ' m', '', t(lc < 0 ? 'lower' : 'higher', { b: baseline }), { v: Math.abs(lc), year: y, ctx: tctx, hand: hand, f: function (x) { return nf(x, 2) + ' m'; } });
+      }
+      vSub.textContent = st && st.level_m != null ? t('egm', { v: fmtLevel(st.level_m) }) : '';
+      charts.land.mark(s.idx);
+      charts.level.mark(s.idx);
+    }
+    if (fu && futChart) futChart.mark(s.fidx);
+
+    var lede = $('lede');
+    var last = lastLevelChange();
+    lede.hidden = fu || te || last == null || last >= 0 || !(region.id === 'coast' || s.kind === 'rings');
+    if (!lede.hidden) lede.textContent = t('lede', { v: nf(-last, 1), b: baseline, room: -last >= 2.5 });
+
+    var line = $('isl-line');
+    line.hidden = fu || te || !isl || !$('newisl').checked;
+    if (!line.hidden) {
+      var n = isl.list.filter(function (it) { return inRegion(it, region); }).length;
+      line.textContent = t('islCount', { n: n, b: baseline });
+    }
+
+    var when = $('when');
+    when.hidden = !fu;
+    if (fu) {
+      if (s.fidx > 0) {
+        var stp = fut.steps[s.fidx - 1];
+        if (stp.year_early != null && stp.year_late != null) {
+          var rate = fut.rate_m_per_year && fut.rate_m_per_year.length === 2 ? nf(fut.rate_m_per_year[0], 2) + '–' + nf(fut.rate_m_per_year[1], 2) : '';
+          when.textContent = t('reached', {
+            y: t('yearsRange', { a: stp.year_early, b: stp.year_late }), one: stp.year_early === stp.year_late, r: rate
+          });
+        } else {
+          when.hidden = true;
+        }
+      } else {
+        when.textContent = t('todayLine', { y: fut.now_year });
+      }
+    }
+    $('caveat').hidden = !fu;
+    var meth = fut && lang === 'az' && typeof fut.method_az === 'string' && fut.method_az ? fut.method_az : fut && fut.method;
+    $('caveat').textContent = typeof meth === 'string' && meth ? meth : t('caveat');
+    var hasRmse = fu && fut && typeof fut.rmse_m === 'number';
+    $('rmse').hidden = !hasRmse;
+    if (hasRmse) $('rmse').textContent = t('rmse', { v: nf(fut.rmse_m, fut.rmse_m % 1 ? 1 : 0) });
+
+    renderLegend(s.kind);
+    $('past-charts').hidden = fu || te;
+    $('fut-chart').hidden = !fu;
+    renderTitles();
+    renderTest(te);
+  }
+
+  function lastLevelChange() {
+    for (var i = years.length - 1; i >= 0; i--) {
+      var s = byYear[years[i]];
+      if (s && s.level_change_m != null) return s.level_change_m;
+    }
+    return null;
+  }
+
+  function renderTitles() {
+    $('t-land').textContent = t('tLand', { b: baseline, r: regionName(region) });
+    $('t-level').textContent = t('tLevel', { b: baseline });
+    $('t-fut').textContent = t('tFut');
+    $('t-fut-band').textContent = futBandText();
+    $('t-fut-band').hidden = !futBandText();
+  }
+
+  function renderLegend(kind) {
+    var h;
+    var li = function (sw, label, cls) { return '<li><span class="swatch ' + (cls || '') + '" style="' + sw + '"></span>' + label + '</li>'; };
+    var tint = kind === 'photo' && codeOk(), dried = tint && codeYear() > baseline, dis = tint && secOn();
+    var sig = kind + lang + tint + dried + dis;
+    if (kind === 'test') {
+      var row = hindRow();
+      var cl = hind.colors || {};
+      var one = function (k, key, def) {
+        var v = row ? ': ' + fmtArea(row[k]) : '';
+        return li('background:' + (cl[key] || def), t(key === 'hit' ? 'testHit' : key === 'miss' ? 'testMiss' : 'testFalse') + v);
+      };
+      h = '<ul>' + one('hit_km2', 'hit', '#2e8b57') + one('miss_km2', 'miss', '#b0308a') + one('false_alarm_km2', 'false_alarm', '#e3a04f') + '</ul>';
+      sig += region.id;
+    } else if (kind === 'rings') {
+      var n = ringYears.length;
+      var first = ringYears[0], last = ringYears[n - 1];
+      var ticks = [first];
+      for (var y = first + 10; y <= last - 4; y += 10) ticks.push(y);
+      ticks.push(last);
+      h = '<div class="ramp-title">' + t('rampTitle', { a: first, b: last }) + '</div><div class="ramp-bar">' +
+        ringYears.map(function (yr) { return '<span title="' + yr + '" style="background:' + rings.colors[yr] + '"></span>'; }).join('') +
+        '</div><div class="ramp-ticks">' +
+        ticks.map(function (yr) { return '<span style="left:' + ((yr - first) / (last - first) * 100) + '%">' + yr + '</span>'; }).join('') +
+        '</div><div class="ramp-note">' + t('rampNote', { y: rings.photo_year }) + '</div>';
+    } else if (kind === 'photo') {
+      h = '<ul>' + li('border-top-color:' + SEABED, t('line1995', { b: baseline }), 'line') +
+        (tint ? li('background:' + WATER, t('water')) : '') + (dried ? li('background:' + SEABED, t('seabedLegend', { b: baseline })) : '') + (dis ? li('background:#7d3cc8', t('disagree')) : '') + '</ul>';
+    } else {
+      h = '<ul>' + li('background:' + WATER, t('water')) + li('background:var(--land)', t('land')) +
+        li('background:' + SEABED, t('seabedLegend', { b: baseline }));
+      if (kind === 'future') h += li('background:' + UNCOVERED, t('uncovered'));
+      h += '</ul>';
+    }
+    $('legend').classList.toggle('test', kind === 'test');
+    $('o-shore').hidden = !shoreOn(kind);
+    if ($('legend').dataset.sig !== sig) {
+      $('legend-rows').innerHTML = h;
+      $('legend').dataset.sig = sig;
+    }
+  }
+
+  /* model test: the 2018 model scored against what happened by 2026 */
+
+  // This region's scores; the whole-coast scores stand in only when the region is the coast.
+  function hindRow() {
+    return hind.by_region && hind.by_region[region.id] ? hind.by_region[region.id] : null;
+  }
+
+  function renderTest(on) {
+    $('t-intro').hidden = !on;
+    $('test-body').hidden = !on;
+    if (!on) return;
+    $('t-intro').textContent = t('testIntro', { a: hind.origin_year, b: hind.target_year, d: nf(hind.fall_m, hind.fall_m % 1 ? 1 : 0) });
+    var row = hindRow();
+    var f1 = row ? row.f1 : region.id === 'coast' ? hind.f1 : null;
+    $('t-score').hidden = f1 == null;
+    $('t-score').textContent = f1 == null ? '' : t('testScore', { v: Math.round(f1 * 100) });
+    $('t-sub').textContent = f1 == null ? '' : t('testSub', { f: nf(f1, 2), own: region.id !== 'coast', c: nf(hind.f1, 2), lo: nf(hind.f1_interval[0], 2), hi: nf(hind.f1_interval[1], 2) });
+    $('t-sub').hidden = f1 == null;
+    $('t-test').textContent = t('tTest');
+    $('t-honest').textContent = t('testHonest', { n: hind.retest.tests, k: hind.retest.cleared });
+    drawTestChart();
+  }
+
+  function drawTestChart() {
+    var host = $('c-test');
+    var W = host.clientWidth;
+    if (!hind || !W) return;
+    var rows = [
+      { label: t('barEven'), v: hind.baselines.uniform_retreat_f1, base: true },
+      { label: t('barSlope'), v: hind.baselines.slope_rule_f1, base: true },
+      { label: t('barModel'), v: hind.f1, c: (hind.colors && hind.colors.hit) || '#2e8b57' }
+    ];
+    var RH = 44, BH = 16, LW = 44;
+    var H = RH * rows.length + 4;
+    var span = Math.max(40, W - LW - 2);
+    var s = '';
+    rows.forEach(function (r, i) {
+      var top = i * RH;
+      var w = Math.max(1, r.v * span);
+      var name = r.label + ': ' + nf(r.v, 3);
+      s += '<g tabindex="0" role="img" aria-label="' + name + '" data-i="' + i + '">' +
+        '<rect class="row" x="0" y="' + top + '" width="' + W + '" height="' + RH + '" fill="transparent"/>' +
+        '<text x="1" y="' + (top + 15) + '">' + r.label + '</text>' +
+        '<rect x="1" y="' + (top + 21) + '" width="' + w + '" height="' + BH + '"' + (r.base ? ' class="base"' : ' fill="' + r.c + '"') + '/>' +
+        '<g class="vals"><text x="' + (w + 7) + '" y="' + (top + 21 + BH / 2) + '" dy="0.34em">' + nf(r.v, 2) + '</text></g></g>';
+    });
+    s += '<g class="axis"><line x1="0.5" x2="0.5" y1="0" y2="' + H + '"/></g>';
+    host.textContent = '';
+    var svg = document.createElementNS(NS, 'svg');
+    svg.setAttribute('width', W);
+    svg.setAttribute('height', H);
+    svg.innerHTML = s;
+    var tip = document.createElement('div');
+    tip.className = 'tip';
+    tip.style.display = 'none';
+    host.appendChild(svg);
+    host.appendChild(tip);
+    var open = function (g) {
+      var i = +g.dataset.i;
+      tip.textContent = rows[i].label + ': ' + nf(rows[i].v, 3);
+      tip.style.display = '';
+      var x = Math.max(0, Math.min(W - tip.offsetWidth, rows[i].v * span - tip.offsetWidth / 2));
+      tip.style.left = x + 'px';
+      tip.style.top = Math.max(0, i * RH - 4) + 'px';
+    };
+    Array.prototype.forEach.call(svg.querySelectorAll('g[tabindex]'), function (g) {
+      g.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') open(g); });
+      g.addEventListener('pointerleave', function () { if (document.activeElement !== g) tip.style.display = 'none'; });
+      g.addEventListener('focus', function () { open(g); });
+      g.addEventListener('blur', function () { tip.style.display = 'none'; });
+    });
+  }
+
+  // A hash that names an element on the page (more, lab, an exhibit) is a link to that element: kept as it is, never read as parameters. Any other hash is the old way to carry them.
+  function hashTarget() {
+    var h = location.hash.slice(1);
+    try { h = decodeURIComponent(h); } catch (e) { return ''; }
+    return h && document.getElementById(h) ? location.hash : '';
+  }
+
+  function syncUrl() {
+    var q = new URLSearchParams();
+    q.set('region', region.id);
+    q.set('year', years[idx]);
+    q.set('view', view);
+    if ($('newisl').checked) q.set('islands', '1');
+    if (!$('shore').checked) q.set('shore', '0');
+    if (!$('codeview').checked) q.set('code', '0');
+    if (mode === 'future') {
+      q.set('mode', 'future');
+      q.set('step', fidx);
+    }
+    if (lang !== 'en') q.set('lang', lang);
+    try { history.replaceState(null, '', '?' + q.toString() + hashTarget()); } catch (e) { /* file: or sandboxed */ }
+  }
+
+  function setRegion(r) {
+    region = r;
+    releaseAll();
+    [canvas, pcv, rcv, ocv, scv, $('fcv')].forEach(function (c) { c.width = r.width; c.height = r.height; });
+    paintedKey = '';
+    baseKey = '';
+    boxKey = '';
+    canvas.style.width = '';
+    hideRing();
+    closeTip();
+    boxLayer.textContent = '';
+    resetShown();
+    landVals = byYear ? years.map(function (y) {
+      var s = byYear[y];
+      return s && s.by_region && s.by_region[r.id] != null ? s.by_region[r.id] : null;
+    }) : [];
+    charts.land.setValues(landVals);
+    if (futChart) futChart.setValues([0].concat(fut.steps.map(function (s) { return futArea(s, r.id); })));
+    drawStrip(+$('slider').value);   // the strip makes the slider row taller; size the picture after it
+    fit();
+    setHd();
+    loadHistory(r);
+    loadSecond(r);
+    paint.first = false;
+    show(pos());
+    render();
+  }
+
+  function setMode(m) {
+    if (m === 'future' && !futureVisible()) return;
+    setPlaying(false);
+    mode = m;
+    shown = null;
+    clearAll();
+    drawCode();
+    $('stage').dataset.drawnYear = '';
+    stage.classList.remove('loading');
+    var fu = m === 'future';
+    show(pos());
+    render();
+    fit();
+    startPrefetch();
+  }
+
+  function setView(v) {
+    if (v === 'test') {
+      if (!hind) v = 'map';
+    } else {
+      if (v !== 'map' && !photosOn) v = 'map';
+      if (v === 'rings' && !rings) v = 'photo';
+    }
+    view = v;
+    setPlaying(false);
+    show(idx);
+    startPrefetch();
+  }
+
+  function setPlaying(on) {
+    clearInterval(timer);
+    timer = null;
+    if (on) {
+      var rewind = pos() >= maxPos();
+      timer = setInterval(function () {
+        if (pos() >= maxPos()) { setPlaying(false); return; }
+        if (loadingNow) return;
+        show(pos() + 1);
+      }, mode === 'future' ? FUT_STEP_MS : STEP_MS);
+      if (rewind) show(minPos());   // after the timer is set: this jump belongs to Play
+    }
+    if (region) renderControls();
+  }
+
+  function futureTicks(xs) {
+    if (xs.length <= 6) return xs.slice();  // few steps: tick at the steps themselves
+    var top = xs[xs.length - 1];
+    var step = niceStep(top / 5);
+    var out = [];
+    for (var v = 0; v <= top + step / 1000; v += step) out.push(+v.toFixed(6));
+    return out;
+  }
+
+  // a step's extra seabed for one region when the file has it, otherwise the whole-coast figure
+  function futArea(step, id) {
+    var b = step.more_seabed_by_region;
+    return b && typeof b[id] === 'number' ? b[id] : step.more_seabed_km2;
+  }
+
+  // the forecast retest's total-area error (percent, forecast minus real over real), or null when the file does not hold a usable one
+  function futErr() {
+    var h = fut && fut.hindcast, r = h && h.area_error_pct_range;
+    if (!r || r.length !== 2 || typeof r[0] !== 'number' || typeof r[1] !== 'number' || typeof h.tests !== 'number') return null;
+    if (!(r[0] > -100 && r[0] < 0 && r[1] > 0)) return null;
+    var pc = function (v) { return nf(Math.abs(v), v % 1 ? 1 : 0); };
+    return { lo: r[0], hi: r[1], n: h.tests, loTxt: pc(r[0]), hiTxt: pc(r[1]) };
+  }
+  function futBandText() {
+    var e = futErr();
+    return e ? t('futBand', { n: e.n, lo: e.loTxt, hi: e.hiTxt }) : '';
+  }
+
+  function initFuture(f) {
+    fut = f;
+    if (!futureVisible()) return;
+    var xs = [0].concat(f.steps.map(function (s) { return s.drop_m; }));
+    var ys = [0].concat(f.steps.map(function (s) { return region ? futArea(s, region.id) : s.more_seabed_km2; }));
+    futChart = makeChart($('c-fut'), {
+      xs: xs, values: ys, color: UNCOVERED, fromZero: true, height: 150, xLabels: true, dots: true,
+      band: futErr() && function (v) { var e = futErr(); return [v / (1 + e.hi / 100), v / (1 + e.lo / 100)]; },
+      ticks: function () { return futureTicks(xs); },
+      fmtTick: function (x) { return x === 0 ? '0' : '−' + nf(x, dropDigits(x)); },
+      fmtX: function (x) { return x === 0 ? t('today') : t('seaLower', nf(x, dropDigits(x))); },
+      fmtTip: fmtArea,
+      getIdx: function () { return fidx; },
+      onPick: show,
+      label: function () { return t('aFut', { m: xs[xs.length - 1] }) + (futBandText() ? '. ' + futBandText() : ''); }
+    });
+    $('mode-seg').hidden = false;
+    renderFooter();
+    if (pendingMode === 'future' && region) {
+      pendingMode = '';
+      fidx = Math.min(pendingStep, f.steps.length);
+      setMode('future');
+    }
+  }
+
+  var pendingMode = '';
+  var pendingStep = 0;
+
+  function readUrl() {
+    var q = new URLSearchParams(location.search);
+    if (!hashTarget()) new URLSearchParams(location.hash.replace(/^#/, '')).forEach(function (v, k) { q.set(k, v); });
+    return q;
+  }
+
+  function renderFooter() {
+    var by = t('footAuthor'), nm = /Riad Mu(?:kh|x)tarov/.exec(by), au = $('foot-author');
+    au.textContent = '';
+    if (nm) {
+      var a = document.createElement('a');
+      a.href = 'https://riad.cc';
+      a.rel = 'author';
+      a.textContent = nm[0];
+      au.append(by.slice(0, nm.index), a, by.slice(nm.index + nm[0].length));
+    } else au.textContent = by;
+    $('foot-tools').textContent = t('footTools');
+    var cl = document.createElement('a');
+    cl.href = 'https://github.com/r14dd/caspian';
+    cl.textContent = 'github.com/r14dd/caspian';
+    $('foot-code').textContent = t('footCode');
+    $('foot-code').appendChild(cl);
+    var parts = [t('foot1'), t('foot2')];
+    if (futureVisible() && !fut.hindcast) parts.push(t('foot3'));  // only the seabed-map simulation uses ETOPO
+    parts.push(LAB_T[lang].creditWC, LAB_T[lang].creditERS);
+    parts.push(t('foot4'));
+    $('foot').textContent = parts.join(' ');
+  }
+
+  // "{m}" in a string marks a unit that keeps its case inside an uppercase line.
+  function setUnits(el, text) {
+    el.textContent = '';
+    text.split(/\{(\w+)\}/).forEach(function (part, i) {
+      if (!part) return;
+      if (i % 2) {
+        var u = document.createElement('span');
+        u.className = 'unit';
+        u.textContent = part;
+        el.appendChild(u);
+      } else {
+        el.appendChild(document.createTextNode(part));
+      }
+    });
+  }
+
+  // Static strings, in the current language.
+  function applyLang() {
+    document.documentElement.lang = lang;
+    document.title = years ? t('title', { a: years[0], b: years[years.length - 1] }) : t('title', { a: 1990, b: 2026 });
+    var newest = data && data.series[data.series.length - 1];
+    $('frame-eyebrow').lang = lang;   // so that uppercase turns the Azerbaijani i into İ
+    setUnits($('frame-full'), t('frameFull'));
+    $('frame-short').textContent = t('frameShort');
+    $('h1').textContent = newest ? t('h1', { b: baseline, v: nf(Math.round(newest.by_region.coast / 10) * 10, 0) }) : t('h1Plain');
+    applyLab();
+    $('mode-seg').setAttribute('aria-label', t('pastFuture'));
+    $('mode-seg').children[0].textContent = t('past');
+    $('mode-seg').children[1].textContent = t('future');
+    $('tabs').setAttribute('aria-label', t('regionGroup'));
+    $('lang-seg').setAttribute('aria-label', t('langGroup'));
+    $('ctl').setAttribute('aria-label', t('controls'));
+    $('to-film').textContent = t('filmLink');
+    $('film-h').textContent = t('filmH');
+    $('film-lead').textContent = t('filmLead');
+    syncThemeLabel();
+    $('view-seg').setAttribute('aria-label', t('viewGroup'));
+    var vs = $('view-seg').children;
+    vs[0].textContent = t('viewRings');
+    vs[1].textContent = t('viewPhoto');
+    vs[2].textContent = t('viewMap');
+    if (vs[3]) vs[3].textContent = t('viewTest');
+    $('l-shore').textContent = t('shore');
+    $('l-new').textContent = baseline ? t('islands', { b: baseline }) : '';
+    Array.prototype.forEach.call($('lang-seg').children, function (b) {
+      b.setAttribute('aria-pressed', b.dataset.lang === lang ? 'true' : 'false');
+    });
+    if (!data) return;
+    $('method').textContent = t('method', { km: data.near_shore_km, b: baseline });
+    renderFooter();
+    renderPlaces();
+    Array.prototype.forEach.call($('tabs').children, function (b, i) {
+      b.textContent = regionName(regions[i]);
+    });
+    if (region) {
+      renderControls();
+      if (shown) render();
+      Object.keys(charts).forEach(function (k) { charts[k].redraw(); });
+      if (futChart) futChart.redraw();
+      boxKey = '';
+      drawBoxes();
+      request();
+    }
+  }
+
+  function setLang(l) {
+    lang = l === 'az' ? 'az' : 'en';
+    try { localStorage.setItem('lang', lang); } catch (e) { /* storage blocked */ }
+    applyLang();
+    loadFaces();
+    if (region) syncUrl();
+  }
+
+  function start(d) {
+    data = d;
+    years = d.years;
+    baseline = d.baseline_year;
+    regions = d.regions;
+    photosOn = d.photos === true;
+    byYear = {};
+    d.series.forEach(function (s) { byYear[s.year] = s; });
+    idx = years.length - 1;
+    if (photosOn && d.rings && d.rings.colors && d.rings.years && d.rings.years.length) {
+      rings = d.rings;
+      ringYears = rings.years;
+      ringsFirstIdx = Math.max(0, years.indexOf(ringYears[0]));
+    }
+    view = photosOn ? 'photo' : rings ? 'rings' : 'map';   // open on the photo, so the first thing seen is the scan
+
+    var q = readUrl();
+    var yq = parseInt(q.get('year'), 10);
+    var hasYear = years.indexOf(yq) >= 0;
+    if (hasYear) idx = years.indexOf(yq);
+    if (q.get('islands') === '1') $('newisl').checked = true;
+    if (q.get('shore') === '0') $('shore').checked = false;
+    if (q.get('code') === '0') $('codeview').checked = false;
+    noScan = q.get('scan') === '0';
+    var vq = q.get('view');
+    if (vq === 'rings' || vq === 'photo' || vq === 'map' || (vq === 'test' && hind)) {
+      view = vq;
+    } else if (hasYear) {
+      view = 'map';            // links made before the Shorelines view had no view= and meant the map
+    }
+    if (view !== 'map' && view !== 'test' && !photosOn) view = 'map';
+    if (view === 'rings' && !rings) view = photosOn ? 'photo' : 'map';
+    if (!hind) $('view-seg').lastElementChild.remove();
+
+    applyLang();
+
+    regions.forEach(function (r) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'tab';
+      b.dataset.id = r.id;
+      b.setAttribute('aria-pressed', 'false');
+      b.textContent = regionName(r);
+      b.addEventListener('click', function () { if (r !== region) { setPlaying(false); setRegion(r); } });
+      $('tabs').appendChild(b);
+    });
+
+    function col(fn) {
+      return years.map(function (y) {
+        var s = byYear[y];
+        var v = s ? fn(s) : null;
+        return v != null ? v : null;
+      });
+    }
+    function pick(i) { show(i); }
+    var past = {
+      xs: years, ticks: function (w) {
+        return years.filter(function (y) { return y % (w < 320 ? 10 : 5) === 0; });
+      },
+      fmtTick: String, fmtX: String, getIdx: function () { return shown ? shown.idx : idx; }, onPick: pick
+    };
+    function opts(extra) {
+      var o = {};
+      Object.keys(past).forEach(function (k) { o[k] = past[k]; });
+      Object.keys(extra).forEach(function (k) { o[k] = extra[k]; });
+      return o;
+    }
+    charts.land = makeChart($('c-land'), opts({
+      values: col(function (s) { return s.by_region ? s.by_region.coast : null; }),
+      color: SEABED, fromZero: true, height: 72, xLabels: false,
+      fmtTip: fmtArea,
+      label: function () { return t('aLand', { b: baseline, r: region ? regionName(region) : '' }); }
+    }));
+    charts.level = makeChart($('c-level'), opts({
+      values: col(function (s) { return s.level_change_m; }),
+      color: WATER, fromZero: true, height: 92, xLabels: true,
+      fmtTip: fmtLevel,
+      label: function () { return t('aLevel', { b: baseline }); }
+    }));
+
+    slider.addEventListener('input', function () { show(+slider.value); });
+    playBtn.addEventListener('click', function () { setPlaying(!timer); });
+    document.addEventListener('keydown', function (e) {
+      if (e.target === slider || e.altKey || e.ctrlKey || e.metaKey) return;
+      if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+      if (e.target && e.target.closest && e.target.closest('.box, .lab')) return;   // an exhibit's arrow keys are its own
+      if (testOn()) return;
+      e.preventDefault();
+      show(pos() + (e.key === 'ArrowRight' ? 1 : -1));
+    });
+    Array.prototype.forEach.call($('mode-seg').children, function (b) {
+      b.addEventListener('click', function () { setMode(b.dataset.mode); });
+    });
+    Array.prototype.forEach.call($('view-seg').children, function (b) {
+      b.addEventListener('click', function () { setView(b.dataset.view); });
+    });
+    Array.prototype.forEach.call($('lang-seg').children, function (b) {
+      b.addEventListener('click', function () { setLang(b.dataset.lang); });
+    });
+    $('newisl').addEventListener('change', function () { boxKey = ''; if (shown) { render(); drawBoxes(); } syncUrl(); });
+    $('shore').addEventListener('change', function () { request(); syncUrl(); startPrefetch(); });
+    new ResizeObserver(fit).observe(content);
+    if (hind) {
+      var tw = 0;
+      new ResizeObserver(function () {
+        if ($('c-test').clientWidth !== tw) { tw = $('c-test').clientWidth; drawTestChart(); }
+      }).observe($('c-test'));
+    }
+    window.addEventListener('resize', fit);
+    window.addEventListener('resize', function () { if (region && setHd() && shown) { request(); startPrefetch(); } });
+    window.addEventListener('resize', function () { drawStrip(+$('slider').value); });
+
+    var want0 = q.get('region');
+    var r0 = regions.filter(function (r) { return r.id === want0; })[0] ||
+      regions.filter(function (r) { return r.id === 'kura'; })[0] || regions[0];
+    if (q.get('mode') === 'future') {
+      pendingMode = 'future';
+      pendingStep = Math.max(0, parseInt(q.get('step'), 10) || 0);
+    }
+    setRegion(r0);
+
+    fetch('history.json')
+      .then(function (r) { if (!r.ok) throw new Error(); return r.json(); })
+      .then(function (j) { if (j && Array.isArray(j.years) && j.years.length <= 48) { histYears = j.years; if (region) loadHistory(region); } })
+      .catch(function () { /* no point probe */ });
+    fetch('sharp.json')
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (j) { if (j && Array.isArray(j.years)) { sharpYears = j.years; if (region && setHd() && shown) { show(pos()); startPrefetch(); } } })
+      .catch(function () { /* 60 m photos only */ });
+
+    stage.dataset.second = 'wait';
+    fetch('second.json')
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (j) { if (j && j.year && Array.isArray(j.regions)) { second = j; if (region) loadSecond(region); } else stage.dataset.second = ''; })
+      .catch(function () { stage.dataset.second = ''; });
+
+    fetch('islands.json')
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (j) {
+        isl = indexIslands(j);
+        boxKey = '';
+        if (shown && mode === 'past') { render(); drawBoxes(); }
+      })
+      .catch(function () { /* boxes stay off */ });
+
+    loadPlaces();
+
+    fetch('future.json')
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(initFuture)
+      .catch(function () { /* Future stays hidden */ });
+  }
+
+  // Opening sequence, first load only: picture, year row, then the side-panel blocks 60 ms apart.
+  (function intro() {
+    if (REDUCED.matches) return;
+    var els = [$('stage'), $('controls')].concat(Array.prototype.slice.call(document.querySelectorAll('.opts > *, .panel > :not(.opts)')));
+    els.forEach(function (e, i) { e.style.setProperty('--d', Math.min(i, 10) * 60 + 'ms'); });
+    document.documentElement.classList.add('intro');
+    setTimeout(function () {
+      document.documentElement.classList.remove('intro');
+      els.forEach(function (e) { e.style.removeProperty('--d'); });
+    }, 1200);
+  })();
+
+  /* how the machine sees it: each exhibit's file is fetched only when the reader gets near it */
+  var LAB = [
+    { id: 'net', file: 'net.js', fn: 'LAB_NET' },
+    { id: 'vote', file: 'vote.js', fn: 'LAB_VOTE' },
+    { id: 'level', file: 'stats.js', fn: 'LAB_LEVEL' },
+    { id: 'forest', file: 'stats.js', fn: 'LAB_FOREST' },
+    { id: 'boot', file: 'stats.js', fn: 'LAB_BOOT' },
+    { id: 'whole', file: 'whole.js', fn: 'LAB_WHOLE', list: 'more-list' },
+    { id: 'kura77', file: 'kura77.js', fn: 'LAB_KURA77', list: 'more-list' }
+  ];
+  var LAB_T = {
+    en: {
+      link: 'Methods',
+      h: 'Methods',
+      lead: 'The shorelines come from a water index, a vote between satellite passes and a search for the largest connected area of water. No shoreline was drawn by hand. Of the two trained models below, the neural network is used nowhere else on this page, and the forecast only in the Model test and the Future view.',
+      net: ['Neural network', 'A small U-Net trained on colour photos only, without the infrared band the water maps use. Click the photo to run it on that spot, in your browser. The grey squares are the outputs of its layers.'],
+      vote: ['Finding water', 'Water absorbs infrared light and dry ground reflects it, so the ratio of two bands separates them. The clearest passes of each summer then vote, up to three for each path the satellites fly over.'],
+      level: ['Sea level and exposed seabed', 'Each dot is one year. The lower the sea, the more seabed has come out. The line is the straight line that fits the dots best.'],
+      forest: ['Forecast, 2018 to 2026', 'The model was given data up to 2018 and asked where new land would appear by 2026. Its answer was compared with the 2026 satellite map.'],
+      boot: ['Uncertainty of the forecast score', 'How much the forecast score could change by chance.'],
+      moreLink: 'Whole sea and 1977',
+      moreH: 'The whole sea, and 1977',
+      moreLead: 'Wider and older than the coast figure above.',
+      whole: ['The whole sea, 1995 to 2026', 'Where the seabed came out, in all three parts of the sea.'],
+      kura77: ['Kura delta, 1977 against 2024', 'Slide to compare the two pictures.'],
+      checksH: 'Outside checks',
+      checks: [
+        'The 2021 whole-sea map was checked against the ESA WorldCover land map. Errors in the two directions mostly cancel: the net gap along the shore is 43 m in the north, 5 m in the middle and 3 m in the south. Counted without cancelling, it is about 160, 80 and 90 m.',
+        'A check against 1996 radar images failed: the typical distance was 345 m against a limit of 60 m. There is still no outside check close to 1995.',
+        'The limits for the radar check, the forecast retest, the whole-sea range and the Kura new ground were written down before each was run.'
+      ],
+      creditWC: 'Land cover: \u00A9 ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium, CC BY 4.0.',
+      creditERS: 'Radar images: ERS-1 and ERS-2, produced from ESA remote sensing data (European Space Agency - ESA).',
+      failH: 'Known problems',
+      fail: function (p) { return [
+        'The forecast failed its retest. It had to pass all ' + p.n + ' cases and passed ' + p.k + ', with errors of up to 29% in total area. The Future view shows it as a what-if.',
+        'The neural network learned from maps made by the water index, so it can copy them but not correct them. A colour rule with four parameters did as well on ground neither had seen.',
+        'The 1995 shoreline has not been checked against an outside map, because none covers that summer well enough. The 1998 and 2019 shorelines were compared with the European Commission\'s water maps.',
+        'The second water model, OmniWaterMask, was trained by others and is used on coarser pixels than it was made for. Open sea is easy to classify, which raises its agreement.'
+      ]; },
+      failAgree: 'Agreement is not accuracy: the second model and our map could be wrong in the same place.',
+      error: 'This part could not be loaded.'
+    },
+    az: {
+      link: 'Metodlar',
+      h: 'Metodlar',
+      lead: 'Sahil xətləri su indeksi, peyk keçidlərinin səsverməsi və ən böyük bitişik su sahəsinin axtarışı ilə müəyyən edilib. Heç bir sahil xətti əllə çəkilməyib. Aşağıdakı iki öyrədilmiş modeldən neyron şəbəkə səhifənin başqa heç bir yerində istifadə olunmur, proqnoz isə yalnız «Modelin sınağı» və «Gələcək» görünüşlərində istifadə olunur.',
+      net: ['Neyron şəbəkə', 'Yalnız rəngli şəkillər üzərində öyrədilmiş kiçik U-Net; su xəritələrinin istifadə etdiyi infraqırmızı kanal ona verilməyib. Şəbəkəni brauzerinizdə işə salmaq üçün şəkildə bir yer seçin. Boz kvadratlar onun qatlarının nəticələridir.'],
+      vote: ['Suyun müəyyən edilməsi', 'Su infraqırmızı işığı udur, quru yer isə əks etdirir, ona görə iki kanalın nisbəti onları ayırır. Sonra hər yayın ən buludsuz keçidləri səs verir: hər peyk zolağı üçün ən çoxu üç keçid.'],
+      level: ['Dəniz səviyyəsi və üzə çıxan dəniz dibi', 'Hər nöqtə bir ildir. Dəniz nə qədər aşağıdırsa, o qədər çox dəniz dibi üzə çıxıb. Xətt nöqtələrə ən yaxşı uyğun gələn düz xətdir.'],
+      forest: ['Proqnoz, 2018–2026', 'Modelə 2018-ci ilə qədərki məlumatlar verilib və 2026-cı ilədək yeni qurunun harada yaranacağı soruşulub. Cavabı 2026-cı ilin peyk xəritəsi ilə müqayisə edilib.'],
+      boot: ['Proqnoz balının qeyri-müəyyənliyi', 'Proqnoz balının təsadüfən nə qədər dəyişə biləcəyi.'],
+      moreLink: 'Bütün dəniz və 1977',
+      moreH: 'Bütün dəniz və 1977-ci il',
+      moreLead: 'Yuxarıdakı sahil rəqəmindən daha geniş və daha köhnə.',
+      whole: ['Bütün dəniz, 1995–2026', 'Dənizin üç hissəsinin hamısında dəniz dibinin üzə çıxdığı yerlər.'],
+      kura77: ['Kür deltası, 1977 və 2024', 'İki şəkli müqayisə etmək üçün sürüşdürün.'],
+      checksH: 'Kənar yoxlamalar',
+      checks: [
+        '2021-ci ilin bütün dəniz xəritəsi ESA WorldCover quru xəritəsi ilə yoxlanılıb. İki istiqamətdəki xətalar əsasən bir-birini kompensasiya edir: sahil boyu xalis fərq şimalda 43 m, ortada 5 m, cənubda 3 m-dir. Kompensasiya nəzərə alınmasa, fərq təxminən 160, 80 və 90 m olur.',
+        '1996-cı il radar təsvirləri ilə yoxlama uğursuz oldu: tipik məsafə 345 m çıxdı, hədd isə 60 m idi. 1995-ci ilə yaxın dövr üçün hələ də kənar yoxlama yoxdur.',
+        'Radar yoxlamasının, proqnozun təkrar sınağının, bütün dənizin aralığının və Kür deltasındakı yeni qurunun hədləri hər biri aparılmazdan əvvəl yazılıb.'
+      ],
+      creditWC: 'Yer örtüyü: \u00A9 ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium, CC BY 4.0.',
+      creditERS: 'Radar təsvirləri: ERS-1 və ERS-2, ESA-nın uzaqdan zondlama məlumatlarından hazırlanıb (European Space Agency - ESA).',
+      failH: 'Məlum problemlər',
+      fail: function (p) { return [
+        'Proqnoz təkrar sınaqda uğursuz oldu. Bütün ' + p.n + ' halda uğurlu olmalı idi, ' + p.k + ' halda oldu; ümumi sahədə xəta 29%-ə çatdı. «Gələcək» görünüşü onu yalnız ssenari kimi göstərir.',
+        'Neyron şəbəkə su indeksi ilə hazırlanmış xəritələrdən öyrənib, ona görə onları təkrarlaya bilər, düzəldə bilməz. Hər ikisinin görmədiyi ərazidə dörd parametrli rəng qaydası da eyni dərəcədə yaxşı nəticə verdi.',
+        '1995-ci il sahil xətti kənar xəritə ilə yoxlanılmayıb, çünki heç biri həmin yayı kifayət qədər əhatə etmir. 1998 və 2019-cu illərin sahil xətləri Avropa Komissiyasının su xəritələri ilə müqayisə edilib.',
+        'İkinci su modeli olan OmniWaterMask başqaları tərəfindən öyrədilib və nəzərdə tutulduğundan daha iri piksellərdə istifadə olunur. Açıq dənizi tanımaq asandır, bu da uyğunluq faizini artırır.'
+      ]; },
+      failAgree: 'Uyğunluq dəqiqlik deyil: ikinci su modeli və bizim xəritə eyni yerdə səhv edə bilər.',
+      error: 'Bu hissə yüklənmədi.'
+    }
+  };
+
+  var labFiles = {}, labWatched = false;
+  function labScript(file) {
+    return labFiles[file] || (labFiles[file] = new Promise(function (ok, no) {
+      var el = document.createElement('script');
+      el.src = 'lab/' + file; el.onload = ok; el.onerror = no;
+      document.head.appendChild(el);
+    }));
+  }
+  function openLab(x) {
+    if (x.open) return;
+    x.open = true;
+    labScript(x.file).then(function () {
+      x.api = window[x.fn](x.host, lang);
+      x.lang = lang;
+    }).catch(function () { x.host.textContent = LAB_T[lang].error; x.host.dataset.ready = '1'; });
+  }
+  function buildLab() {
+    LAB.forEach(function (x) {
+      var item = document.createElement('article');
+      item.className = 'lab-item';
+      item.id = 'lab-' + x.id;
+      item.innerHTML = '<div class="lab-text"><h3></h3><p class="lab-say"></p></div><div class="lab-host"></div>';
+      x.item = item; x.host = item.lastChild;
+      $(x.list || 'lab-list').appendChild(item);
+    });
+  }
+  // Called once the first picture is drawn: until then the page is short and every exhibit would count as near.
+  function watchLab() {
+    if (labWatched) return;
+    labWatched = true;
+    if (!window.IntersectionObserver) { LAB.forEach(openLab); return; }
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        io.unobserve(e.target);
+        openLab(LAB.filter(function (x) { return x.item === e.target; })[0]);
+      });
+    }, { rootMargin: '300px 0px' });
+    LAB.forEach(function (x) { io.observe(x.item); });
+  }
+  function applyLab() {
+    var L = LAB_T[lang];
+    $('to-lab').textContent = L.link;
+    $('lab-h').textContent = L.h;
+    $('lab-lead').textContent = L.lead;
+    $('to-more').textContent = L.moreLink;
+    $('more-h').textContent = L.moreH;
+    $('more-lead').textContent = L.moreLead;
+    $('lab-checks-h').textContent = L.checksH;
+    $('lab-checks-list').textContent = '';
+    L.checks.forEach(function (c) {
+      var li = document.createElement('li');
+      li.textContent = c;
+      $('lab-checks-list').appendChild(li);
+    });
+    LAB.forEach(function (x) {
+      var c = x.item.firstChild.children;
+      [0, 1].forEach(function (i) { c[i].textContent = L[x.id][i]; });
+      if (x.api && x.lang !== lang) { x.api.setLang(lang); x.lang = lang; }
+    });
+    $('lab-fail').hidden = !hind;   // its first line quotes the retest
+    if (!hind) return;
+    $('lab-fail-h').textContent = L.failH;
+    $('lab-fail-list').textContent = '';
+    L.fail({ n: hind.retest.tests, k: hind.retest.cleared }).concat(L.failAgree).forEach(function (f) {
+      var li = document.createElement('li');
+      li.textContent = f;
+      $('lab-fail-list').appendChild(li);
+    });
+  }
+  buildLab();
+
+  // The theme, shared with riad.cc: the same storage key and values, the same toggle. The pre-paint script in <head> has already set html.light.
+  function themeNow() { return document.documentElement.classList.contains('light') ? 'light' : 'dark'; }
+  window.caspianTheme = themeNow;
+  function syncThemeLabel() {
+    var tg = $('theme-toggle'), light = themeNow() === 'light';
+    tg.setAttribute('aria-label', t(light ? 'themeToDark' : 'themeToLight'));
+    tg.firstChild.textContent = light ? '\uD83C\uDF19' : '\u2600\uFE0F';
+  }
+  (function initTheme() {
+    var root = document.documentElement, settle;
+    function flip() {
+      var light = themeNow() !== 'light';
+      root.classList.toggle('light', light);
+      try { localStorage.setItem('portfolio-theme', light ? 'light' : 'dark'); } catch (e) { /* storage blocked: this visit only */ }
+      $('theme-color-meta').setAttribute('content', light ? '#ffffff' : '#050505');
+      syncThemeLabel();
+      document.dispatchEvent(new CustomEvent('caspian:theme', { detail: { theme: themeNow() } }));
+    }
+    // the toggle's click, as riad.cc makes it (src/lib/client/sfx.ts): a 60 ms triangle sweep from 180 to 60 Hz. The audio context is built on the first press, never before;
+    // the visitor's mute from riad.cc (portfolio-muted = 1) carries over.
+    var audio = null;
+    function click() {
+      try {
+        if (localStorage.getItem('portfolio-muted') === '1') return;
+      } catch (e) { /* storage blocked: not muted */ }
+      try {
+        var c = audio || (audio = new (window.AudioContext || window.webkitAudioContext)());
+        if (c.state === 'suspended') c.resume();
+        var o = c.createOscillator(), g = c.createGain(), t0 = c.currentTime;
+        o.type = 'triangle';
+        o.frequency.setValueAtTime(180, t0);
+        o.frequency.exponentialRampToValueAtTime(60, t0 + 0.06);
+        g.gain.setValueAtTime(0.1, t0);
+        g.gain.exponentialRampToValueAtTime(0.001, t0 + 0.06);
+        o.connect(g).connect(c.destination);
+        o.start(t0);
+        o.stop(t0 + 0.06);
+      } catch (e) { /* no Web Audio: silent */ }
+    }
+    $('theme-toggle').addEventListener('click', function () {
+      click();
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { flip(); return; }
+      root.style.setProperty('--tint-ms', '240ms');
+      root.style.setProperty('--tint-ground-ms', '150ms');
+      root.classList.add('theme-morphing');   // the transition has to be in the same style recalculation as the colour change
+      flip();
+      clearTimeout(settle);
+      settle = setTimeout(function () {
+        root.classList.remove('theme-morphing');
+        root.style.removeProperty('--tint-ms');
+        root.style.removeProperty('--tint-ground-ms');
+      }, 300);
+    });
+    document.addEventListener('keydown', function (e) {   // backslash, as on riad.cc
+      var a = document.activeElement;
+      if (e.key !== '\\' || e.metaKey || e.ctrlKey || e.altKey) return;
+      if (a && (a.tagName === 'INPUT' || a.tagName === 'TEXTAREA' || a.isContentEditable)) return;
+      e.preventDefault();
+      $('theme-toggle').click();
+    });
+    // what the canvases drew from the old tokens is drawn again from the new ones
+    document.addEventListener('caspian:theme', function () { if (region) drawStrip(+$('slider').value); });
+    syncThemeLabel();
+  })();
+
+  (function initLang() {
+    var l = new URLSearchParams(location.search).get('lang');
+    if (l !== 'en' && l !== 'az') {
+      try { l = localStorage.getItem('lang'); } catch (e) { l = null; }
+    }
+    lang = l === 'az' ? 'az' : 'en';
+    applyLang();
+  })();
+
+  // Every jump to an in-page target (the header links, a hash at load, hashchange) goes through jumpTo. The exhibits above a target load late and
+  // change the page's height, so a plain jump lands short. Load them now, scroll, then keep the target where it is while they, the first
+  // picture and the fonts settle (a ResizeObserver, so whatever changes the layout is covered), until the reader acts or 8 s have passed.
+  // The page has no smooth scrolling, so the jump and every correction are instant and never animate.
+  var held = null, HOLD_STOP = ['wheel', 'touchstart', 'keydown', 'pointerdown'];
+  function stopHold() {
+    if (!held) return;
+    var h = held;
+    held = null;
+    clearInterval(h.tick);
+    if (h.ro) h.ro.disconnect();
+    HOLD_STOP.forEach(function (n) { window.removeEventListener(n, stopHold, true); });
+  }
+  function hashEl() {
+    if (!hashTarget()) return null;
+    try { return document.getElementById(decodeURIComponent(location.hash.slice(1))); } catch (e) { return null; }
+  }
+  function jumpTo(target) {
+    if (held && held.target === target) return;   // a click and the hashchange it causes
+    stopHold();
+    var more = $('more'), film = $('film');
+    if (target !== film && target !== more && !(more.compareDocumentPosition(target) & Node.DOCUMENT_POSITION_FOLLOWING)) return;   // nothing loads late above these: the browser's own jump stands; the film and what follows it wait for the places list
+    var above = LAB.filter(function (x) {
+      var p = x.item.compareDocumentPosition(target);
+      return (p & Node.DOCUMENT_POSITION_FOLLOWING) && !(p & Node.DOCUMENT_POSITION_CONTAINED_BY);
+    });
+    above.forEach(openLab);
+    var margin = parseFloat(getComputedStyle(target).scrollMarginTop) || 0;
+    function put() {
+      var d = target.getBoundingClientRect().top - margin;
+      if (Math.abs(d) < 0.5) return false;
+      window.scrollBy(0, d);
+      return true;
+    }
+    try { target.scrollIntoView({ block: 'start', behavior: 'instant' }); } catch (e) { target.scrollIntoView(true); }
+    var t0 = performance.now(), moved = t0, ro = null;
+    if (window.ResizeObserver) {
+      ro = new ResizeObserver(function (es) {
+        var shifted = put();
+        if (shifted || es.some(function (e) { return e.target !== document.documentElement && e.target !== document.body; })) moved = performance.now();
+      });
+      [document.documentElement, document.body].concat(above.map(function (x) { return x.item; })).forEach(function (e) { ro.observe(e); });
+    }
+    var tick = setInterval(function () {   // also ends the hold when nothing is resizing any more
+      var now = performance.now();
+      if (put()) moved = now;
+      var quiet = labWatched && placesDone && (!document.fonts || document.fonts.status !== 'loading') && now - moved >= 300 &&
+        above.every(function (x) { return x.host.dataset.ready; });
+      if (quiet || now - t0 >= 8000) stopHold();
+    }, 100);
+    held = { target: target, tick: tick, ro: ro };
+    HOLD_STOP.forEach(function (n) { window.addEventListener(n, stopHold, { capture: true, passive: true }); });
+  }
+  ['to-film', 'to-more', 'to-lab'].forEach(function (id) {
+    $(id).addEventListener('click', function (e) {
+      var t = document.getElementById(this.getAttribute('href').slice(1));
+      if (t && !e.defaultPrevented && e.button === 0 && !(e.ctrlKey || e.metaKey || e.shiftKey || e.altKey)) jumpTo(t);
+    });
+  });
+  window.addEventListener('hashchange', function () { var t = hashEl(); if (t) jumpTo(t); else stopHold(); });
+  (function () {   // a reload or back/forward keeps the hash in the address but brings the reader back to where they were
+    var nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+    var t = hashEl();
+    if (t && !(nav && (nav.type === 'reload' || nav.type === 'back_forward'))) jumpTo(t);
+  })();
+  // A reader who scrolls past an exhibit before it has loaded: when it grows or shrinks above the window, a browser that does not anchor
+  // scrolling (Safari 26 and older) moves what the reader is looking at. There, scroll by the change once, before it is painted; only for an
+  // exhibit that was wholly above the window, never one on screen or below, and never during a jump's hold, which keeps its own target.
+  if (window.ResizeObserver) (function () {
+    var ro = new ResizeObserver(function (es) {
+      es.map(function (e) { return LAB.filter(function (x) { return x.host === e.target; })[0]; })
+        .sort(function (a, b) { return a.host.compareDocumentPosition(b.host) & Node.DOCUMENT_POSITION_FOLLOWING ? -1 : 1; })
+        .forEach(function (x) {   // top to bottom, each read after the scroll for the one above it
+          var r = x.host.getBoundingClientRect(), was = x.tall;
+          x.tall = r.height;
+          if (was === undefined || r.height === was || held || r.top + was > 0) return;
+          if (getComputedStyle(document.documentElement).overflowAnchor !== 'auto') window.scrollBy(0, r.height - was);
+        });
+    });
+    LAB.forEach(function (x) { ro.observe(x.host); });
+  })();
+
+  // The text faces load after first paint: once they are in, lay out again so nothing is sized for a fallback. The title (Cormorant) sets
+  // the height of the header, which fit() reads. Manrope always asks for "ə ş ğ İ" too, because place names have them in English as well,
+  // and for ≈ → ←, which the headline figure and the legends show. The other two families only ask for the extended range in Azerbaijani.
+  function fontsIn() {
+    if (!region) return;
+    fit();
+    drawStrip(+$('slider').value);
+    Object.keys(charts).forEach(function (k) { charts[k].redraw(); });
+    if (futChart) futChart.redraw();
+    drawBoxes(true);
+    if (testOn()) drawTestChart();
+  }
+  function loadFaces() {
+    if (!(document.fonts && document.fonts.load)) return;
+    var ext = 'əƏıİşŞğĞçÇöÖüÜ', own = lang === 'az' ? ext : ' ';
+    // each face is caught on its own: one that fails must not cancel the re-layout for the ones that did arrive
+    Promise.all([
+      ['600 24px "Cormorant Garamond"', own],
+      ['400 14px Manrope', ext + '≈→←'],
+      ['700 14px Manrope', ext + '≈'],
+      ['400 12px "JetBrains Mono"', own],
+      ['500 12px "JetBrains Mono"', own]
+    ].map(function (f) {
+      return document.fonts.load(f[0], f[1]).catch(function () { /* the system face stays */ });
+    })).then(fontsIn);
+  }
+  // after the load event: a font fetched before it holds it open, and then the prefetched pictures would too
+  if (document.readyState === 'complete') loadFaces(); else window.addEventListener('load', loadFaces);
+
+  // The Model test view needs a complete hindcast.json; anything less and the view is not offered.
+  function loadHindcast() {
+    return fetch('hindcast.json')
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (j) {
+        var ok = j && typeof j.f1 === 'number' && j.by_region && j.baselines && j.f1_interval &&
+          typeof j.origin_year === 'number' && typeof j.target_year === 'number' && typeof j.fall_m === 'number' &&
+          typeof j.baselines.uniform_retreat_f1 === 'number' && typeof j.baselines.slope_rule_f1 === 'number' &&
+          j.retest && typeof j.retest.tests === 'number' && typeof j.retest.cleared === 'number';
+        return ok ? j : null;
+      })
+      .catch(function () { return null; });
+  }
+
+  Promise.all([
+    fetch('data.json').then(function (r) {
+      if (!r.ok) throw new Error(r.status);
+      return r.json();
+    }),
+    loadHindcast()
+  ])
+    .then(function (res) {
+      hind = res[1];
+      start(res[0]);
+    })
+    .catch(function () {
+      statusEl.textContent = t('dataError');
+    });
+})();
+</script>
+</body>
+</html>

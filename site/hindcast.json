@@ -1,0 +1,59 @@
+{
+ "origin_year": 2018,
+ "target_year": 2026,
+ "fall_m": 1.2,
+ "candidate": "A model trained on how this coast dried out between earlier years and on the colour of the shallow water marks the most likely new land, as much of it as each metre of fall has uncovered so far.",
+ "chosen_after_first_results": true,
+ "f1": 0.685,
+ "f1_interval": [
+  0.625,
+  0.737
+ ],
+ "area_error_pct": -8.3,
+ "shoreline_error_m": 242,
+ "baselines": {
+  "uniform_retreat_f1": 0.491,
+  "slope_rule_f1": 0.581
+ },
+ "by_region": {
+  "coast": {
+   "f1": 0.685,
+   "hit_km2": 202.4,
+   "miss_km2": 105.7,
+   "false_alarm_km2": 80.2
+  },
+  "absheron": {
+   "f1": 0.707,
+   "hit_km2": 28.5,
+   "miss_km2": 15.4,
+   "false_alarm_km2": 8.2
+  },
+  "kura": {
+   "f1": 0.753,
+   "hit_km2": 54.0,
+   "miss_km2": 9.3,
+   "false_alarm_km2": 26.1
+  },
+  "gizil": {
+   "f1": 0.683,
+   "hit_km2": 76.4,
+   "miss_km2": 51.6,
+   "false_alarm_km2": 19.3
+  }
+ },
+ "retest": {
+  "tests": 15,
+  "cleared": 12,
+  "f1_range": [
+   0.591,
+   0.754
+  ],
+  "bar": "F1 at least 0.6, total area within 25%, and better than even retreat",
+  "verdict": "did not pass every test"
+ },
+ "colors": {
+  "hit": "#2e8b57",
+  "miss": "#b0308a",
+  "false_alarm": "#e3a04f"
+ }
+}

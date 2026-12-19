@@ -1,0 +1,6986 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-15T18:16:27Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 226791840,
+  "lat": 40.6341208,
+  "lon": 48.6383419,
+  "tags": {
+    "alt_name:ar": "الشماخية;شماخية",
+    "int_name": "Shamakhi",
+    "name": "Şamaxı",
+    "name:ar": "شماخي",
+    "name:az": "Şamaxı",
+    "name:en": "Shamakhi",
+    "name:fa": "شماخی",
+    "name:hi": "शामाखी",
+    "name:hy": "Շամախի",
+    "name:ja": "シャマフ",
+    "name:ml": "ഷമാഖി",
+    "name:ru": "Шемаха",
+    "name:uk": "Шамахи",
+    "place": "town",
+    "population": "41000",
+    "wikidata": "Q388224",
+    "wikimedia_commons": "Category:Şamaxı",
+    "wikipedia": "az:Şamaxı"
+  }
+},
+{
+  "type": "node",
+  "id": 226938372,
+  "lat": 39.9546055,
+  "lon": 48.9464339,
+  "tags": {
+    "name": "Şirvan",
+    "name:ar": "شروان",
+    "name:az": "Şirvan",
+    "name:azb": "شیروان",
+    "name:ce": "Ширван",
+    "name:en": "Shirvan",
+    "name:fa": "شیروان",
+    "name:fr": "Chirvan",
+    "name:hy": "Շիրվան",
+    "name:ja": "シルヴァーン",
+    "name:ka": "შირვანი",
+    "name:ml": "ഷിർവാൻ",
+    "name:ms": "Şirvan",
+    "name:pl": "Szyrwan",
+    "name:ru": "Ширван",
+    "name:tt": "Ширван",
+    "name:uk": "Ширван",
+    "place": "town",
+    "population": "85000",
+    "wikidata": "Q8082545",
+    "wikipedia": "az:Şirvan (Şamaxı)"
+  }
+},
+{
+  "type": "node",
+  "id": 228300327,
+  "lat": 40.0826777,
+  "lon": 49.4120821,
+  "tags": {
+    "addr:city": "Qaradağ Rayonu",
+    "name": "Qobustan",
+    "name:az": "Qobustan",
+    "name:en": "Gobustan",
+    "name:fa": "قبوستان",
+    "name:ja": "コブスタン",
+    "name:ml": "ഗൊബൂസ്ഥാൻ",
+    "name:ru": "Гобустан",
+    "place": "town",
+    "population": "16000",
+    "wikidata": "Q685724",
+    "wikipedia": "az:Qobustan (Qaradağ)"
+  }
+},
+{
+  "type": "node",
+  "id": 228307541,
+  "lat": 40.5324087,
+  "lon": 48.9275958,
+  "tags": {
+    "addr:district": "Qobustan rayonu",
+    "name": "Qobustan Mərəzə",
+    "name:az": "Qobustan Mərəzə",
+    "name:en": "Gobustan Maraza",
+    "name:fa": "قبوستان مرزه",
+    "name:ja": "ゴブスタン・マラザ",
+    "name:ml": "ഗൊബൂസ്ഥാൻ മറസ",
+    "name:ru": "Гобустан Мараза",
+    "name:uk": "Ґобустан Мараза",
+    "old_name": "Mərəzə",
+    "old_name:uk": "Мараза",
+    "place": "town",
+    "population": "9400"
+  }
+},
+{
+  "type": "node",
+  "id": 229492717,
+  "lat": 40.0286557,
+  "lon": 48.9350797,
+  "tags": {
+    "name": "Hacıqabul",
+    "name:az": "Hacıqabul",
+    "name:en": "Hajigabul",
+    "name:fa": "حاجی‌قبول",
+    "name:hy": "Հաջիգաբու",
+    "name:ja": "ハジュガブル",
+    "name:ml": "ഹാജിഗബൂൽ",
+    "name:ru": "Хаджыгабул",
+    "name:uk": "Хаджикабул",
+    "place": "town",
+    "population": "27400",
+    "wikidata": "Q2191437",
+    "wikipedia": "az:Hacıqabul"
+  }
+},
+{
+  "type": "node",
+  "id": 230964856,
+  "lat": 39.5981012,
+  "lon": 48.9844598,
+  "tags": {
+    "name": "Salyan",
+    "name:az": "Salyan",
+    "name:en": "Salyan",
+    "name:fa": "سالیان",
+    "name:hy": "Սալյան",
+    "name:ja": "サリヤン",
+    "name:ml": "സല്യാൻ",
+    "name:ru": "Сальян",
+    "name:uk": "Сальян",
+    "place": "town",
+    "population": "38900"
+  }
+},
+{
+  "type": "node",
+  "id": 231392834,
+  "lat": 39.4212677,
+  "lon": 48.8258761,
+  "tags": {
+    "addr:city": "Səlyan rayonu",
+    "name": "Şorsulu",
+    "name:az": "Şorsulu",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 231418623,
+  "lat": 39.0322111,
+  "lon": 48.6721093,
+  "tags": {
+    "name": "Masallı",
+    "name:en": "Masally",
+    "name:fa": "ماسال",
+    "name:ja": "マサッル",
+    "name:ml": "മാസാല്ലി",
+    "name:ru": "Масаллы",
+    "name:uk": "Масали",
+    "name:zh": "马萨雷",
+    "place": "town",
+    "population": "26700",
+    "wikidata": "Q512116",
+    "wikimedia_commons": "Category:Masallı",
+    "wikipedia": "az:Masallı"
+  }
+},
+{
+  "type": "node",
+  "id": 231493032,
+  "lat": 38.9299877,
+  "lon": 48.7085990,
+  "tags": {
+    "name": "Boradigah",
+    "name:az": "Boradigah",
+    "name:ru": "Борадигях",
+    "place": "village",
+    "population": "7100"
+  }
+},
+{
+  "type": "node",
+  "id": 244340354,
+  "lat": 40.3252712,
+  "lon": 49.7308283,
+  "tags": {
+    "name": "Lökbatan",
+    "name:az": "Lökbatan",
+    "name:fa": "لوک‌باتان",
+    "name:ru": "Локбатан",
+    "name:uk": "Локбатан",
+    "place": "town",
+    "population": "34400",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/",
+    "wikidata": "Q2027140",
+    "wikimedia_commons": "Category:Lökbatan",
+    "wikipedia": "en:Lökbatan"
+  }
+},
+{
+  "type": "node",
+  "id": 244370824,
+  "lat": 39.9477043,
+  "lon": 49.4066384,
+  "tags": {
+    "name": "Ələt",
+    "name:az": "Ələt",
+    "name:en": "Alat",
+    "name:fa": "الت",
+    "name:hu": "Aljat",
+    "name:ja": "アリャート",
+    "name:ml": "അൽയാത്ത്",
+    "name:ru": "Алят",
+    "place": "town",
+    "population": "12500",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 244371926,
+  "lat": 40.1708426,
+  "lon": 49.4632768,
+  "tags": {
+    "name": "Səngəçal",
+    "name:az": "Səngəçal",
+    "place": "village",
+    "population": "5000",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 244372671,
+  "lat": 40.4013170,
+  "lon": 49.7143913,
+  "tags": {
+    "name": "Qobu",
+    "name:az": "Qobu",
+    "name:ru": "Гобу",
+    "place": "village",
+    "population": "17400",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 339102495,
+  "lat": 40.4679226,
+  "lon": 49.8280230,
+  "tags": {
+    "is_in": "Baku, Azerbaijan",
+    "name": "Binəqədi",
+    "name:az": "Binəqədi",
+    "name:en": "Binagadi",
+    "name:fa": "بینه‌قدی",
+    "name:ml": "ബീനഗദി",
+    "name:ru": "Бинагади",
+    "name:uk": "Бінаґаді",
+    "place": "town",
+    "population": "44800",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 339117816,
+  "lat": 39.8788363,
+  "lon": 48.9244007,
+  "tags": {
+    "addr:city": "Şirvan rayonu",
+    "name": "Hacıqəhrəmanlı",
+    "name:az": "Hacıqəhrəmanlı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 1117022680,
+  "lat": 40.3411911,
+  "lon": 49.8076646,
+  "tags": {
+    "name": "Badamdar",
+    "name:az": "Badamdar",
+    "name:ru": "Бадамдар",
+    "place": "suburb",
+    "population": "29500",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 1117022693,
+  "lat": 40.3447822,
+  "lon": 49.8370641,
+  "tags": {
+    "alt_name": "Bayılov",
+    "int_name": "Bayıl",
+    "name": "Bayıl",
+    "name:az": "Bayıl",
+    "name:en": "Bail",
+    "name:ru": "Баилово",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 1117022698,
+  "lat": 40.4615983,
+  "lon": 49.9214189,
+  "tags": {
+    "name": "Balaxanı",
+    "name:az": "Balaxanı",
+    "name:ru": "Балаханы",
+    "place": "village",
+    "population": "21400",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 1117022714,
+  "lat": 40.4414812,
+  "lon": 49.8095503,
+  "tags": {
+    "alt_name": "Baladzhary",
+    "name": "Biləcəri",
+    "name:az": "Biləcəri",
+    "name:en": "Baladjary",
+    "name:ru": "Баладжары",
+    "place": "suburb",
+    "population": "76700",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 1470794207,
+  "lat": 40.5781819,
+  "lon": 48.8648819,
+  "tags": {
+    "addr:city": "Qobustan Mərəzə",
+    "addr:district": "Qobustan rayonu",
+    "name": "Cəyirli",
+    "name:az": "Cəyirli",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 1470794240,
+  "lat": 40.5703590,
+  "lon": 48.8792795,
+  "tags": {
+    "addr:city": "Qobustan Mərəzə",
+    "addr:district": "Qobustan rayonu",
+    "name": "Çelov",
+    "name:az": "Çelov",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 1641136757,
+  "lat": 40.5741603,
+  "lon": 50.0409276,
+  "tags": {
+    "name": "Bilgəh",
+    "name:az": "Bilgəh",
+    "name:ru": "Бильгях",
+    "place": "village",
+    "population": "9700",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 1641136759,
+  "lat": 40.4935881,
+  "lon": 50.1495477,
+  "tags": {
+    "name": "Mərdəkan",
+    "name:az": "Mərdəkan",
+    "name:bg": "Мардакан",
+    "name:ce": "Маьрдаькан",
+    "name:en": "Mardakan",
+    "name:fa": "مردکان",
+    "name:fr": "Mardakan",
+    "name:hy": "Մարդաքան",
+    "name:ka": "მარდაკიანი",
+    "name:ko": "마르다칸",
+    "name:ml": "മർദക്കാൻ",
+    "name:ru": "Мардакан",
+    "name:sv": "Mardakyany",
+    "name:tr": "Mardakan",
+    "name:uk": "Мардакан",
+    "name:uz": "Mardakon",
+    "place": "town",
+    "population": "32084",
+    "population:date": "2023-01-01",
+    "source:population": "https://xazar-ih.gov.az/az/ehalisi.html",
+    "wikidata": "Q1026043",
+    "wikimedia_commons": "Category:Mardakan",
+    "wikipedia": "en:Mardakan"
+  }
+},
+{
+  "type": "node",
+  "id": 1642800271,
+  "lat": 40.4228474,
+  "lon": 49.9616040,
+  "tags": {
+    "alt_name": "Razin",
+    "name": "Bakıxanov",
+    "name:en": "Bakikhanov",
+    "name:fa": "باکیخانوف",
+    "name:ru": "Бакиханов",
+    "place": "suburb",
+    "population": "64700",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 1797982447,
+  "lat": 40.9106624,
+  "lon": 49.0719585,
+  "tags": {
+    "name": "Xızı",
+    "name:az": "Xızı",
+    "name:en": "Khizi",
+    "name:fa": "خیزی",
+    "name:ja": "フズィ",
+    "name:ml": "ഖിസി",
+    "name:ru": "Хызы",
+    "name:uk": "Хизи",
+    "place": "town",
+    "population": "1600",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 1849683441,
+  "lat": 41.0754120,
+  "lon": 49.1129023,
+  "tags": {
+    "name": "Siyəzən",
+    "name:be": "Сіязань",
+    "name:ce": "Сийаьзаьн",
+    "name:cv": "Сиазань",
+    "name:de": "Siyəzən",
+    "name:en": "Siazan",
+    "name:es": "Siazán",
+    "name:fa": "سیه‌زن",
+    "name:hy": "Սիազան",
+    "name:ka": "სიაზანი",
+    "name:lt": "Sijezenas",
+    "name:ml": "സിയസൻ",
+    "name:ro": "Siyazan",
+    "name:ru": "Сиазань",
+    "name:sr": "Sijezen",
+    "name:tg": "Сиёзан",
+    "name:tr": "Siyezen",
+    "name:tt": "Сиязән",
+    "name:uk": "Сіазань",
+    "name:ur": "سیاہ زن",
+    "name:uz": "Siyazan",
+    "name:zh": "錫阿贊",
+    "place": "town",
+    "population": "26300",
+    "wikidata": "Q1017683",
+    "wikimedia_commons": "Category:Siyəzən",
+    "wikipedia": "en:Siyazan"
+  }
+},
+{
+  "type": "node",
+  "id": 1878169917,
+  "lat": 40.4441331,
+  "lon": 50.1631749,
+  "tags": {
+    "name": "Qala",
+    "name:az": "Qala",
+    "place": "village",
+    "population": "2900"
+  }
+},
+{
+  "type": "node",
+  "id": 1880415465,
+  "lat": 40.4591806,
+  "lon": 50.3339854,
+  "tags": {
+    "alt_name": "Artyom",
+    "name": "Pirallahı",
+    "name:ar": "أرتيوم",
+    "name:az": "Pirallahı",
+    "name:be": "Піралахі",
+    "name:ce": "ПираллахӀи",
+    "name:el": "Πιραλλαχί",
+    "name:en": "Pirallahı",
+    "name:fa": "آرتیوم",
+    "name:hy": "Պիրալահի",
+    "name:ru": "Пираллахы",
+    "name:uk": "Піраллаги",
+    "place": "town",
+    "population": "16200",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/",
+    "wikipedia": "az:Pirallahı"
+  }
+},
+{
+  "type": "node",
+  "id": 1880415466,
+  "lat": 40.4424261,
+  "lon": 49.6876480,
+  "tags": {
+    "addr:city": "Abşeron",
+    "name": "Atyalı",
+    "name:az": "Atyalı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 1880415467,
+  "lat": 40.3720270,
+  "lon": 49.6798494,
+  "tags": {
+    "is_in:rayon": "Abşeron",
+    "name": "Güzdək",
+    "name:az": "Güzdək",
+    "name:ru": "Гюздек",
+    "place": "village",
+    "population": "3000",
+    "source": "wikipedia"
+  }
+},
+{
+  "type": "node",
+  "id": 1880415468,
+  "lat": 40.4687491,
+  "lon": 49.6217908,
+  "tags": {
+    "is_in:rayon": "Qaradağ",
+    "name": "Müşfiqabad",
+    "name:az": "Müşfiqabad",
+    "name:fa": "مشفق‌آباد",
+    "name:ru": "Мушфигабад",
+    "place": "village",
+    "population": "16190",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/",
+    "wikidata": "Q6950599",
+    "wikipedia": "en:Müşviqabad"
+  }
+},
+{
+  "type": "node",
+  "id": 1880415469,
+  "lat": 40.2965707,
+  "lon": 49.6613216,
+  "tags": {
+    "name": "Puta",
+    "name:az": "Puta",
+    "name:ru": "Пута",
+    "place": "village",
+    "population": "2753",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 1880415470,
+  "lat": 40.4293193,
+  "lon": 49.7670712,
+  "tags": {
+    "name": "Sulutəpə",
+    "name:az": "Sulutəpə",
+    "place": "village",
+    "population": "23440",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 1880415471,
+  "lat": 40.3632362,
+  "lon": 49.7637229,
+  "tags": {
+    "is_in:municipality": "Lökbatan",
+    "is_in:rayon": "Qaradağ",
+    "name": "Şubanı",
+    "name:az": "Şubanı",
+    "place": "suburb",
+    "source": "wikipedia"
+  }
+},
+{
+  "type": "node",
+  "id": 1882145218,
+  "lat": 41.4959694,
+  "lon": 48.7184088,
+  "tags": {
+    "addr:city": "Xaçmaz rayonu",
+    "name": "Ağarəhimoba",
+    "name:az": "Ağarəhimoba",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 1882147878,
+  "lat": 41.4005041,
+  "lon": 48.7276030,
+  "tags": {
+    "addr:city": "Xacmaz rayonu",
+    "name": "Ağayazı Buduq",
+    "name:az": "Ağayazı Buduq",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 1882150738,
+  "lat": 41.5383694,
+  "lon": 48.7618708,
+  "tags": {
+    "addr:city": "Xacmaz rayonu",
+    "name": "Ağtala",
+    "name:az": "Ağtala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 1882155537,
+  "lat": 41.5199813,
+  "lon": 48.7010399,
+  "tags": {
+    "addr:city": "Xacmaz rayonu",
+    "name": "Gödəkli",
+    "name:az": "Gödəkli",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 1882157548,
+  "lat": 41.4945230,
+  "lon": 48.6672757,
+  "tags": {
+    "addr:city": "Xaçmaz rayonu",
+    "name": "Alekseyevka",
+    "name:az": "Alekseyevka",
+    "name:ru": "Алексеевка",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 1882485352,
+  "lat": 41.4389007,
+  "lon": 48.7660711,
+  "tags": {
+    "addr:city": "Xacmaz rayonu",
+    "name": "Armudpadar",
+    "name:az": "Armudpadar",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 1882497916,
+  "lat": 41.7202066,
+  "lon": 48.7321057,
+  "tags": {
+    "addr:city": "Xaçmaz rayonu",
+    "name": "Aşağıoba (Seyidli) kəndi",
+    "name:az": "Aşağıoba",
+    "name:lez": "Агъауба",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 1882503470,
+  "lat": 41.3935149,
+  "lon": 48.8696837,
+  "tags": {
+    "addr:city": "Xaçmaz rayonu",
+    "name": "Çarxı",
+    "name:az": "Çarxı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 1882514394,
+  "lat": 41.5248775,
+  "lon": 48.7811009,
+  "tags": {
+    "addr:city": "Xacmaz rayonu",
+    "name": "Çiləgir",
+    "name:az": "Çiləgir",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 1882521418,
+  "lat": 41.5750316,
+  "lon": 48.7651487,
+  "tags": {
+    "name": "Dədəli",
+    "name:az": "Dədəli",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 1882525033,
+  "lat": 41.4236530,
+  "lon": 48.7434878,
+  "tags": {
+    "addr:city": "Xacmaz rayonu",
+    "name": "Yergüc",
+    "name:az": "Yergüc",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 1882918319,
+  "lat": 41.5334146,
+  "lon": 48.8121032,
+  "tags": {
+    "addr:city": "Xacmaz rayonu",
+    "name": "Hacıəhmədoba",
+    "name:az": "Hacıəhmədoba",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 1882918844,
+  "lat": 41.4078095,
+  "lon": 48.6988544,
+  "tags": {
+    "addr:city": "Xacmaz rayonu",
+    "name": "Hacıəlibəy",
+    "name:az": "Hacıəlibəy",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 1885271085,
+  "lat": 40.4200285,
+  "lon": 50.0018916,
+  "tags": {
+    "name": "Suraxanı",
+    "name:az": "Suraxanı",
+    "name:fa": "سوراخانی",
+    "name:ru": "Сураханы",
+    "place": "village",
+    "population": "210500"
+  }
+},
+{
+  "type": "node",
+  "id": 1885271086,
+  "lat": 40.4219750,
+  "lon": 49.9900707,
+  "tags": {
+    "name": "Əmircan",
+    "place": "village",
+    "population": "30300",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 1885278455,
+  "lat": 40.4164838,
+  "lon": 49.8115722,
+  "tags": {
+    "name": "4-cü Mikrorayon",
+    "name:az": "4-cü Mikrorayon",
+    "name:en": "4th microdistrict",
+    "name:ru": "4-й микрорайон",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 1886282978,
+  "lat": 40.5301683,
+  "lon": 49.8457261,
+  "tags": {
+    "name": "Fatmayı",
+    "name:az": "Fatmayı",
+    "name:ru": "Фатмайы",
+    "place": "village",
+    "population": "1816"
+  }
+},
+{
+  "type": "node",
+  "id": 1886282980,
+  "lat": 40.2270450,
+  "lon": 49.5805255,
+  "tags": {
+    "alt_name": "Primorski",
+    "name": "Sahil",
+    "name:az": "Sahil",
+    "name:fa": "ساحل",
+    "name:ml": "സാഹിൽ",
+    "name:ru": "Сахиль",
+    "name:uk": "Сахіль",
+    "place": "town",
+    "population": "22200",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 1886282982,
+  "lat": 40.4718730,
+  "lon": 49.7552234,
+  "tags": {
+    "name": "Masazır",
+    "name:az": "Masazır",
+    "name:ru": "Масазыр",
+    "place": "village",
+    "population": "11240"
+  }
+},
+{
+  "type": "node",
+  "id": 1887565774,
+  "lat": 41.6328952,
+  "lon": 48.6803534,
+  "tags": {
+    "addr:city": "Xaçmaz rayonu",
+    "int_name": "Khudat",
+    "is_in": "Azerbaijan",
+    "name": "Xudat",
+    "name:az": "Xudat",
+    "name:en": "Khudat",
+    "name:fa": "خودات",
+    "name:ml": "ഖുദാത്ത്",
+    "name:ru": "Худат",
+    "place": "town",
+    "population": "17000"
+  }
+},
+{
+  "type": "node",
+  "id": 1930089730,
+  "lat": 40.3794440,
+  "lon": 49.8019244,
+  "tags": {
+    "name": "Yasamal",
+    "name:az": "Yasamal",
+    "name:en": "Yasamal",
+    "name:ru": "Ясамал",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 1933649511,
+  "lat": 40.4187325,
+  "lon": 49.8497934,
+  "tags": {
+    "name": "Dərnəgül",
+    "name:az": "Dərnəgül",
+    "name:ru": "Дарнагюль",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 1952553592,
+  "lat": 40.5730069,
+  "lon": 49.7093423,
+  "tags": {
+    "int_name": "Jorat",
+    "name": "Corat",
+    "name:az": "Corat",
+    "name:fa": "جورات",
+    "name:ru": "Джорат",
+    "place": "village",
+    "population": "9038",
+    "wikidata": "Q4120953",
+    "wikimedia_commons": "Category:Corat",
+    "wikipedia": "en:Corat"
+  }
+},
+{
+  "type": "node",
+  "id": 1979028281,
+  "lat": 40.4310813,
+  "lon": 49.8362475,
+  "tags": {
+    "name": "Rəsulzadə",
+    "name:az": "Rəsulzadə",
+    "name:ru": "Расулзаде",
+    "place": "suburb",
+    "population": "52200",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 1993700524,
+  "lat": 40.4814161,
+  "lon": 49.5996485,
+  "tags": {
+    "name": "Pirəkəşkül",
+    "name:az": "Pirəkəşkül",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2064647688,
+  "lat": 40.4962645,
+  "lon": 49.8497478,
+  "tags": {
+    "name": "Mehdiabad",
+    "name:az": "Mehdiabad",
+    "name:ru": "Мехтиабад",
+    "place": "village",
+    "population": "20500",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 2095640706,
+  "lat": 41.5815075,
+  "lon": 48.6826631,
+  "tags": {
+    "addr:city": "Xaçmaz rayonu",
+    "name": "Həsənqal",
+    "name:az": "Həsənqal",
+    "name:en": "Hasangala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2095649974,
+  "lat": 41.4031355,
+  "lon": 48.8099775,
+  "tags": {
+    "addr:city": "Xacmaz rayonu",
+    "name": "Hülövlü",
+    "name:az": "Hülövlü",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2095662831,
+  "lat": 41.4785587,
+  "lon": 48.7925618,
+  "tags": {
+    "addr:city": "Xacmaz rayonu",
+    "name": "Köhnə Xaçmaz",
+    "name:az": "Köhnə Xaçmaz",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2095665469,
+  "lat": 41.6210915,
+  "lon": 48.6549934,
+  "tags": {
+    "addr:city": "Xaçmaz rayonu",
+    "name": "Köhnə Xudat",
+    "name:az": "Köhnə Xudat",
+    "name:lez": "ЦIуру Худат",
+    "name:ru": "Кёгняхудат",
+    "place": "village",
+    "wikidata": "Q4740421",
+    "wikipedia": "az:Köhnə Xudat (Xaçmaz)"
+  }
+},
+{
+  "type": "node",
+  "id": 2134717015,
+  "lat": 40.4488628,
+  "lon": 48.6031467,
+  "tags": {
+    "addr:city": "Şamaxı rayonu",
+    "name": "Ovçulu",
+    "name:az": "Ovçulu",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2429580161,
+  "lat": 41.6942631,
+  "lon": 48.6247111,
+  "tags": {
+    "addr:city": "Xaçmaz rayonu",
+    "name": "Ləcət",
+    "name:az": "Ləcət",
+    "name:lez": "Лечет",
+    "place": "village",
+    "wikidata": "Q4739031",
+    "wikipedia": "az:Ləcət (Xaçmaz)"
+  }
+},
+{
+  "type": "node",
+  "id": 2564078372,
+  "lat": 40.5422338,
+  "lon": 49.6602979,
+  "tags": {
+    "name": "Ceyranbatan",
+    "name:az": "Ceyranbatan",
+    "place": "village",
+    "population": "9600",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 2564078373,
+  "lat": 40.5347917,
+  "lon": 49.7140443,
+  "tags": {
+    "name": "Saray",
+    "name:az": "Saray",
+    "name:ru": "Сарай",
+    "place": "village",
+    "population": "37600",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 2567920965,
+  "lat": 40.5222385,
+  "lon": 50.1029082,
+  "tags": {
+    "name": "Buzovna",
+    "name:az": "Buzovna",
+    "name:ru": "Бузовна",
+    "place": "village",
+    "population": "34300",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 2567920966,
+  "lat": 40.4156299,
+  "lon": 50.2996629,
+  "tags": {
+    "alt_name": "Qaya",
+    "name": "Dübəndi",
+    "name:az": "Dübəndi",
+    "name:fa": "دوبندی",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2567920968,
+  "lat": 40.4867414,
+  "lon": 50.1839699,
+  "tags": {
+    "name": "Şüvəlan",
+    "name:az": "Şüvəlan",
+    "name:ru": "Шувелан",
+    "place": "village",
+    "population": "20900",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 2593591503,
+  "lat": 40.4488891,
+  "lon": 50.0893889,
+  "tags": {
+    "name": "Binə",
+    "name:az": "Binə",
+    "name:en": "Bine",
+    "name:fa": "بینه",
+    "name:ru": "Бина",
+    "place": "village",
+    "population": "80100",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 2593591504,
+  "lat": 40.3669228,
+  "lon": 50.2905290,
+  "tags": {
+    "name": "Zirə",
+    "name:az": "Zirə",
+    "name:en": "Zire",
+    "name:fa": "زیره",
+    "name:ru": "Зиря",
+    "place": "village",
+    "population": "11700",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 2593591506,
+  "lat": 40.3662798,
+  "lon": 50.2131192,
+  "tags": {
+    "name": "Türkan",
+    "name:az": "Türkan",
+    "name:fa": "ترکان",
+    "name:ru": "Тюркан",
+    "place": "village",
+    "population": "12600",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 2768989920,
+  "lat": 40.5466594,
+  "lon": 49.8299236,
+  "tags": {
+    "name": "Goradil",
+    "name:az": "Goradil",
+    "place": "village",
+    "population": "1500"
+  }
+},
+{
+  "type": "node",
+  "id": 2769037514,
+  "lat": 40.4302954,
+  "lon": 50.0374178,
+  "tags": {
+    "name": "Yeni Suraxanı",
+    "name:en": "Yeni Surakhany",
+    "name:ru": "Ени Сураханы",
+    "place": "village",
+    "population": "15900",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 2769052087,
+  "lat": 40.5587662,
+  "lon": 49.8873393,
+  "tags": {
+    "name": "Pirşağı",
+    "name:az": "Pirşağı",
+    "name:ru": "Пиршаги",
+    "place": "village",
+    "population": "7300",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 2769061352,
+  "lat": 40.5315618,
+  "lon": 50.0009549,
+  "tags": {
+    "name": "Maştağa",
+    "name:az": "Maştağa",
+    "name:en": "Mastaga",
+    "name:fa": "مشهدی‌آقا",
+    "name:ru": "Маштага",
+    "name:tr": "Maştağa",
+    "place": "village",
+    "population": "91400",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 2769061353,
+  "lat": 40.5588769,
+  "lon": 50.0065319,
+  "tags": {
+    "name": "Nardaran",
+    "name:az": "Nardaran",
+    "name:en": "Nardaran",
+    "name:ru": "Нардаран",
+    "place": "village",
+    "population": "24100",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 2773322813,
+  "lat": 40.4812238,
+  "lon": 49.9525772,
+  "tags": {
+    "name": "Zabrat",
+    "name:az": "Zabrat qəsəbəsi",
+    "name:ru": "Забрат",
+    "place": "village",
+    "population": "37800",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 2773420099,
+  "lat": 40.4481434,
+  "lon": 49.9338900,
+  "tags": {
+    "name": "Sabunçu",
+    "name:az": "Sabunçu",
+    "name:ru": "Сабунчи",
+    "place": "village",
+    "population": "25800",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 2775724264,
+  "lat": 40.5507963,
+  "lon": 49.9172226,
+  "tags": {
+    "name": "Kürdəxanı",
+    "name:az": "Kürdəxanı",
+    "place": "village",
+    "population": "10100",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 2784775206,
+  "lat": 40.6228902,
+  "lon": 49.5591196,
+  "tags": {
+    "addr:city": "Sumqayıt",
+    "name": "Zeynalabdin Tağıyev",
+    "name:az": "Zeynalabdin Tağıyev",
+    "name:ru": "посёлок Гаджи Зейналабдин",
+    "place": "suburb",
+    "population": "29700",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 2785101849,
+  "lat": 40.9923128,
+  "lon": 48.6124493,
+  "tags": {
+    "name": "Utuq",
+    "name:az": "Utuq",
+    "place": "village",
+    "wikidata": "Q4845862"
+  }
+},
+{
+  "type": "node",
+  "id": 2785101852,
+  "lat": 40.9488947,
+  "lon": 49.2801675,
+  "tags": {
+    "addr:city": "Siyəzən rayonu",
+    "name": "Zarat",
+    "name:az": "Zarat",
+    "name:ru": "Зарат",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2785109676,
+  "lat": 40.7875376,
+  "lon": 49.4005431,
+  "tags": {
+    "addr:city": "Xızı rayonu",
+    "name": "Sitalçay",
+    "name:az": "Sitalçay",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2785312089,
+  "lat": 41.1628334,
+  "lon": 49.0820553,
+  "tags": {
+    "addr:city": "Siyəzən rayonu",
+    "name": "Sarvan Yenikənd",
+    "name:az": "Sarvan Yenikənd",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2785339980,
+  "lat": 41.2586224,
+  "lon": 48.9010079,
+  "tags": {
+    "addr:city": "Şabran rayonu",
+    "name": "Qəndov",
+    "name:az": "Qəndov",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2785339981,
+  "lat": 41.2175089,
+  "lon": 48.9609871,
+  "tags": {
+    "name": "Sincanboyad",
+    "name:az": "Sincanboyad",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2785361740,
+  "lat": 41.2887289,
+  "lon": 48.9170056,
+  "tags": {
+    "addr:city": "Şabran rayonu",
+    "name": "Uzunboyat",
+    "name:az": "Uzunboyat",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2785364810,
+  "lat": 41.3142518,
+  "lon": 48.9109045,
+  "tags": {
+    "addr:city": "Şabran",
+    "name": "Rəhimli",
+    "name:az": "Rəhimli",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2785376573,
+  "lat": 41.2687251,
+  "lon": 48.8621412,
+  "tags": {
+    "addr:city": "Şabran",
+    "name": "Piramsan",
+    "name:az": "Piramsan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2785384511,
+  "lat": 41.3255447,
+  "lon": 48.8772149,
+  "tags": {
+    "name": "Beynəlmiləl",
+    "name:az": "Beynəlmiləl",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2785400489,
+  "lat": 41.3363318,
+  "lon": 48.7794335,
+  "tags": {
+    "addr:city": "Quba",
+    "name": "Vəlvələ",
+    "name:az": "Vəlvələ",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2785402613,
+  "lat": 41.3432662,
+  "lon": 48.7537184,
+  "tags": {
+    "addr:city": "Quba",
+    "name": "İsnovqışlaq",
+    "name:az": "İsnovqışlaq",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2786181855,
+  "lat": 41.3798446,
+  "lon": 48.6480919,
+  "tags": {
+    "addr:city": "Quba rayonu",
+    "name": "Bağbanlı",
+    "name:az": "Bağbanlı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2786181863,
+  "lat": 41.3749184,
+  "lon": 48.6413788,
+  "tags": {
+    "addr:city": "Quba rayonu",
+    "name": "Qacar Zeyid",
+    "name:az": "Qacar Zeyid",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2789797233,
+  "lat": 40.8719640,
+  "lon": 49.3443868,
+  "tags": {
+    "addr:city": "Xızı rayonu",
+    "name": "Giləzi",
+    "name:az": "Giləzi",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2789864621,
+  "lat": 41.3556376,
+  "lon": 48.6423314,
+  "tags": {
+    "addr:city": "Quba rayonu",
+    "name": "Nüqədiqazmalar",
+    "name:az": "Nüqədiqazmalar",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2789944203,
+  "lat": 41.3170398,
+  "lon": 48.7234136,
+  "tags": {
+    "name": "Tələbiqışlaq",
+    "name:az": "Tələbiqışlaq",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2790272396,
+  "lat": 41.2038751,
+  "lon": 48.6194363,
+  "tags": {
+    "name": "Təngəaltı",
+    "name:az": "Təngəaltı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2790357996,
+  "lat": 41.2259001,
+  "lon": 48.6496781,
+  "tags": {
+    "name": "Səbətlər",
+    "name:az": "Səbətlər",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2790357997,
+  "lat": 41.2136779,
+  "lon": 48.6779984,
+  "tags": {
+    "name": "Çiçi",
+    "name:az": "Çiçi",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2790398758,
+  "lat": 41.3285684,
+  "lon": 48.7045496,
+  "tags": {
+    "name": "Küçeyi",
+    "name:az": "Küçeyi",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2790398761,
+  "lat": 41.3277536,
+  "lon": 48.6720711,
+  "tags": {
+    "name": "Pirvahid",
+    "name:az": "Pirvahid",
+    "name:en": "Pirvahid",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2791004209,
+  "lat": 41.3336730,
+  "lon": 48.8752715,
+  "tags": {
+    "name": "Ağalığ",
+    "name:az": "Ağalığ",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2791004274,
+  "lat": 41.2856127,
+  "lon": 48.8782824,
+  "tags": {
+    "addr:city": "Şabran rayonu",
+    "name": "Şahnəzərli",
+    "name:az": "Şahnəzərli",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2791938410,
+  "lat": 40.4809975,
+  "lon": 49.6662012,
+  "tags": {
+    "is_in:rayon": "Qaradağ",
+    "name": "Aşağı Güzdək",
+    "name:az": "Aşağı Güzdək",
+    "place": "village",
+    "population": "7800",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 2791951108,
+  "lat": 40.4971908,
+  "lon": 49.4946631,
+  "tags": {
+    "addr:city": "Abşeron Rayonu",
+    "name": "Qobustan qəsəbəsi",
+    "name:az": "Qobustan qəsəbəsi",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2792126578,
+  "lat": 40.6317854,
+  "lon": 48.9220501,
+  "tags": {
+    "addr:city": "Qobustan Mərəzə Rayonu",
+    "name": "Nabur",
+    "name:az": "Nabur",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2792141192,
+  "lat": 40.6268216,
+  "lon": 48.8310573,
+  "tags": {
+    "addr:city": "Qobustan Mərəzə Rayonu",
+    "name": "Sündü",
+    "name:az": "Sündü",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2792141195,
+  "lat": 40.6920174,
+  "lon": 48.8640971,
+  "tags": {
+    "addr:city": "Qobustan Mərəzə Rayonu",
+    "name": "Xilmilli",
+    "name:az": "Xilmilli",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2792192461,
+  "lat": 40.4732393,
+  "lon": 48.7899708,
+  "tags": {
+    "addr:city": "Qobustan Mərəzə rayonu",
+    "name": "Yekəxana",
+    "name:az": "Yekəxana",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2792217177,
+  "lat": 40.5900620,
+  "lon": 48.7348697,
+  "tags": {
+    "addr:district": "Şamaxı rayonu",
+    "name": "Mərzəndiyə",
+    "name:az": "Mərzəndiyə",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2792217179,
+  "lat": 40.5864188,
+  "lon": 48.7054955,
+  "tags": {
+    "name": "Sabir",
+    "name:az": "Sabir",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2792217181,
+  "lat": 40.6257541,
+  "lon": 48.7860978,
+  "tags": {
+    "addr:city": "Qobustan Mərəzə Rayonu",
+    "name": "Təklə Mirzəbaba",
+    "name:az": "Təklə Mirzəbaba",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2792217182,
+  "lat": 40.5911137,
+  "lon": 48.7786281,
+  "tags": {
+    "addr:city": "Qobustan Mərəzə Rayonu",
+    "name": "Təklə",
+    "name:az": "Təklə",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2792217186,
+  "lat": 40.6175716,
+  "lon": 48.7619895,
+  "tags": {
+    "addr:city": "Qobustan Mərəzə Rayonu",
+    "name": "Ərəbşalbaş",
+    "name:az": "Ərəbşalbaş",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2792446584,
+  "lat": 40.6627312,
+  "lon": 48.6970136,
+  "tags": {
+    "name": "İkinci Cabanı",
+    "name:az": "İkinci Cabanı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2792499691,
+  "lat": 40.6882195,
+  "lon": 48.6318416,
+  "tags": {
+    "addr:city": "Şamaxı rayonu",
+    "name": "Məlhəm",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2792499692,
+  "lat": 40.7109352,
+  "lon": 48.6321424,
+  "tags": {
+    "addr:city": "Şamaxı rayonu",
+    "name": "Çuxuryurd",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2793244214,
+  "lat": 41.5721824,
+  "lon": 48.7249931,
+  "tags": {
+    "addr:city": "Xaçmaz rayonu",
+    "name": "Qusarçay",
+    "name:az": "Qusarçay",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2793244219,
+  "lat": 41.6588492,
+  "lon": 48.6700456,
+  "tags": {
+    "addr:city": "Xaçmaz rayonu",
+    "name": "Susayqışlaq",
+    "name:az": "Susayqışlaq",
+    "name:lez": "Сусайхъишлах",
+    "name:ru": "Сусайкышлак",
+    "place": "village",
+    "wikidata": "Q4737926",
+    "wikipedia": "az:Susayqışlaq (Xaçmaz)"
+  }
+},
+{
+  "type": "node",
+  "id": 2794260892,
+  "lat": 41.6650810,
+  "lon": 48.7788129,
+  "tags": {
+    "addr:city": "Xaçmaz rayonu",
+    "name": "Müqtədir",
+    "name:az": "Müqtədir",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2794324443,
+  "lat": 41.5542355,
+  "lon": 48.6599919,
+  "tags": {
+    "addr:city": "Xaçmaz rayonu",
+    "name": "Pirquluoba",
+    "name:az": "Pirquluoba",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2794363254,
+  "lat": 41.5184706,
+  "lon": 48.9169248,
+  "tags": {
+    "addr:city": "Xacmaz rayonu",
+    "name": "Niyazoba",
+    "name:az": "Niyazoba",
+    "name:lez": "Ниязуба",
+    "place": "village",
+    "wikidata": "Q2360688",
+    "wikipedia": "ru:Ниязоба"
+  }
+},
+{
+  "type": "node",
+  "id": 2794368051,
+  "lat": 41.5100105,
+  "lon": 48.7593846,
+  "tags": {
+    "addr:city": "Xacmaz rayonu",
+    "name": "Mürşüdoba",
+    "name:az": "Mürşüdoba",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2794377134,
+  "lat": 41.5329088,
+  "lon": 48.7482608,
+  "tags": {
+    "addr:city": "Xacmaz rayonu",
+    "name": "Nərəcan",
+    "name:az": "Nərəcan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2794377135,
+  "lat": 41.5502886,
+  "lon": 48.7291150,
+  "tags": {
+    "name": "Palçıqoba",
+    "name:az": "Palçıqoba",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2794377136,
+  "lat": 41.5471704,
+  "lon": 48.7193632,
+  "tags": {
+    "addr:city": "Xaçmaz rayonu",
+    "name": "Çinartala",
+    "name:az": "Çinartala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2794407472,
+  "lat": 41.4965068,
+  "lon": 48.7382218,
+  "tags": {
+    "addr:city": "Xaçmaz rayonu",
+    "name": "Qadaşoba",
+    "name:az": "Qadaşoba",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2794422850,
+  "lat": 41.4978699,
+  "lon": 48.7592612,
+  "tags": {
+    "addr:city": "Xacmaz rayonu",
+    "name": "Müzəffəroba",
+    "name:az": "Müzəffəroba",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2794446027,
+  "lat": 41.4937145,
+  "lon": 48.7820042,
+  "tags": {
+    "addr:city": "Xacmaz rayonu",
+    "name": "Müşkür",
+    "name:az": "Müşkür",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2794464606,
+  "lat": 41.4702188,
+  "lon": 48.7176134,
+  "tags": {
+    "name": "Qımılqışlaq",
+    "name:az": "Qımılqışlaq",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2794464608,
+  "lat": 41.4417420,
+  "lon": 48.7295305,
+  "tags": {
+    "addr:city": "Xacmaz rayonu",
+    "name": "Üçgünqışlaq",
+    "name:az": "Üçgünqışlaq",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2794474593,
+  "lat": 41.4030119,
+  "lon": 48.6894059,
+  "tags": {
+    "addr:city": "Quba rayonu",
+    "name": "Barlı",
+    "name:az": "Barlı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2794474600,
+  "lat": 41.4512828,
+  "lon": 48.6758761,
+  "tags": {
+    "addr:city": "Quba rayonu",
+    "name": "Əliməmmədoba",
+    "name:az": "Əliməmmədoba",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2795812795,
+  "lat": 41.4522983,
+  "lon": 48.6432143,
+  "tags": {
+    "addr:city": "Quba rayonu",
+    "name": "Hacıhüseynli",
+    "name:az": "Hacıhüseynli",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2795812796,
+  "lat": 41.5004313,
+  "lon": 48.6203074,
+  "tags": {
+    "addr:city": "Qusar rayonu",
+    "name": "Kuzunqışlaq",
+    "name:az": "Kuzunqışlaq",
+    "name:lez": "Кузун хъишлах",
+    "name:ru": "Кузунгышлаг",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2795912907,
+  "lat": 41.4273582,
+  "lon": 48.6555460,
+  "tags": {
+    "addr:city": "Quba rayonu",
+    "name": "Hacıqaib",
+    "name:az": "Hacıqaib",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2795912909,
+  "lat": 41.3973726,
+  "lon": 48.6418711,
+  "tags": {
+    "addr:city": "Quba rayonu",
+    "name": "Zərdabi",
+    "name:az": "Zərdabi",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2795937462,
+  "lat": 41.3646083,
+  "lon": 48.6017882,
+  "tags": {
+    "addr:city": "Quba",
+    "name": "İqrıq",
+    "name:az": "İqrıq",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2797382618,
+  "lat": 41.1271070,
+  "lon": 48.9263870,
+  "tags": {
+    "name": "Əmirxanlı",
+    "name:az": "Əmirxanlı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2798033507,
+  "lat": 41.1977525,
+  "lon": 48.7430069,
+  "tags": {
+    "addr:city": "Şabran",
+    "name": "Zeyvə",
+    "name:az": "Zeyvə",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2798033508,
+  "lat": 41.2416082,
+  "lon": 48.7009248,
+  "tags": {
+    "name": "Zərqava",
+    "name:az": "Zərqava",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2799292930,
+  "lat": 40.4615372,
+  "lon": 49.6390504,
+  "tags": {
+    "is_in:rayon": "Qaradağ",
+    "name": "28 May Qəsəbəsi",
+    "place": "village",
+    "population": "8528",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 2799406081,
+  "lat": 40.7438727,
+  "lon": 48.6329561,
+  "tags": {
+    "addr:city": "Şamaxı rayonu",
+    "name": "Nağaraxana",
+    "name:az": "Nağaraxana",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2799406084,
+  "lat": 40.7719402,
+  "lon": 48.7445867,
+  "tags": {
+    "name": "Qızmeydan",
+    "name:az": "Qızmeydan",
+    "old_name:az": "Astraxanka",
+    "old_name:ru": "Астраханка",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2800360031,
+  "lat": 40.6103834,
+  "lon": 48.6402888,
+  "tags": {
+    "addr:city": "Şamaxı rayonu",
+    "name": "Şəhriyar",
+    "name:az": "Şəhriyar",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2800440852,
+  "lat": 40.5716021,
+  "lon": 48.6189960,
+  "tags": {
+    "name": "Adnalı",
+    "name:az": "Adnalı",
+    "name:ru": "Адналы",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2800440854,
+  "lat": 40.5414749,
+  "lon": 48.6866891,
+  "tags": {
+    "name": "Məlikçobanlı",
+    "name:az": "Məlikçobanlı",
+    "name:ru": "Меликчобанлы",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2800440856,
+  "lat": 40.5526884,
+  "lon": 48.6464193,
+  "tags": {
+    "name": "Çarhan",
+    "name:az": "Çarhan",
+    "name:ru": "Чархан",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2806589804,
+  "lat": 40.5056909,
+  "lon": 48.6616136,
+  "tags": {
+    "addr:city": "Şamaxı rayonu",
+    "name": "Dağ Bağırlı",
+    "name:az": "Dağ Bağırlı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2806589805,
+  "lat": 40.4926077,
+  "lon": 48.6780663,
+  "tags": {
+    "addr:city": "Şamaxı rayonu",
+    "name": "Göylər Dağ",
+    "name:az": "Göylər Dağ",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2806589808,
+  "lat": 40.5292828,
+  "lon": 48.6358504,
+  "tags": {
+    "addr:city": "Şamaxı rayonu",
+    "name": "Nüydi",
+    "name:az": "Nüydi",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2806589809,
+  "lat": 40.4195175,
+  "lon": 48.8162302,
+  "tags": {
+    "addr:city": "Qobustan Mərəzə rayonu",
+    "name": "Poladlı",
+    "name:az": "Poladlı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2806589810,
+  "lat": 40.4356306,
+  "lon": 48.7346112,
+  "tags": {
+    "addr:city": "Şamaxı Rayonu",
+    "name": "Quşçu",
+    "name:az": "Quşçu",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2852473272,
+  "lat": 38.8915421,
+  "lon": 48.7621477,
+  "tags": {
+    "name": "Boladı",
+    "name:az": "Boladı",
+    "name:ru": "Болади",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2852554774,
+  "lat": 38.8852539,
+  "lon": 48.7225794,
+  "tags": {
+    "name": "Zövlə",
+    "name:az": "Zövlə",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2865861203,
+  "lat": 39.4714801,
+  "lon": 48.6045756,
+  "tags": {
+    "name": "Əliabad",
+    "name:az": "Əliabad",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2873261371,
+  "lat": 40.3049711,
+  "lon": 49.6281498,
+  "tags": {
+    "addr:city": "Abşeron rayonu",
+    "name": "Korgöz",
+    "name:az": "Korgöz",
+    "name:ru": "Коргоз",
+    "place": "village",
+    "population": "3026",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 2873315997,
+  "lat": 40.3080931,
+  "lon": 49.5978711,
+  "tags": {
+    "name": "Qızıldaş",
+    "name:az": "Qızıldaş",
+    "place": "village",
+    "population": "8377",
+    "population:date": "2019",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 2874012781,
+  "lat": 40.0401868,
+  "lon": 49.1013643,
+  "tags": {
+    "name": "Navahi",
+    "name:az": "Navahi",
+    "name:ru": "Навахи",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2874027913,
+  "lat": 40.0924523,
+  "lon": 49.0699778,
+  "tags": {
+    "name": "Rəncbər",
+    "name:az": "Rəncbər",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2874029690,
+  "lat": 40.1258283,
+  "lon": 49.0567129,
+  "tags": {
+    "name": "Qubalıbalaoğlan",
+    "name:az": "Qubalıbalaoğlan",
+    "name:ru": "Кубалыбалаоглан",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2874033489,
+  "lat": 40.0475476,
+  "lon": 49.0458966,
+  "tags": {
+    "addr:city": "Hacıqabul rayonu",
+    "name": "Pirsaat",
+    "name:az": "Pirsaat",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2874037350,
+  "lat": 40.0171755,
+  "lon": 49.1463326,
+  "tags": {
+    "addr:city": "Hacıqabul rayonu",
+    "name": "Nəvahi Stansiya",
+    "name:az": "Nəvahi Stansiya",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2874038505,
+  "lat": 39.9961722,
+  "lon": 49.2214783,
+  "tags": {
+    "addr:city": "Hacıqabul rayonu",
+    "name": "Qızılburun",
+    "name:az": "Qızılburun",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2874038809,
+  "lat": 39.9635472,
+  "lon": 49.2616084,
+  "tags": {
+    "addr:city": "Hacıqabul rayonu",
+    "name": "Kürdçü",
+    "name:az": "Kürdçü",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2881301522,
+  "lat": 40.5175373,
+  "lon": 49.9657208,
+  "tags": {
+    "addr:city": "Maştağa",
+    "name": "Savalan qəsəbəsi",
+    "name:az": "Savalan qəsəbəsi",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2884102216,
+  "lat": 40.5683232,
+  "lon": 49.9517895,
+  "tags": {
+    "name": "Ləhiş bağları",
+    "name:az": "Ləhiş bağları",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2884139601,
+  "lat": 40.4953174,
+  "lon": 50.1992471,
+  "tags": {
+    "name": "Şüvəlan Şimal Qres",
+    "name:az": "Şüvəlan Şimal Qres",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2889146945,
+  "lat": 41.1122268,
+  "lon": 49.0993281,
+  "tags": {
+    "addr:city": "Şabran rayonu",
+    "name": "Ağbaş",
+    "name:az": "Ağbaş",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2896493406,
+  "lat": 40.4933032,
+  "lon": 50.1279517,
+  "tags": {
+    "name": "Şağan",
+    "name:az": "Şağan",
+    "name:en": "Shaghan",
+    "name:fa": "شاگان",
+    "name:ru": "Шаган",
+    "place": "village",
+    "population": "4300",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 2896493407,
+  "lat": 40.4192197,
+  "lon": 50.1087759,
+  "tags": {
+    "name": "Binə Sovxoz",
+    "name:az": "Binə Sovxoz",
+    "name:fa": "بینه سووخوز",
+    "name:ru": "Бина Совхоз",
+    "place": "village",
+    "population": "25790"
+  }
+},
+{
+  "type": "node",
+  "id": 2896513701,
+  "lat": 40.4692017,
+  "lon": 50.1261762,
+  "tags": {
+    "name": "Qala 2",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2913080600,
+  "lat": 40.2829508,
+  "lon": 49.2792052,
+  "tags": {
+    "addr:city": "Abşeron Rayonu",
+    "name": "Çeyildağ",
+    "name:az": "Çeyildağ",
+    "place": "village",
+    "population": "1202",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 2913090347,
+  "lat": 40.3108905,
+  "lon": 48.8409409,
+  "tags": {
+    "name": "Udullu İkinci",
+    "name:az": "Udullu İkinci",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2931472001,
+  "lat": 39.4512441,
+  "lon": 48.6049218,
+  "tags": {
+    "name": "Xırmandalı",
+    "name:az": "Xırmandalı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2933056146,
+  "lat": 40.2607902,
+  "lon": 48.8713959,
+  "tags": {
+    "name": "Udullu Birinci",
+    "name:az": "Udullu Birinci",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2933130987,
+  "lat": 40.1612087,
+  "lon": 48.6781343,
+  "tags": {
+    "addr:city": "Hacıqabul rayonu",
+    "name": "Qarasu",
+    "name:az": "Qarasu",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2933131676,
+  "lat": 40.0944226,
+  "lon": 48.8205413,
+  "tags": {
+    "addr:city": "Hacıqabul rayonu",
+    "name": "Muğan",
+    "name:az": "Muğan",
+    "name:ru": "Муган",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2933282904,
+  "lat": 39.9743154,
+  "lon": 49.4092052,
+  "tags": {
+    "name": "Baş Ələt",
+    "name:az": "Baş Ələt",
+    "name:en": "Bash - Alat",
+    "name:ja": "バシ・アラト",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2933909165,
+  "lat": 39.9552041,
+  "lon": 48.8739027,
+  "tags": {
+    "name": "Dadaşbəyli",
+    "name:az": "Dadaşbəyli",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2933909166,
+  "lat": 39.9538112,
+  "lon": 48.8450443,
+  "tags": {
+    "name": "Qaragüney",
+    "name:az": "Qaragüney",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2937361369,
+  "lat": 40.0193644,
+  "lon": 49.4331677,
+  "tags": {
+    "addr:city": "Qaradağ Rayonu",
+    "name": "Şıxlar",
+    "name:az": "Şıxlar",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2937394875,
+  "lat": 39.8439419,
+  "lon": 49.3216682,
+  "tags": {
+    "addr:city": "Salyan rayonu",
+    "name": "Xıdırlı",
+    "name:az": "Xıdırlı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2937519052,
+  "lat": 39.9356906,
+  "lon": 48.8980743,
+  "tags": {
+    "addr:city": "Sabirabad rayonu",
+    "name": "Bayramlı",
+    "name:az": "Bayramlı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2937600476,
+  "lat": 39.9287914,
+  "lon": 48.8971018,
+  "tags": {
+    "addr:city": "Sabirabad rayonu",
+    "name": "Minbaşı",
+    "name:az": "Minbaşı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2937611074,
+  "lat": 39.9136676,
+  "lon": 48.8765305,
+  "tags": {
+    "name": "Qaraağac",
+    "name:az": "Qaraağac",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2937632101,
+  "lat": 39.8871269,
+  "lon": 48.8836723,
+  "tags": {
+    "addr:city": "Sabirabad rayonu",
+    "name": "Beşdəli",
+    "name:az": "Beşdəli",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2937632102,
+  "lat": 39.8756384,
+  "lon": 48.8822994,
+  "tags": {
+    "addr:city": "Sabirabad rayonu",
+    "name": "Yaxa Dəllək",
+    "name:az": "Yaxa Dəllək",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2937662058,
+  "lat": 39.8148050,
+  "lon": 48.9112036,
+  "tags": {
+    "addr:city": "Sabirabad",
+    "addr:district": "Sabirabad rayonu",
+    "name": "Azadkənd",
+    "name:az": "Azadkənd",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2937662059,
+  "lat": 39.8536561,
+  "lon": 48.9400100,
+  "tags": {
+    "addr:city": "Səlyan rayonu",
+    "name": "Bəşirbəyli",
+    "name:az": "Bəşirbəyli",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2937662060,
+  "lat": 39.8301662,
+  "lon": 48.9148925,
+  "tags": {
+    "addr:city": "Səlyan rayonu",
+    "name": "Pambıqkənd",
+    "name:az": "Pambıqkənd",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2937662061,
+  "lat": 39.8437258,
+  "lon": 48.9005901,
+  "tags": {
+    "addr:city": "Sabirabad",
+    "addr:district": "Sabirabad rayonu",
+    "name": "Poladtuğay",
+    "name:az": "Poladtuğay",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2937662062,
+  "lat": 39.8283402,
+  "lon": 48.9474790,
+  "tags": {
+    "addr:city": "Səlyan rayonu",
+    "name": "Çadırlı",
+    "name:az": "Çadırlı",
+    "old_name": "Şatrovka",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2937673257,
+  "lat": 39.8102271,
+  "lon": 48.9490795,
+  "tags": {
+    "addr:city": "Səlyan rayonu",
+    "name": "Qaraçala",
+    "name:az": "Qaraçala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2937680752,
+  "lat": 39.8421902,
+  "lon": 49.0403027,
+  "tags": {
+    "addr:city": "Səlyan rayonu",
+    "name": "Peyk",
+    "name:az": "Peyk",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2937686701,
+  "lat": 39.8315691,
+  "lon": 49.0843072,
+  "tags": {
+    "addr:city": "Səlyan rayonu",
+    "name": "Düzənlik",
+    "name:az": "Düzənlik",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2937790317,
+  "lat": 39.8114061,
+  "lon": 49.0944647,
+  "tags": {
+    "addr:city": "Səlyan rayonu",
+    "name": "Birinci Varlı",
+    "name:az": "Birinci Varlı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2937803085,
+  "lat": 39.7933862,
+  "lon": 48.9754018,
+  "tags": {
+    "name": "Yolüstü",
+    "name:az": "Yolüstü",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2937805445,
+  "lat": 39.7679212,
+  "lon": 48.9666751,
+  "tags": {
+    "addr:city": "Səlyan rayonu",
+    "name": "Qarabağlı",
+    "name:az": "Qarabağlı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2937809684,
+  "lat": 39.7733383,
+  "lon": 48.9521316,
+  "tags": {
+    "addr:city": "Səlyan rayonu",
+    "name": "Gomuşçu",
+    "name:az": "Gomuşçu",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2937820814,
+  "lat": 39.7497129,
+  "lon": 49.0117463,
+  "tags": {
+    "addr:city": "Səlyan rayonu",
+    "name": "Abadkənd",
+    "name:az": "Abadkənd",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2937820815,
+  "lat": 39.7720018,
+  "lon": 48.9800372,
+  "tags": {
+    "addr:city": "Səlyan rayonu",
+    "name": "Təzəkənd",
+    "name:az": "Təzəkənd",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2937823013,
+  "lat": 39.7432076,
+  "lon": 49.0410487,
+  "tags": {
+    "addr:city": "Səlyan rayonu",
+    "name": "Xələc",
+    "name:az": "Xələc",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2937826464,
+  "lat": 39.7180821,
+  "lon": 49.0836981,
+  "tags": {
+    "addr:city": "Səlyan rayonu",
+    "name": "Yenikənd",
+    "name:az": "Yenikənd",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2937833797,
+  "lat": 39.7035385,
+  "lon": 49.0862709,
+  "tags": {
+    "addr:city": "Səlyan rayonu",
+    "name": "Həsənli",
+    "name:az": "Həsənli",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2937833798,
+  "lat": 39.7129465,
+  "lon": 49.1055966,
+  "tags": {
+    "addr:city": "Səlyan rayonu",
+    "name": "Şəkərli",
+    "name:az": "Şəkərli",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2937841369,
+  "lat": 39.6846576,
+  "lon": 49.0193379,
+  "tags": {
+    "name": "Qırx Çıraq",
+    "name:az": "Qırx Çıraq",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2937871086,
+  "lat": 39.7808712,
+  "lon": 49.1220736,
+  "tags": {
+    "addr:city": "Salyan rayonu",
+    "name": "Kürsəngi",
+    "name:az": "Kürsəngi",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2938478432,
+  "lat": 39.7692565,
+  "lon": 48.9287256,
+  "tags": {
+    "addr:city": "Sabirabad rayonu",
+    "name": "Çığırğan",
+    "name:az": "Çığırğan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2938487860,
+  "lat": 39.7565847,
+  "lon": 48.9161560,
+  "tags": {
+    "addr:city": "Sabirabad rayonu",
+    "name": "Xankeçən",
+    "name:az": "Xankeçən",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2938532923,
+  "lat": 39.7141940,
+  "lon": 48.9536513,
+  "tags": {
+    "name": "Muğan Gəncəli",
+    "name:az": "Muğan Gəncəli",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2938542666,
+  "lat": 39.7272263,
+  "lon": 48.9403565,
+  "tags": {
+    "name": "Cəngan",
+    "name:az": "Cəngan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2938542667,
+  "lat": 39.7103679,
+  "lon": 48.9288527,
+  "tags": {
+    "name": "Çiçəkli",
+    "name:az": "Çiçəkli",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2938552559,
+  "lat": 39.7045864,
+  "lon": 48.9556832,
+  "tags": {
+    "addr:city": "Səlyan rayonu",
+    "name": "Gəncəli",
+    "name:az": "Gəncəli",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2938552560,
+  "lat": 39.7154316,
+  "lon": 48.9769535,
+  "tags": {
+    "addr:city": "Səlyan rayonu",
+    "name": "Parça Xələc",
+    "name:az": "Parça Xələc",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2938558738,
+  "lat": 39.6878919,
+  "lon": 48.9489939,
+  "tags": {
+    "name": "Salmanlı",
+    "name:az": "Salmanlı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2938567119,
+  "lat": 39.6519543,
+  "lon": 48.9356881,
+  "tags": {
+    "addr:city": "Səlyan rayonu",
+    "name": "Yuxarı Noxudlu",
+    "name:az": "Yuxarı Noxudlu",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2938569662,
+  "lat": 39.6471065,
+  "lon": 48.9540849,
+  "tags": {
+    "addr:city": "Səlyan rayonu",
+    "name": "Aşağı Noxudlu",
+    "name:az": "Aşağı Noxudlu",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2938574351,
+  "lat": 39.6413394,
+  "lon": 48.9700588,
+  "tags": {
+    "addr:city": "Səlyan rayonu",
+    "name": "Çuxanlı",
+    "name:az": "Çuxanlı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2938698301,
+  "lat": 39.6193108,
+  "lon": 48.9698196,
+  "tags": {
+    "addr:city": "Salyan rayonu",
+    "name": "Aşağı Kürkəndi",
+    "name:az": "Aşağı Kürkəndi",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2939563860,
+  "lat": 39.5670294,
+  "lon": 49.0075091,
+  "tags": {
+    "addr:city": "Neftçala rayonu",
+    "name": "Beştalı",
+    "name:az": "Beştalı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2940176133,
+  "lat": 39.5620090,
+  "lon": 49.0225425,
+  "tags": {
+    "name": "Cəngan Neftçala",
+    "name:az": "Cəngan Neftçala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2940177051,
+  "lat": 39.4722912,
+  "lon": 49.0322109,
+  "tags": {
+    "addr:city": "Neft,ala",
+    "addr:district": "Neftçala rayonu",
+    "name": "Yuxarı Qaramanlı",
+    "name:az": "Yuxarı Qaramanlı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2940179843,
+  "lat": 39.4794677,
+  "lon": 49.0083170,
+  "tags": {
+    "addr:city": "Neft,ala",
+    "addr:district": "Neftçala rayonu",
+    "name": "Surra",
+    "name:az": "Surra",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2940180866,
+  "lat": 39.4550820,
+  "lon": 49.0300131,
+  "tags": {
+    "addr:city": "Neftçala rayonu",
+    "name": "İkinci Qaralı",
+    "name:az": "İkinci Qaralı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2940181241,
+  "lat": 39.4653781,
+  "lon": 49.0179883,
+  "tags": {
+    "addr:city": "Neftçala rayonu",
+    "name": "Kür Qarabucaq",
+    "name:az": "Kür Qarabucaq",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2940183106,
+  "lat": 39.4381499,
+  "lon": 49.0213398,
+  "tags": {
+    "addr:city": "Neftçala",
+    "addr:district": "Neftçala rayonu",
+    "name": "Qədimkənd",
+    "name:az": "Qədimkənd",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2940183830,
+  "lat": 39.4291081,
+  "lon": 49.0362882,
+  "tags": {
+    "addr:city": "Neftçala",
+    "addr:district": "Neftçala rayonu",
+    "name": "Aşağı Qaramanlı",
+    "name:az": "Aşağı Qaramanlı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2940184086,
+  "lat": 39.4361691,
+  "lon": 49.0806040,
+  "tags": {
+    "addr:city": "Neftçala",
+    "addr:district": "Neftçala rayonu",
+    "name": "Abasalılı",
+    "name:az": "Abasalılı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2940184283,
+  "lat": 39.4295373,
+  "lon": 49.0814098,
+  "tags": {
+    "addr:city": "Neftçala",
+    "addr:district": "Neftçala rayonu",
+    "name": "Dördlər",
+    "name:az": "Dördlər",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2940188133,
+  "lat": 39.4008762,
+  "lon": 49.0839184,
+  "tags": {
+    "addr:city": "Neftçala rayonu",
+    "name": "Boyat",
+    "name:az": "Boyat",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2940188574,
+  "lat": 39.4294427,
+  "lon": 49.1002812,
+  "tags": {
+    "addr:city": "Neftçala rayonu",
+    "name": "Xıllı",
+    "name:az": "Xıllı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2940191372,
+  "lat": 39.4112374,
+  "lon": 49.2479854,
+  "tags": {
+    "addr:city": "Neftçala",
+    "addr:district": "Neftçala rayonu",
+    "name": "Bankə",
+    "name:az": "Bankə",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 2940191385,
+  "lat": 39.4008990,
+  "lon": 49.2593779,
+  "tags": {
+    "addr:city": "Neftçala",
+    "addr:district": "Neftçala rayonu",
+    "name": "Kürkənd",
+    "name:az": "Kürkənd",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2940198586,
+  "lat": 39.3345264,
+  "lon": 49.2138639,
+  "tags": {
+    "addr:city": "Neftçala",
+    "addr:district": "Neftçala rayonu",
+    "name": "Həsənabad",
+    "name:az": "Həsənabad",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2940199537,
+  "lat": 39.3150694,
+  "lon": 49.2069567,
+  "tags": {
+    "addr:city": "Neftçala",
+    "addr:district": "Neftçala rayonu",
+    "name": "Mirqurbanlı",
+    "name:az": "Mirqurbanlı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2940844096,
+  "lat": 39.3922260,
+  "lon": 48.7835779,
+  "tags": {
+    "addr:city": "Neft,ala",
+    "addr:district": "Neft,ala rayonu",
+    "name": "Qaçaqkənd",
+    "name:az": "Qaçaqkənd",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2940845011,
+  "lat": 39.5806721,
+  "lon": 48.9518271,
+  "tags": {
+    "addr:city": "Salyan rayonu",
+    "name": "Arbatan",
+    "name:az": "Arbatan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2940845012,
+  "lat": 39.5668090,
+  "lon": 48.9247494,
+  "tags": {
+    "addr:city": "Səlyan rayonu",
+    "name": "Marışlı",
+    "name:az": "Marışlı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2940846665,
+  "lat": 39.5011341,
+  "lon": 48.9174027,
+  "tags": {
+    "addr:city": "Səlyan rayonu",
+    "name": "Bəydili",
+    "name:az": "Bəydili",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2940846726,
+  "lat": 39.5219511,
+  "lon": 48.9238007,
+  "tags": {
+    "addr:city": "Səlyan rayonu",
+    "name": "Alçalı",
+    "name:az": "Alçalı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2940846727,
+  "lat": 39.5135495,
+  "lon": 48.9192696,
+  "tags": {
+    "addr:city": "Səlyan rayonu",
+    "name": "Qızılağac",
+    "name:az": "Qızılağac",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2940848618,
+  "lat": 39.4819406,
+  "lon": 48.8969228,
+  "tags": {
+    "addr:city": "Səlyan rayonu",
+    "name": "Sarvan",
+    "name:az": "Sarvan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2940850108,
+  "lat": 39.4552534,
+  "lon": 48.8709037,
+  "tags": {
+    "addr:city": "Səlyan rayonu",
+    "name": "Dayıkənd",
+    "name:az": "Dayıkənd",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2940850109,
+  "lat": 39.4448809,
+  "lon": 48.8421945,
+  "tags": {
+    "addr:city": "Səlyan rayonu",
+    "name": "Seyidlər",
+    "name:az": "Seyidlər",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2940850110,
+  "lat": 39.4276075,
+  "lon": 48.8290253,
+  "tags": {
+    "addr:city": "Səlyan rayonu",
+    "name": "Boranıkənd",
+    "name:az": "Boranıkənd",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2940851777,
+  "lat": 39.3983082,
+  "lon": 48.7980863,
+  "tags": {
+    "addr:district": "Neft,ala rayonu",
+    "name": "Xanməmmədli",
+    "name:az": "Xanməmmədli",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2940854418,
+  "lat": 39.3376377,
+  "lon": 48.7640843,
+  "tags": {
+    "addr:city": "Neft,ala",
+    "addr:district": "Neft,ala rayonu",
+    "name": "Qırmızıkənd",
+    "name:az": "Qırmızıkənd",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2940856558,
+  "lat": 39.3259634,
+  "lon": 48.8059934,
+  "tags": {
+    "addr:city": "Neft,ala",
+    "addr:district": "Neft,ala rayonu",
+    "name": "Mürsəqulu",
+    "name:az": "Mürsəqulu",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2940856559,
+  "lat": 39.3291176,
+  "lon": 48.7993835,
+  "tags": {
+    "addr:district": "Neft,ala rayonu",
+    "name": "Dördlər",
+    "name:az": "Dördlər",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2940856612,
+  "lat": 39.3044060,
+  "lon": 48.8231372,
+  "tags": {
+    "addr:city": "Neft,ala",
+    "addr:district": "Neft,ala rayonu",
+    "name": "Xol Qarabucaq",
+    "name:az": "Xol Qarabucaq",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2940856613,
+  "lat": 39.3081422,
+  "lon": 48.8336616,
+  "tags": {
+    "name": "Xol Qaraqaşlı",
+    "name:az": "Xol Qaraqaşlı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2940857171,
+  "lat": 39.2869034,
+  "lon": 48.8575891,
+  "tags": {
+    "addr:city": "Neft,ala",
+    "addr:district": "Neft,ala rayonu",
+    "name": "Xol Təzəkənd",
+    "name:az": "Xol Təzəkənd",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2940857878,
+  "lat": 39.2553452,
+  "lon": 48.9169305,
+  "tags": {
+    "addr:city": "Neft,ala",
+    "addr:district": "Neft,ala rayonu",
+    "name": "Xəzər",
+    "name:az": "Xəzər",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2945616593,
+  "lat": 40.5763697,
+  "lon": 49.7710175,
+  "tags": {
+    "leisure": "beach_resort",
+    "name": "Tural İstirahət Mərkəzi"
+  }
+},
+{
+  "type": "node",
+  "id": 2947442052,
+  "lat": 40.3062684,
+  "lon": 49.8223631,
+  "tags": {
+    "name": "Bibiheybət",
+    "name:az": "Bibiheybət",
+    "place": "suburb",
+    "population": "1600",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 2948300041,
+  "lat": 40.5427249,
+  "lon": 50.0595743,
+  "tags": {
+    "addr:city": "Bilgəh",
+    "name": "Zəfəran Qəsəbəsi",
+    "name:az": "Zəfəran Qəsəbəsi",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2971608691,
+  "lat": 39.3657586,
+  "lon": 48.6269097,
+  "tags": {
+    "name": "Ovçubərə",
+    "name:az": "Ovçubərə",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2995903980,
+  "lat": 38.9336973,
+  "lon": 48.9202857,
+  "tags": {
+    "name": "Balıqçılar",
+    "name:az": "Balıqçılar",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2995903981,
+  "lat": 38.8760777,
+  "lon": 48.8613851,
+  "tags": {
+    "name": "Üzümçülük",
+    "name:az": "Üzümçülük",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2995954911,
+  "lat": 38.9540169,
+  "lon": 48.9245195,
+  "tags": {
+    "name": "Nərimanabad-2",
+    "name:az": "Nərimanabad-2",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3010230234,
+  "lat": 39.1315256,
+  "lon": 48.6283533,
+  "tags": {
+    "name": "Kazımabad",
+    "name:az": "Kazımabad",
+    "name:ru": "Казымабад",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3010316229,
+  "lat": 39.1054986,
+  "lon": 48.6368113,
+  "tags": {
+    "name": "Əhmədli",
+    "name:az": "Əhmədli",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3010411691,
+  "lat": 39.0862650,
+  "lon": 48.6005344,
+  "tags": {
+    "name": "Təzə Alvadı",
+    "name:az": "Təzə Alvadı",
+    "name:tr": "Təzə Alvadı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3020433107,
+  "lat": 40.3868244,
+  "lon": 50.0243028,
+  "tags": {
+    "name": "Dədə Qorqud",
+    "name:az": "Dədə Qorqud",
+    "name:ru": "Деде Коркуд",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3047088367,
+  "lat": 39.0497373,
+  "lon": 48.6350304,
+  "tags": {
+    "name": "Böyük Xocavar",
+    "name:az": "Böyük Xocavar",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3047123931,
+  "lat": 39.0403721,
+  "lon": 48.6261757,
+  "tags": {
+    "name": "Banbaşı",
+    "name:az": "Banbaşı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3047144912,
+  "lat": 39.0544307,
+  "lon": 48.6177716,
+  "tags": {
+    "name": "Köhnə Alvadı",
+    "name:az": "Köhnə Alvadı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3047153449,
+  "lat": 39.0669040,
+  "lon": 48.6522888,
+  "tags": {
+    "name": "Binə Xocavar",
+    "name:az": "Binə Xocavar",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3047647312,
+  "lat": 39.0281898,
+  "lon": 48.6103494,
+  "tags": {
+    "name": "Yeyənkənd",
+    "name:az": "Yeyənkənd",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3059149096,
+  "lat": 40.4388784,
+  "lon": 49.7499310,
+  "tags": {
+    "name": "Çiçək qəsəbəsi",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3060424307,
+  "lat": 40.4308751,
+  "lon": 49.7372976,
+  "tags": {
+    "addr:city": "Abşeron",
+    "name": "Hökməli",
+    "name:az": "Hökməli",
+    "place": "village",
+    "population": "17000"
+  }
+},
+{
+  "type": "node",
+  "id": 3088017203,
+  "lat": 40.5326906,
+  "lon": 49.7823494,
+  "tags": {
+    "name": "Novxanı",
+    "name:az": "Novxanı",
+    "name:ru": "Новханы",
+    "place": "village",
+    "population": "5600",
+    "wikidata": "Q2059406",
+    "wikimedia_commons": "Category:Novxanı",
+    "wikipedia": "en:Novxanı"
+  }
+},
+{
+  "type": "node",
+  "id": 3092804419,
+  "lat": 40.5108702,
+  "lon": 49.9400429,
+  "tags": {
+    "name": "Yeni Kürdəxanı",
+    "name:az": "Yeni Kürdəxanı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3092892017,
+  "lat": 39.0838960,
+  "lon": 48.6532316,
+  "tags": {
+    "name": "Kəlbəhüseynli",
+    "name:az": "Kəlbəhüseynli",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3092897567,
+  "lat": 39.0899081,
+  "lon": 48.6647321,
+  "tags": {
+    "name": "Çaxırlı",
+    "name:az": "Çaxırlı",
+    "place": "village",
+    "wikidata": "Q8077582",
+    "wikipedia": "az:Çaxırlı (Masallı)"
+  }
+},
+{
+  "type": "node",
+  "id": 3094369218,
+  "lat": 39.1588304,
+  "lon": 48.6035310,
+  "tags": {
+    "name": "Söyüdlü",
+    "name:az": "Söyüdlü",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3094550389,
+  "lat": 39.1332585,
+  "lon": 48.6526489,
+  "tags": {
+    "name": "Təklə",
+    "name:az": "Təklə",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3096726389,
+  "lat": 39.1379152,
+  "lon": 48.7092129,
+  "tags": {
+    "name": "Hacıtəpə",
+    "name:az": "Hacıtəpə",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3096726390,
+  "lat": 39.1107484,
+  "lon": 48.7042843,
+  "tags": {
+    "name": "Həsənli",
+    "name:az": "Həsənli",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3096726392,
+  "lat": 39.0679705,
+  "lon": 48.6823877,
+  "tags": {
+    "name": "Şərəfə",
+    "name:az": "Şərəfə",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3097368670,
+  "lat": 39.1624302,
+  "lon": 48.7196232,
+  "tags": {
+    "name": "Xırmandalı",
+    "name:az": "Xırmandalı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3099044176,
+  "lat": 39.1212325,
+  "lon": 48.7553980,
+  "tags": {
+    "name": "Köcəkli",
+    "name:az": "Köcəkli",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3099049117,
+  "lat": 39.1031906,
+  "lon": 48.7663135,
+  "tags": {
+    "name": "Əminli",
+    "name:az": "Əminli",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3099142476,
+  "lat": 39.0788117,
+  "lon": 48.7458469,
+  "tags": {
+    "name": "Qarğalıq",
+    "name:az": "Qarğalıq",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3099185752,
+  "lat": 39.0733750,
+  "lon": 48.7807400,
+  "tags": {
+    "name": "Qədirli",
+    "name:az": "Qədirli",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3100637033,
+  "lat": 39.0419533,
+  "lon": 48.7807283,
+  "tags": {
+    "alt_name": "Kalinovka",
+    "name": "Viləş",
+    "name:az": "Viləş",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3100677241,
+  "lat": 39.0563632,
+  "lon": 48.7054675,
+  "tags": {
+    "name": "Birinci Səmədxanlı",
+    "name:az": "Birinci Səmədxanlı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3100682083,
+  "lat": 39.0618462,
+  "lon": 48.7241454,
+  "tags": {
+    "name": "Alışanlı",
+    "name:az": "Alışanlı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3100737598,
+  "lat": 39.0375697,
+  "lon": 48.8102070,
+  "tags": {
+    "name": "Qızılağac",
+    "name:az": "Qızılağac",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3129815587,
+  "lat": 40.4325375,
+  "lon": 49.9781541,
+  "tags": {
+    "name": "Bülbülə",
+    "name:az": "Bülbülə",
+    "name:ru": "Бюльбюля",
+    "place": "village",
+    "population": "24800",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 3131935609,
+  "lat": 39.0113679,
+  "lon": 48.6972372,
+  "tags": {
+    "name": "Musaküçə",
+    "name:az": "Musaküçə",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3133934972,
+  "lat": 39.0156083,
+  "lon": 48.6427009,
+  "tags": {
+    "name": "Ərkivan",
+    "name:az": "Ərkivan",
+    "name:ru": "Аркиван",
+    "place": "village",
+    "population": "18100",
+    "wikidata": "Q4069454",
+    "wikimedia_commons": "Category:Ərkivan",
+    "wikipedia": "az:Ərkivan"
+  }
+},
+{
+  "type": "node",
+  "id": 3133955154,
+  "lat": 39.0177978,
+  "lon": 48.6670925,
+  "tags": {
+    "name": "Kosagül",
+    "name:az": "Kosagül",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3137500802,
+  "lat": 38.9831945,
+  "lon": 48.6173847,
+  "tags": {
+    "name": "Əzizabad",
+    "name:az": "Əzizabad",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3137526538,
+  "lat": 38.9567529,
+  "lon": 48.6177547,
+  "tags": {
+    "name": "Sığdaş",
+    "name:az": "Sığdaş",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3137534114,
+  "lat": 38.9660329,
+  "lon": 48.6474484,
+  "tags": {
+    "name": "Böyük Kolatan",
+    "name:az": "Böyük Kolatan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3137546043,
+  "lat": 38.9957465,
+  "lon": 48.7094429,
+  "tags": {
+    "name": "Göyəçöl",
+    "name:az": "Göyəçöl",
+    "name:tr": "Göyəçöl",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3138342656,
+  "lat": 38.9523911,
+  "lon": 48.6764479,
+  "tags": {
+    "name": "Aşurlu",
+    "name:az": "Aşurlu",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3138342657,
+  "lat": 38.9432554,
+  "lon": 48.6845951,
+  "tags": {
+    "name": "Babaser",
+    "name:az": "Babaser",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3138367983,
+  "lat": 38.9548032,
+  "lon": 48.6860089,
+  "tags": {
+    "name": "Bədəlan",
+    "name:az": "Bədəlan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3138385914,
+  "lat": 38.9363712,
+  "lon": 48.6984825,
+  "tags": {
+    "name": "Mollaoba",
+    "name:az": "Mollaoba",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3138481950,
+  "lat": 38.9183717,
+  "lon": 48.7131552,
+  "tags": {
+    "name": "Şatıroba",
+    "name:az": "Şatıroba",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3138651649,
+  "lat": 38.8951322,
+  "lon": 48.7015521,
+  "tags": {
+    "name": "Mahmudavar",
+    "name:az": "Mahmudavar",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3138680746,
+  "lat": 38.9093772,
+  "lon": 48.6972406,
+  "tags": {
+    "name": "Hişkədərə",
+    "name:az": "Hişkədərə",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3138757927,
+  "lat": 38.9747152,
+  "lon": 48.7224641,
+  "tags": {
+    "name": "Xil",
+    "name:az": "Xil",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3138833014,
+  "lat": 38.9619842,
+  "lon": 48.8014544,
+  "tags": {
+    "name": "Təzəkənd",
+    "name:az": "Təzəkənd",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3140410673,
+  "lat": 38.9155509,
+  "lon": 48.7959198,
+  "tags": {
+    "name": "Şirinsu",
+    "name:az": "Şirinsu",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3140466882,
+  "lat": 38.8783968,
+  "lon": 48.8071452,
+  "tags": {
+    "name": "Liman",
+    "name:az": "Liman",
+    "name:ml": "ലിമാൻ",
+    "name:uk": "Ліман",
+    "place": "town",
+    "population": "11100",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 3142506875,
+  "lat": 38.8682652,
+  "lon": 48.7171028,
+  "tags": {
+    "name": "Separadi",
+    "name:az": "Separadi",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3142530636,
+  "lat": 38.8580059,
+  "lon": 48.7366797,
+  "tags": {
+    "name": "Xarxatan",
+    "name:az": "Xarxatan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3142530637,
+  "lat": 38.8648241,
+  "lon": 48.7424951,
+  "tags": {
+    "name": "Şağlaser",
+    "name:az": "Şağlaser",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3142542600,
+  "lat": 38.8509033,
+  "lon": 48.7574513,
+  "tags": {
+    "name": "Cil",
+    "name:az": "Cil",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3142600857,
+  "lat": 38.8301788,
+  "lon": 48.8177899,
+  "tags": {
+    "name": "Ürgə",
+    "name:az": "Ürgə",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3149367301,
+  "lat": 38.8249176,
+  "lon": 48.7427548,
+  "tags": {
+    "name": "Vilvan",
+    "name:az": "Vilvan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3149424276,
+  "lat": 38.8150968,
+  "lon": 48.7639476,
+  "tags": {
+    "name": "Viravul",
+    "name:az": "Viravul",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3149543985,
+  "lat": 38.8284918,
+  "lon": 48.7807348,
+  "tags": {
+    "name": "Tatoba",
+    "name:az": "Tatoba",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3149696500,
+  "lat": 38.7612311,
+  "lon": 48.7626898,
+  "tags": {
+    "name": "Haftoni",
+    "name:az": "Haftoni",
+    "place": "village",
+    "wikidata": "Q4134282",
+    "wikipedia": "az:Haftoni (Lənkəran)"
+  }
+},
+{
+  "type": "node",
+  "id": 3153008124,
+  "lat": 39.0366250,
+  "lon": 48.7504803,
+  "tags": {
+    "name": "Hüseynhacılı",
+    "name:az": "Hüseynhacılı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3153122176,
+  "lat": 39.0281868,
+  "lon": 48.7678290,
+  "tags": {
+    "name": "Birinci Yeddioymaq",
+    "name:az": "Birinci Yeddioymaq",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3153122178,
+  "lat": 39.0234127,
+  "lon": 48.7509881,
+  "tags": {
+    "name": "Şıxlar",
+    "name:az": "Şıxlar",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3153326881,
+  "lat": 39.0333276,
+  "lon": 48.7160872,
+  "tags": {
+    "name": "Öncəqala",
+    "name:az": "Öncəqala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3157057224,
+  "lat": 38.7375226,
+  "lon": 48.8057873,
+  "tags": {
+    "name": "Kərgəlan",
+    "name:az": "Kərgəlan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3157057225,
+  "lat": 38.7343365,
+  "lon": 48.7935666,
+  "tags": {
+    "name": "Şağlaküçə",
+    "name:az": "Şağlaküçə",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3160134999,
+  "lat": 38.7223071,
+  "lon": 48.7717563,
+  "tags": {
+    "name": "Qurumba",
+    "name:az": "Qurumba",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3160213015,
+  "lat": 38.7170824,
+  "lon": 48.7460308,
+  "tags": {
+    "name": "Rvo",
+    "name:az": "Rvo",
+    "place": "village",
+    "wikidata": "Q4793543",
+    "wikipedia": "en:Rvo"
+  }
+},
+{
+  "type": "node",
+  "id": 3161380372,
+  "lat": 38.7022688,
+  "lon": 48.7881601,
+  "tags": {
+    "name": "Mikolan",
+    "name:az": "Mikolan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3161403137,
+  "lat": 38.7132575,
+  "lon": 48.8042816,
+  "tags": {
+    "name": "Lüvəsər",
+    "name:az": "Lüvəsər",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3161444669,
+  "lat": 38.6998787,
+  "lon": 48.8054369,
+  "tags": {
+    "name": "Yuxarı Nüvədi",
+    "name:az": "Yuxarı Nüvədi",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3161459181,
+  "lat": 38.6936318,
+  "lon": 48.8059744,
+  "tags": {
+    "name": "Səpnəkəran",
+    "name:az": "Səpnəkəran",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3161510610,
+  "lat": 38.7082502,
+  "lon": 48.8100124,
+  "tags": {
+    "name": "Kosalar",
+    "name:az": "Kosalar",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3161562853,
+  "lat": 38.7007113,
+  "lon": 48.8177387,
+  "tags": {
+    "name": "Şürük",
+    "name:az": "Şürük",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3161566905,
+  "lat": 38.6929392,
+  "lon": 48.8236916,
+  "tags": {
+    "name": "Türkəkəran",
+    "name:az": "Türkəkəran",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3167095540,
+  "lat": 38.7210236,
+  "lon": 48.8325199,
+  "tags": {
+    "name": "Gərmətük",
+    "name:az": "Gərmətük",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3167345527,
+  "lat": 38.7198990,
+  "lon": 48.8480473,
+  "tags": {
+    "name": "Küvənil",
+    "name:az": "Küvənil",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3167404350,
+  "lat": 38.7156599,
+  "lon": 48.8579673,
+  "tags": {
+    "name": "Aşağı Nüvədi",
+    "name:az": "Aşağı Nüvədi",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3168693776,
+  "lat": 38.6999684,
+  "lon": 48.8650546,
+  "tags": {
+    "name": "Kənarmeşə",
+    "name:az": "Kənarmeşə",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3168703161,
+  "lat": 38.6989480,
+  "lon": 48.8535482,
+  "tags": {
+    "name": "Seyidəkəran",
+    "name:az": "Seyidəkəran",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3168843368,
+  "lat": 38.7346168,
+  "lon": 48.8442025,
+  "tags": {
+    "name": "Velədi",
+    "name:az": "Velədi",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3168941075,
+  "lat": 38.7430882,
+  "lon": 48.8581530,
+  "tags": {
+    "name": "Sütəmurdov",
+    "name:az": "Sütəmurdov",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3169010937,
+  "lat": 38.7058107,
+  "lon": 48.8415836,
+  "tags": {
+    "name": "Viyən",
+    "name:az": "Viyən",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3169078013,
+  "lat": 38.6954526,
+  "lon": 48.8380129,
+  "tags": {
+    "name": "Tütəpeştə",
+    "name:az": "Tütəpeştə",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3170895548,
+  "lat": 38.6891319,
+  "lon": 48.8569074,
+  "tags": {
+    "name": "Tütəpeştə",
+    "name:az": "Tütəpeştə",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3170984128,
+  "lat": 38.6820235,
+  "lon": 48.8320894,
+  "tags": {
+    "name": "Şıxəkəran",
+    "name:az": "Şıxəkəran",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3175567974,
+  "lat": 38.6603687,
+  "lon": 48.8125506,
+  "tags": {
+    "name": "Hirkan",
+    "name:az": "Hirkan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3175659775,
+  "lat": 38.6590868,
+  "lon": 48.8432789,
+  "tags": {
+    "name": "Mamusta",
+    "name:az": "Mamusta",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3175667500,
+  "lat": 38.6472341,
+  "lon": 48.8718785,
+  "tags": {
+    "name": "Siyavar",
+    "name:az": "Siyavar",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3176635934,
+  "lat": 38.5942063,
+  "lon": 48.8680395,
+  "tags": {
+    "name": "Şahağac",
+    "name:az": "Şahağac",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3176639350,
+  "lat": 38.6183708,
+  "lon": 48.8605029,
+  "tags": {
+    "name": "Bala Şahağac",
+    "name:az": "Bala Şahağac",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3176706418,
+  "lat": 38.6126299,
+  "lon": 48.8434621,
+  "tags": {
+    "name": "Kokolos",
+    "name:az": "Kokolos",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3177319161,
+  "lat": 38.6001620,
+  "lon": 48.8455050,
+  "tags": {
+    "name": "Kolatan",
+    "name:az": "Kolatan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3177319162,
+  "lat": 38.5902609,
+  "lon": 48.8387473,
+  "tags": {
+    "name": "Şiyəkəran",
+    "name:az": "Şiyəkəran",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3177683661,
+  "lat": 38.6090208,
+  "lon": 48.8209935,
+  "tags": {
+    "name": "Pensər",
+    "name:az": "Pensər",
+    "name:ru": "Пенсар",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3213030527,
+  "lat": 38.6017854,
+  "lon": 48.8143668,
+  "tags": {
+    "name": "Lələkəpeştə",
+    "name:az": "Lələkəpeştə",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3272657967,
+  "lat": 38.5780595,
+  "lon": 48.8171725,
+  "tags": {
+    "name": "Təngərüd",
+    "name:az": "Təngərüd",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3390754643,
+  "lat": 40.4421624,
+  "lon": 49.7068546,
+  "tags": {
+    "addr:city": "Abşeron Hökməli",
+    "name": "Nübar",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3398738578,
+  "lat": 40.4921211,
+  "lon": 49.8732615,
+  "tags": {
+    "name": "Digah qəsəbəsi",
+    "name:az": "Digah qəsəbəsi",
+    "place": "village",
+    "population": "9700",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 3403338706,
+  "lat": 39.7636717,
+  "lon": 48.6581309,
+  "tags": {
+    "name": "Sımada",
+    "name:az": "Sımada",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3403357707,
+  "lat": 39.8380355,
+  "lon": 48.6111200,
+  "tags": {
+    "name": "Nəsimikənd",
+    "name:az": "Nəsimikənd",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3403367645,
+  "lat": 39.8394506,
+  "lon": 48.6531542,
+  "tags": {
+    "name": "Mircəlal",
+    "name:az": "Mircəlal",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3403379204,
+  "lat": 39.8502031,
+  "lon": 48.6519313,
+  "tags": {
+    "name": "Soltanabad",
+    "name:az": "Soltanabad",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3408779976,
+  "lat": 38.5566822,
+  "lon": 48.8168166,
+  "tags": {
+    "name": "Maşxan",
+    "name:az": "Maşxan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3408958184,
+  "lat": 38.4681708,
+  "lon": 48.8069748,
+  "tags": {
+    "name": "Səncərədi",
+    "name:az": "Səncərədi",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3408968042,
+  "lat": 38.4681734,
+  "lon": 48.8282573,
+  "tags": {
+    "name": "Artupa",
+    "name:az": "Artupa",
+    "name:ru": "Артупа",
+    "place": "village",
+    "wikidata": "Q3674648",
+    "wikipedia": "az:Artupa"
+  }
+},
+{
+  "type": "node",
+  "id": 3418361493,
+  "lat": 38.5366235,
+  "lon": 48.8196600,
+  "tags": {
+    "name": "Kijəbə",
+    "name:az": "Kijəbə",
+    "name:ru": "Кижаба",
+    "place": "village",
+    "population": "6500"
+  }
+},
+{
+  "type": "node",
+  "id": 3418419035,
+  "lat": 38.5451672,
+  "lon": 48.7708878,
+  "tags": {
+    "name": "Tüləküvan",
+    "name:az": "Tüləküvan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3520121358,
+  "lat": 40.4422771,
+  "lon": 49.9784583,
+  "tags": {
+    "name": "Yeni Ramana Sabunçu",
+    "name:az": "Yeni Ramana Sabunçu",
+    "name:ru": "Раманы",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3565500393,
+  "lat": 40.3988273,
+  "lon": 49.9794018,
+  "tags": {
+    "alt_name": "Serebrovski",
+    "name": "Qaraçuxur",
+    "name:az": "Qaraçuxur",
+    "name:en": "Karachukhur",
+    "name:ru": "Карачухур",
+    "place": "suburb",
+    "population": "76400",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 3582597593,
+  "lat": 40.3427499,
+  "lon": 49.9803828,
+  "tags": {
+    "name": "Zığ",
+    "name:az": "Zığ",
+    "place": "suburb",
+    "population": "12400",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 3604388349,
+  "lat": 38.6295045,
+  "lon": 48.6898259,
+  "tags": {
+    "name": "Biləsər",
+    "name:az": "Biləsər",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3604494925,
+  "lat": 38.6342463,
+  "lon": 48.6295684,
+  "tags": {
+    "name": "Vov",
+    "name:az": "Vov",
+    "place": "village",
+    "wikidata": "Q7942297",
+    "wikipedia": "en:Vov"
+  }
+},
+{
+  "type": "node",
+  "id": 3610653341,
+  "lat": 38.7327938,
+  "lon": 48.6549300,
+  "tags": {
+    "name": "Piran",
+    "name:az": "Piran",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3617006520,
+  "lat": 38.7268341,
+  "lon": 48.7036488,
+  "tags": {
+    "name": "Şovu",
+    "name:az": "Şovu",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3621159495,
+  "lat": 38.5292054,
+  "lon": 48.7393479,
+  "tags": {
+    "name": "Noyabud",
+    "name:az": "Noyabud",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3621170329,
+  "lat": 38.5362666,
+  "lon": 48.7627282,
+  "tags": {
+    "name": "Burzubənd",
+    "name:az": "Burzubənd",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3636125135,
+  "lat": 40.4119277,
+  "lon": 49.7685010,
+  "tags": {
+    "name": "Xocəsən",
+    "name:az": "Xocəsən",
+    "name:en": "Khojasan",
+    "name:ru": "Ходжасан",
+    "name:tr": "Hocesen",
+    "place": "suburb",
+    "population": "5000"
+  }
+},
+{
+  "type": "node",
+  "id": 3710920196,
+  "lat": 38.4530541,
+  "lon": 48.8746961,
+  "tags": {
+    "name": "Astara",
+    "name:ar": "آستارا",
+    "name:az": "Astara",
+    "name:be": "Астара",
+    "name:ca": "Astara",
+    "name:ce": "Астара",
+    "name:cs": "Astara",
+    "name:de": "Astara",
+    "name:en": "Astara",
+    "name:eo": "Astara",
+    "name:es": "Astara",
+    "name:fa": "آستارا",
+    "name:fi": "Astara",
+    "name:fr": "Astara",
+    "name:hr": "Astara",
+    "name:hu": "Astara",
+    "name:hy": "Աստարա",
+    "name:id": "Astara",
+    "name:is": "Astara",
+    "name:it": "Astara",
+    "name:ja": "アスタラ",
+    "name:ka": "ასტარა",
+    "name:ko": "아스타라",
+    "name:ku": "Astara",
+    "name:lt": "Astara",
+    "name:ml": "ആസ്താറ",
+    "name:mn": "Астара",
+    "name:nl": "Astara",
+    "name:os": "Астара",
+    "name:pl": "Astara",
+    "name:ru": "Астара",
+    "name:sv": "Astara",
+    "name:tly": "Осторо",
+    "name:tly-Latn": "Ostoro",
+    "name:tr": "Astara",
+    "name:tt": "Астара",
+    "name:uk": "Астара",
+    "name:ur": "آستارا",
+    "name:zh": "阿斯塔拉",
+    "place": "town",
+    "population": "17600",
+    "wikidata": "Q266896",
+    "wikimedia_commons": "Category:Astara, Azerbaijan",
+    "wikipedia": "az:Astara (Azərbaycan)"
+  }
+},
+{
+  "type": "node",
+  "id": 3751338801,
+  "lat": 38.8015783,
+  "lon": 48.8304522,
+  "tags": {
+    "name": "Göyşaban",
+    "name:az": "Göyşaban",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3914019455,
+  "lat": 38.5177884,
+  "lon": 48.7746316,
+  "tags": {
+    "name": "Deqadi",
+    "name:az": "Deqadi",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3914035861,
+  "lat": 38.4990860,
+  "lon": 48.7926541,
+  "tags": {
+    "name": "Sərək",
+    "name:az": "Sərək",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3914035862,
+  "lat": 38.4928557,
+  "lon": 48.7668938,
+  "tags": {
+    "name": "Şuvi",
+    "name:az": "Şuvi",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3914037133,
+  "lat": 38.4845015,
+  "lon": 48.7762347,
+  "tags": {
+    "name": "Vəznəş",
+    "name:az": "Vəznəş",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3914044694,
+  "lat": 38.5011700,
+  "lon": 48.8315011,
+  "tags": {
+    "name": "Ərçivan",
+    "name:az": "Ərçivan",
+    "name:en": "Archivan",
+    "name:ru": "Арчиван",
+    "place": "village",
+    "population": "9800",
+    "wikidata": "Q3678342",
+    "wikimedia_commons": "Category:Ərçivan",
+    "wikipedia": "az:Ərçivan"
+  }
+},
+{
+  "type": "node",
+  "id": 3914051276,
+  "lat": 38.4536326,
+  "lon": 48.8274112,
+  "tags": {
+    "name": "Qapıçıməhəllə",
+    "name:az": "Qapıçıməhəllə",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3914085794,
+  "lat": 38.4560980,
+  "lon": 48.8491314,
+  "tags": {
+    "name": "Məscidməhəllə",
+    "name:az": "Məscidməhəllə",
+    "name:ru": "Мечетьмахла",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3914085795,
+  "lat": 38.4531095,
+  "lon": 48.8598259,
+  "tags": {
+    "name": "Rudəkənar",
+    "name:az": "Rudəkənar",
+    "name:az-Arab": "رودکنار",
+    "name:azb": "رودکنار",
+    "name:fa": "رودکنار",
+    "name:ru": "Рудекенар",
+    "place": "village",
+    "wikidata": "Q4620282",
+    "wikipedia": "az:Rudəkənar"
+  }
+},
+{
+  "type": "node",
+  "id": 3914085796,
+  "lat": 38.4695518,
+  "lon": 48.8565628,
+  "tags": {
+    "name": "Seləkəran",
+    "name:az": "Seləkəran",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3914085797,
+  "lat": 38.4618653,
+  "lon": 48.8532931,
+  "tags": {
+    "name": "Suparibağ",
+    "name:az": "Suparibağ",
+    "name:ru": "Супарибаг",
+    "place": "village",
+    "wikidata": "Q4617164",
+    "wikipedia": "az:Suparibağ"
+  }
+},
+{
+  "type": "node",
+  "id": 4101445189,
+  "lat": 40.5600285,
+  "lon": 49.6271713,
+  "tags": {
+    "name": "Yeni Sumqayıt qəsəbəsi",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5744934250,
+  "lat": 38.8150008,
+  "lon": 48.6036980,
+  "tags": {
+    "name": "Günəhir",
+    "name:az": "Günəhir",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5752072620,
+  "lat": 39.9732395,
+  "lon": 48.8429832,
+  "tags": {
+    "name": "Osmanlı",
+    "name:az": "Osmanlı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5752073622,
+  "lat": 39.9859988,
+  "lon": 48.8195944,
+  "tags": {
+    "name": "Şıx Salahlı",
+    "name:az": "Şıx Salahlı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5752073623,
+  "lat": 40.0135811,
+  "lon": 48.8073206,
+  "tags": {
+    "name": "Ələtli",
+    "name:az": "Ələtli",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5752073624,
+  "lat": 39.9925419,
+  "lon": 48.7795973,
+  "tags": {
+    "name": "Qaratuğay",
+    "name:az": "Qaratuğay",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5752073625,
+  "lat": 40.0010405,
+  "lon": 48.7212324,
+  "tags": {
+    "name": "Axtaçı Muğan",
+    "name:az": "Axtaçı Muğan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5752073626,
+  "lat": 40.0150930,
+  "lon": 48.7478077,
+  "tags": {
+    "name": "Güdəcühür",
+    "name:az": "Güdəcühür",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5752073627,
+  "lat": 40.0293397,
+  "lon": 48.7679028,
+  "tags": {
+    "name": "Meyniman",
+    "name:az": "Meyniman",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5752073628,
+  "lat": 40.0353283,
+  "lon": 48.7538481,
+  "tags": {
+    "name": "Birinci Meyniman",
+    "name:az": "Birinci Meyniman",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5752073629,
+  "lat": 40.0415792,
+  "lon": 48.7481832,
+  "tags": {
+    "name": "Axtaçı Şirvan",
+    "name:az": "Axtaçı Şirvan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5752073630,
+  "lat": 40.0436163,
+  "lon": 48.7386989,
+  "tags": {
+    "name": "İkinci Meyniman",
+    "name:az": "İkinci Meyniman",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5752073634,
+  "lat": 40.0584154,
+  "lon": 48.6268723,
+  "tags": {
+    "name": "Bulduq",
+    "name:az": "Bulduq",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5752073635,
+  "lat": 40.0278938,
+  "lon": 48.6817717,
+  "tags": {
+    "name": "Həşimxanlı",
+    "name:az": "Həşimxanlı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5752073636,
+  "lat": 40.0443391,
+  "lon": 48.6658286,
+  "tags": {
+    "name": "Ətcələr",
+    "name:az": "Ətcələr",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5752073637,
+  "lat": 40.0482814,
+  "lon": 48.7055897,
+  "tags": {
+    "addr:city": "Hacıqabul rayonu",
+    "name": "Talış",
+    "name:az": "Talış",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5752073638,
+  "lat": 40.0693690,
+  "lon": 48.6946249,
+  "tags": {
+    "addr:city": "Hacıqabul rayonu",
+    "name": "Kolanlı",
+    "name:az": "Kolanlı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5752073639,
+  "lat": 40.0898426,
+  "lon": 48.6794114,
+  "tags": {
+    "addr:city": "Hacıqabul rayonu",
+    "name": "Abdulabad",
+    "name:az": "Abdulabad",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5752073640,
+  "lat": 40.0970981,
+  "lon": 48.6490488,
+  "tags": {
+    "addr:city": "Sabirabad rayonu",
+    "name": "Qaraqaşlı",
+    "name:az": "Qaraqaşlı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5752073641,
+  "lat": 40.0883324,
+  "lon": 48.6130857,
+  "tags": {
+    "name": "Quruzma",
+    "name:az": "Quruzma",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5870321057,
+  "lat": 39.9208289,
+  "lon": 48.7510156,
+  "tags": {
+    "name": "Nizami",
+    "name:az": "Nizami",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5870321059,
+  "lat": 39.9430581,
+  "lon": 48.7129283,
+  "tags": {
+    "name": "Şəhriyar",
+    "name:az": "Şəhriyar",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5870321060,
+  "lat": 39.9534380,
+  "lon": 48.6783814,
+  "tags": {
+    "name": "Xəlfəli",
+    "name:az": "Xəlfəli",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 6731637400,
+  "lat": 41.2289483,
+  "lon": 48.9281568,
+  "tags": {
+    "addr:city": "Şabran rayonu",
+    "name": "Mollakazımlı",
+    "name:az": "Mollakazımlı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7226603161,
+  "lat": 40.4956050,
+  "lon": 48.9194908,
+  "tags": {
+    "addr:city": "Qobustan Mərəzə Rayonu",
+    "name": "Damlamaca",
+    "name:az": "Damlamaca",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7234710533,
+  "lat": 40.0058366,
+  "lon": 48.8333668,
+  "tags": {
+    "name": "Bürvənd",
+    "name:az": "Bürvənd",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7262755877,
+  "lat": 41.2373779,
+  "lon": 48.9375291,
+  "tags": {
+    "name": "Dəvəçi",
+    "name:az": "Dəvəçi",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7262813382,
+  "lat": 41.1033153,
+  "lon": 48.7715473,
+  "tags": {
+    "name": "Nohurlar",
+    "name:az": "Nohurlar",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7262815084,
+  "lat": 41.1325212,
+  "lon": 48.8034276,
+  "tags": {
+    "name": "Çinarlar",
+    "name:az": "Çinarlar",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7262866844,
+  "lat": 40.9642619,
+  "lon": 48.8306000,
+  "tags": {
+    "name": "Qızılqazma",
+    "name:az": "Qızılqazma",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7262872424,
+  "lat": 40.9747364,
+  "lon": 48.8533773,
+  "tags": {
+    "name": "Zöhrabkənd",
+    "name:az": "Zöhrabkənd",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7262875107,
+  "lat": 40.9508930,
+  "lon": 48.7892725,
+  "tags": {
+    "name": "Qəriblik",
+    "name:az": "Qəriblik",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7262889793,
+  "lat": 40.9543367,
+  "lon": 48.8038530,
+  "tags": {
+    "name": "Çovurar",
+    "name:az": "Çovurar",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7262889805,
+  "lat": 40.9674619,
+  "lon": 48.8072648,
+  "tags": {
+    "name": "Çuxurazəmi",
+    "name:az": "Çuxurazəmi",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7271282776,
+  "lat": 41.4561910,
+  "lon": 48.8197747,
+  "tags": {
+    "name": "Qaraqurdlu",
+    "name:az": "Qaraqurdlu",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7271330791,
+  "lat": 41.4315943,
+  "lon": 48.8727048,
+  "tags": {
+    "addr:city": "Xacmaz rayonu",
+    "name": "Qaraqaşlı",
+    "name:az": "Qaraqaşlı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7279951416,
+  "lat": 41.3472630,
+  "lon": 48.7960043,
+  "tags": {
+    "name": "İbrahimhaput",
+    "name:az": "İbrahimhaput",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7283030667,
+  "lat": 41.1479224,
+  "lon": 48.6198545,
+  "tags": {
+    "name": "Fırıq",
+    "name:az": "Fırıq",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7283161934,
+  "lat": 41.0417460,
+  "lon": 48.6042492,
+  "tags": {
+    "name": "Qarovulüstü",
+    "name:az": "Qarovulüstü",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7283162008,
+  "lat": 41.0269586,
+  "lon": 48.6666938,
+  "tags": {
+    "name": "Xaşı",
+    "name:az": "Xaşı",
+    "name:ru": "Хаши",
+    "place": "village",
+    "wikidata": "Q4845937"
+  }
+},
+{
+  "type": "node",
+  "id": 7284563942,
+  "lat": 41.0646080,
+  "lon": 48.6796719,
+  "tags": {
+    "name": "Puçuq",
+    "name:az": "Puçuq",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7284585692,
+  "lat": 41.1063835,
+  "lon": 48.6776662,
+  "tags": {
+    "name": "Ördüc",
+    "name:az": "Ördüc",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7285080628,
+  "lat": 41.1096485,
+  "lon": 48.6116157,
+  "tags": {
+    "name": "Atuc",
+    "name:az": "Atuc",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7285081421,
+  "lat": 41.1323312,
+  "lon": 48.6239626,
+  "tags": {
+    "name": "Ruçuq",
+    "name:az": "Ruçuq",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7290748569,
+  "lat": 39.9596083,
+  "lon": 48.6360168,
+  "tags": {
+    "name": "Nərimankənd",
+    "name:az": "Nərimankənd",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7290755622,
+  "lat": 39.9575568,
+  "lon": 48.6156958,
+  "tags": {
+    "name": "Qaratəpə",
+    "name:az": "Qaratəpə",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7290757959,
+  "lat": 39.9716958,
+  "lon": 48.6122166,
+  "tags": {
+    "name": "Əhmədabad",
+    "name:az": "Əhmədabad",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7292056344,
+  "lat": 39.9148930,
+  "lon": 48.7887368,
+  "tags": {
+    "name": "Zalqaraağac",
+    "name:az": "Zalqaraağac",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7292134339,
+  "lat": 39.8913954,
+  "lon": 48.7911746,
+  "tags": {
+    "name": "Çöl Beşdəli",
+    "name:az": "Çöl Beşdəli",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7292134944,
+  "lat": 39.8365781,
+  "lon": 48.7930081,
+  "tags": {
+    "name": "Çöl Dəllək",
+    "name:az": "Çöl Dəllək",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7292135179,
+  "lat": 39.8287770,
+  "lon": 48.8294909,
+  "tags": {
+    "name": "Əliləmbəyli",
+    "name:az": "Əliləmbəyli",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7292135432,
+  "lat": 39.8906989,
+  "lon": 48.7721032,
+  "tags": {
+    "name": "Nəsimi",
+    "name:az": "Nəsimi",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7292142282,
+  "lat": 39.7971170,
+  "lon": 48.8139908,
+  "tags": {
+    "name": "Bala Həşimxanlı",
+    "name:az": "Bala Həşimxanlı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7292142311,
+  "lat": 39.8604657,
+  "lon": 48.7163653,
+  "tags": {
+    "name": "Rüstəmli",
+    "name:az": "Rüstəmli",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7292144713,
+  "lat": 39.7897996,
+  "lon": 48.7398874,
+  "tags": {
+    "name": "Moranlı",
+    "name:az": "Moranlı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7292145048,
+  "lat": 39.8462555,
+  "lon": 48.8052397,
+  "tags": {
+    "name": "Çöl Ağaməmmədli",
+    "name:az": "Çöl Ağaməmmədli",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7292147824,
+  "lat": 39.7442012,
+  "lon": 48.7795109,
+  "tags": {
+    "name": "Sarxanbəyli",
+    "name:az": "Sarxanbəyli",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7292153944,
+  "lat": 39.8829849,
+  "lon": 48.7808981,
+  "tags": {
+    "name": "Qardaşkənd",
+    "name:az": "Qardaşkənd",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7292154775,
+  "lat": 39.8699497,
+  "lon": 48.7854005,
+  "tags": {
+    "name": "Hacıbəbir",
+    "name:az": "Hacıbəbir",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7300555106,
+  "lat": 38.6493165,
+  "lon": 48.8023320,
+  "tags": {
+    "name": "Parakənd",
+    "name:az": "Parakənd",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7300604913,
+  "lat": 38.7419959,
+  "lon": 48.8555384,
+  "tags": {
+    "name": "Sütəmurdov",
+    "name:az": "Sütəmurdov",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7312602747,
+  "lat": 38.6466708,
+  "lon": 48.6849844,
+  "tags": {
+    "name": "Vıy",
+    "name:az": "Vıy",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7315631347,
+  "lat": 38.8491231,
+  "lon": 48.6213482,
+  "tags": {
+    "name": "Dıryan",
+    "name:az": "Dıryan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7315639480,
+  "lat": 38.8517649,
+  "lon": 48.6026369,
+  "tags": {
+    "name": "Jidi",
+    "name:az": "Jidi",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7316620054,
+  "lat": 38.7366937,
+  "lon": 48.8323012,
+  "tags": {
+    "name": "Səbir",
+    "name:az": "Səbir",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7316921319,
+  "lat": 38.8045658,
+  "lon": 48.6150776,
+  "tags": {
+    "name": "Şivlik",
+    "name:az": "Şivlik",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7319319010,
+  "lat": 39.0235771,
+  "lon": 48.6024044,
+  "tags": {
+    "name": "Abasbəyli",
+    "name:az": "Abasbəyli",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7319319011,
+  "lat": 39.0174755,
+  "lon": 48.6016320,
+  "tags": {
+    "name": "Xəlfələr",
+    "name:az": "Xəlfələr",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7319364742,
+  "lat": 39.0575403,
+  "lon": 48.6795631,
+  "tags": {
+    "name": "Ağakişibəyli",
+    "name:az": "Ağakişibəyli",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7319385595,
+  "lat": 39.1199514,
+  "lon": 48.6666630,
+  "tags": {
+    "name": "Sığıncaq",
+    "name:az": "Sığıncaq",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7319385596,
+  "lat": 39.1282942,
+  "lon": 48.6710476,
+  "tags": {
+    "name": "Xoşçobanlı",
+    "name:az": "Xoşçobanlı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7319385597,
+  "lat": 39.1275523,
+  "lon": 48.6597342,
+  "tags": {
+    "name": "Mollahəsənli",
+    "name:az": "Mollahəsənli",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7319811694,
+  "lat": 38.9810938,
+  "lon": 48.6247923,
+  "tags": {
+    "name": "Qodman",
+    "name:az": "Qodman",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7319834475,
+  "lat": 38.9683384,
+  "lon": 48.6400608,
+  "tags": {
+    "name": "Bağıroba",
+    "name:az": "Bağıroba",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7320227108,
+  "lat": 38.9209191,
+  "lon": 48.6976266,
+  "tags": {
+    "name": "Qəzvinoba",
+    "name:az": "Qəzvinoba",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7335883139,
+  "lat": 39.2324494,
+  "lon": 48.6422652,
+  "tags": {
+    "name": "Novoqolovka",
+    "name:az": "Novoqolovka",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7401846827,
+  "lat": 41.3391176,
+  "lon": 48.7669248,
+  "tags": {
+    "addr:city": "Quba",
+    "name": "Paşaoba",
+    "name:az": "Paşaoba",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7415329222,
+  "lat": 39.8475643,
+  "lon": 49.3273318,
+  "tags": {
+    "addr:city": "Salyan rayonu",
+    "name": "Pirsaat",
+    "name:az": "Pirsaat",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7415703090,
+  "lat": 39.9625290,
+  "lon": 49.3246980,
+  "tags": {
+    "name": "Qarakosa",
+    "name:az": "Qarakosa",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7536256434,
+  "lat": 40.6200990,
+  "lon": 48.7027107,
+  "tags": {
+    "name": "Nəsimi",
+    "name:az": "Nəsimi",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7674854361,
+  "lat": 40.8580484,
+  "lon": 48.9348543,
+  "tags": {
+    "addr:city": "Xızı rayonu",
+    "name": "Altıağac",
+    "name:az": "Altıağac",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7734461722,
+  "lat": 40.6166686,
+  "lon": 48.6662954,
+  "tags": {
+    "addr:city": "Şamaxı",
+    "name": "Yeni Qəsəbə",
+    "name:az": "Yeni Qəsəbə",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9433939043,
+  "lat": 40.4814464,
+  "lon": 49.5887124,
+  "tags": {
+    "name": "Pirəkəşkül Qəsəbəsi",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9561187185,
+  "lat": 39.7571872,
+  "lon": 49.0271758,
+  "tags": {
+    "addr:city": "Səlyan rayonu",
+    "name": "Kolanı",
+    "name:az": "Kolanı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9991650888,
+  "lat": 40.3741437,
+  "lon": 50.1494872,
+  "tags": {
+    "name": "Üzümçülük Türkan",
+    "name:az": "Üzümçülük Türkan",
+    "name:ru": "Узумчулук Туркан",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10007397969,
+  "lat": 40.4462531,
+  "lon": 50.1897418,
+  "tags": {
+    "name": "Qala Bağları",
+    "name:az": "Qala Bağları",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10102081566,
+  "lat": 40.4863936,
+  "lon": 50.0709442,
+  "tags": {
+    "name": "Binə Atçılıq",
+    "name:az": "Binə Atçılıq",
+    "name:ru": "Бине Атчилык",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10131211170,
+  "lat": 40.4758521,
+  "lon": 50.0132954,
+  "tags": {
+    "addr:city": "Suraxanı Rayonu",
+    "name": "Şuşa Qəsəbəsi",
+    "name:az": "Şuşa Qəsəbəsi \\ Ramana",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10141274956,
+  "lat": 40.4813342,
+  "lon": 49.9852744,
+  "tags": {
+    "name": "Ramana Südçülük",
+    "name:en": "Romana Sudchuluk",
+    "name:ru": "Рамана Сюдчюлюк",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10148063178,
+  "lat": 40.5065476,
+  "lon": 49.9920255,
+  "tags": {
+    "name": "Subtropik Maştağa",
+    "name:az": "Subtropik Maştağa",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10222071472,
+  "lat": 40.4749625,
+  "lon": 49.9156737,
+  "tags": {
+    "name": "Yeni Balaxanı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10647220402,
+  "lat": 40.5312133,
+  "lon": 50.1118907,
+  "tags": {
+    "leisure": "beach_resort",
+    "name": "SV Beach"
+  }
+},
+{
+  "type": "node",
+  "id": 11132787914,
+  "lat": 40.5617387,
+  "lon": 49.6712762,
+  "tags": {
+    "addr:city": "Sumqayıt",
+    "name": "Yaşıl Dərə",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11170316722,
+  "lat": 40.4325470,
+  "lon": 49.7470969,
+  "tags": {
+    "name": "Sulutəpə Yeni Massiv",
+    "name:az": "Sulutəpə Yeni Massiv",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11172664828,
+  "lat": 40.4214172,
+  "lon": 49.7925684,
+  "tags": {
+    "addr:city": "Biləcəri",
+    "name": "Motodrom YS",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11173422900,
+  "lat": 40.3163638,
+  "lon": 50.5911825,
+  "tags": {
+    "name": "Çilov",
+    "name:ce": "Чилов",
+    "name:el": "Τσίλοφ",
+    "name:fa": "چال‌آب",
+    "name:hy": "Չիլով",
+    "name:ru": "Чилов",
+    "name:uk": "Чилов",
+    "old_name:ru": "Жилой",
+    "place": "village",
+    "population": "200",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/",
+    "wikidata": "Q4026830",
+    "wikipedia": "az:Çilov"
+  }
+},
+{
+  "type": "node",
+  "id": 11173455470,
+  "lat": 40.3851264,
+  "lon": 49.9447063,
+  "tags": {
+    "name": "Əhmədli",
+    "name:en": "Ahmedli",
+    "name:ru": "Ахмедли",
+    "place": "village",
+    "population": "13400",
+    "source:population": "https://www.stat.gov.az/source/demoqraphy/"
+  }
+},
+{
+  "type": "node",
+  "id": 11308116166,
+  "lat": 40.1537594,
+  "lon": 49.4692368,
+  "tags": {
+    "name": "Nübar Səngəçal",
+    "name:az": "Nübar Səngəçal",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11345076080,
+  "lat": 40.5177020,
+  "lon": 48.9403206,
+  "tags": {
+    "addr:city": "Qobustan rayonu",
+    "name": "Nərimanabad",
+    "name:az": "Nərimanabad",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11411660271,
+  "lat": 38.5206525,
+  "lon": 48.8747566,
+  "tags": {
+    "name": "Kələdəhnə",
+    "place": "village",
+    "wikidata": "Q4619462",
+    "wikipedia": "en:Gülyatan"
+  }
+},
+{
+  "type": "node",
+  "id": 11900304551,
+  "lat": 40.5574029,
+  "lon": 49.5859267,
+  "tags": {
+    "addr:city": "Abşeron rayonu",
+    "name": "Şəfəq qəsəbəsi",
+    "place": "village",
+    "population": "8850"
+  }
+},
+{
+  "type": "node",
+  "id": 12181933310,
+  "lat": 40.5910053,
+  "lon": 49.9571232,
+  "tags": {
+    "leisure": "beach_resort",
+    "name": "Nikki Beach"
+  }
+},
+{
+  "type": "node",
+  "id": 12629954269,
+  "lat": 39.4924701,
+  "lon": 49.2671274,
+  "tags": {
+    "name": "Şirvanlı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 13167237146,
+  "lat": 40.2049504,
+  "lon": 50.3691101,
+  "tags": {
+    "addr:housenumber": "123",
+    "alt_name": "Melek",
+    "name": "Mələyim səni sevirəm",
+    "natural": "beach",
+    "surface": "compacted"
+  }
+},
+{
+  "type": "node",
+  "id": 13233251547,
+  "lat": 40.3968869,
+  "lon": 50.3344738,
+  "tags": {
+    "name": "Gürgan",
+    "name:az": "Gürgan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 13233309553,
+  "lat": 40.4571726,
+  "lon": 49.9826096,
+  "tags": {
+    "name": "Ramana",
+    "name:az": "Ramana",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 13233320097,
+  "lat": 40.3668678,
+  "lon": 50.0808569,
+  "tags": {
+    "name": "Hövsan",
+    "name:az": "Hövsan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 14002851386,
+  "lat": 40.5168675,
+  "lon": 50.1573014,
+  "tags": {
+    "lifeguard": "yes",
+    "name": "Family Beach",
+    "natural": "beach",
+    "supervised": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14284358662,
+  "lat": 39.4528049,
+  "lon": 49.0207386,
+  "tags": {
+    "addr:city": "Neftçala",
+    "addr:district": "Neftçala rayonu",
+    "name": "Birinci Qaralı",
+    "name:az": "Birinci Qaralı",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 14477104572,
+  "lat": 39.3520246,
+  "lon": 49.2472190,
+  "tags": {
+    "addr:city": "Neftçala",
+    "addr:district": "Neftçala rayonu",
+    "name": "Qoltuq",
+    "name:az": "Qoltuq",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 271424744,
+  "center": {
+    "lat": 40.5925974,
+    "lon": 50.0605065
+  },
+  "tags": {
+    "name": "Amburan Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 291733035,
+  "center": {
+    "lat": 40.5746929,
+    "lon": 49.7586899
+  },
+  "tags": {
+    "name": "Qızıl Qum Çimərkik \\ Novxanı bağları",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 291738194,
+  "center": {
+    "lat": 40.5164535,
+    "lon": 50.1562009
+  },
+  "tags": {
+    "name": "Gilan Çimərlik",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 291738196,
+  "center": {
+    "lat": 40.5152416,
+    "lon": 50.1603746
+  },
+  "tags": {
+    "name": "Texas Çimərlik",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 291738198,
+  "center": {
+    "lat": 40.5147826,
+    "lon": 50.1618058
+  },
+  "tags": {
+    "name": "Tropikanka Çimərlik",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 291738199,
+  "center": {
+    "lat": 40.5170318,
+    "lon": 50.1551208
+  },
+  "tags": {
+    "name": "Qızıl Qum Çimərlik",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 291738244,
+  "center": {
+    "lat": 40.5218445,
+    "lon": 50.1418317
+  },
+  "tags": {
+    "name": "Tuğ Çimərlik",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 291738245,
+  "center": {
+    "lat": 40.5212783,
+    "lon": 50.1453483
+  },
+  "tags": {
+    "name": "Gilan 3 Çimərlik",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 291738247,
+  "center": {
+    "lat": 40.5154795,
+    "lon": 50.1594445
+  },
+  "tags": {
+    "name": "Ay İşığı Çimərlik",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 291738248,
+  "center": {
+    "lat": 40.5209289,
+    "lon": 50.1467087
+  },
+  "tags": {
+    "name": "Qazilər Çimərlik",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 291738249,
+  "center": {
+    "lat": 40.5181984,
+    "lon": 50.1530082
+  },
+  "tags": {
+    "name": "Gilan 2 Çimərlik",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 291738251,
+  "center": {
+    "lat": 40.5203661,
+    "lon": 50.1495511
+  },
+  "tags": {
+    "name": "Marine Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 291738252,
+  "center": {
+    "lat": 40.5158561,
+    "lon": 50.1576147
+  },
+  "tags": {
+    "name": "Xəzri Çimərlik",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 291738254,
+  "center": {
+    "lat": 40.5155388,
+    "lon": 50.1586829
+  },
+  "tags": {
+    "name": "Fras İstirahət",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 291740400,
+  "center": {
+    "lat": 40.5144892,
+    "lon": 50.1644313
+  },
+  "tags": {
+    "name": "Blək Cek Çimərlik",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 291740401,
+  "center": {
+    "lat": 40.5129216,
+    "lon": 50.1737060
+  },
+  "tags": {
+    "name": "Delfin Çimərlik",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 291740402,
+  "center": {
+    "lat": 40.5094296,
+    "lon": 50.1833595
+  },
+  "tags": {
+    "name": "Mil Qaya Şüvəlan",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 291740403,
+  "center": {
+    "lat": 40.5102109,
+    "lon": 50.1783640
+  },
+  "tags": {
+    "name": "Palma Çimərlik",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 291740404,
+  "center": {
+    "lat": 40.5098552,
+    "lon": 50.1798598
+  },
+  "tags": {
+    "name": "Ləzzət Çimərlik",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 291740406,
+  "center": {
+    "lat": 40.5139659,
+    "lon": 50.1664964
+  },
+  "tags": {
+    "name": "Xəzər Qolden Çimərlik",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 291740412,
+  "center": {
+    "lat": 40.5141561,
+    "lon": 50.1688609
+  },
+  "tags": {
+    "name": "Dalga Beach Çimərlik",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 291740424,
+  "center": {
+    "lat": 40.5108547,
+    "lon": 50.1769288
+  },
+  "tags": {
+    "name": "Robinzon Çimərlik",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 291740428,
+  "center": {
+    "lat": 40.5096966,
+    "lon": 50.1816872
+  },
+  "tags": {
+    "name": "Sahil Çimərlik",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 291740430,
+  "center": {
+    "lat": 40.5092017,
+    "lon": 50.1853163
+  },
+  "tags": {
+    "name": "Şüvəlan Çimərlik",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 291742764,
+  "center": {
+    "lat": 40.3044503,
+    "lon": 49.7914516
+  },
+  "tags": {
+    "name": "Delfin çimərlik",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 291742776,
+  "center": {
+    "lat": 40.3050400,
+    "lon": 49.7968836
+  },
+  "tags": {
+    "name": "1001 ночь",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 295644696,
+  "center": {
+    "lat": 40.3677019,
+    "lon": 50.1281254
+  },
+  "tags": {
+    "name": "Sun Beach Günəşli Sahil",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 323010588,
+  "center": {
+    "lat": 41.7032059,
+    "lon": 48.7523094
+  },
+  "tags": {
+    "name": "Qızıl Qum",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 334305540,
+  "center": {
+    "lat": 40.3492260,
+    "lon": 50.2281191
+  },
+  "tags": {
+    "name": "Emin Beach Çimərlik",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 356152518,
+  "center": {
+    "lat": 40.5854435,
+    "lon": 50.0059543
+  },
+  "tags": {
+    "name": "İctimai Çimərlik / IDEA",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 356167786,
+  "center": {
+    "lat": 40.5753584,
+    "lon": 49.8972670
+  },
+  "tags": {
+    "name": "Çimərlik",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 388217268,
+  "center": {
+    "lat": 38.4632749,
+    "lon": 48.8790298
+  },
+  "tags": {
+    "name": "Relaks Astara",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1071719092,
+  "center": {
+    "lat": 40.5231232,
+    "lon": 50.1259162
+  },
+  "tags": {
+    "name": "Delmar Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1071719093,
+  "center": {
+    "lat": 40.5237149,
+    "lon": 50.1222037
+  },
+  "tags": {
+    "name": "Delmar Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1071719094,
+  "center": {
+    "lat": 40.5226454,
+    "lon": 50.1275883
+  },
+  "tags": {
+    "name": "Rakuşka",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1071719095,
+  "center": {
+    "lat": 40.5226403,
+    "lon": 50.1301432
+  },
+  "tags": {
+    "name": "İDEA çimərlik",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1072114397,
+  "center": {
+    "lat": 40.5703954,
+    "lon": 49.8589861
+  },
+  "tags": {
+    "name": "Çimərlik",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1073669829,
+  "center": {
+    "lat": 40.5774483,
+    "lon": 49.7059533
+  },
+  "tags": {
+    "name": "İctimai Çimərlik Sumqayıt 1",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1073976236,
+  "center": {
+    "lat": 40.5741964,
+    "lon": 49.7433342
+  },
+  "tags": {
+    "name": "İctimai Çimərlik Novxana Bağları",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1073992840,
+  "center": {
+    "lat": 40.5768844,
+    "lon": 49.7698992
+  },
+  "tags": {
+    "name": "Xəzri Çimərliyi \\ Novxanı bağları",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1074000764,
+  "center": {
+    "lat": 40.5773571,
+    "lon": 49.7734600
+  },
+  "tags": {
+    "name": "Miami Beach Novxanı \\ Mayami Biç",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1074314415,
+  "center": {
+    "lat": 40.5664814,
+    "lon": 49.8226534
+  },
+  "tags": {
+    "name": "IDEA pulsuz çimərlik \\ Goradil",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1089752755,
+  "center": {
+    "lat": 40.3251437,
+    "lon": 50.2961719
+  },
+  "tags": {
+    "name": "Zirə çimərliyi",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1089955001,
+  "center": {
+    "lat": 40.3206491,
+    "lon": 50.3125562
+  },
+  "tags": {
+    "name": "Sarıdaş çimərliyi",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1090857166,
+  "center": {
+    "lat": 40.3664269,
+    "lon": 50.1411583
+  },
+  "tags": {
+    "name": "Emin Beach 2 \\ Yeni Türkan",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1090857181,
+  "center": {
+    "lat": 40.3670937,
+    "lon": 50.1370740
+  },
+  "tags": {
+    "name": "Türkan - Hövsan Çimərliyi",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1090857195,
+  "center": {
+    "lat": 40.3646300,
+    "lon": 50.1483272
+  },
+  "tags": {
+    "name": "Yeni Türkan Çimərliyi",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1091089084,
+  "center": {
+    "lat": 40.3424136,
+    "lon": 50.2510494
+  },
+  "tags": {
+    "name": "Qızıl Qum İctimai Çimərlik",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1091094660,
+  "center": {
+    "lat": 40.3673144,
+    "lon": 50.1344293
+  },
+  "tags": {
+    "name": "Bizim Sahil Çimərlik",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1091094661,
+  "center": {
+    "lat": 40.3674666,
+    "lon": 50.1322393
+  },
+  "tags": {
+    "name": "Mirvari Çimərliyi",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1147399740,
+  "center": {
+    "lat": 40.5365982,
+    "lon": 50.1033834
+  },
+  "tags": {
+    "name": "SV Beach",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1150267341,
+  "center": {
+    "lat": 40.5173140,
+    "lon": 50.1541340
+  },
+  "tags": {
+    "name": "Şans Çimərlik",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1151602079,
+  "center": {
+    "lat": 40.5085900,
+    "lon": 50.1936647
+  },
+  "tags": {
+    "name": "Dalğa Klub Çimərlik",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1151602083,
+  "center": {
+    "lat": 40.5078797,
+    "lon": 50.1957682
+  },
+  "tags": {
+    "name": "Bakı Gecələri Çimərlik",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1151620599,
+  "center": {
+    "lat": 40.5030177,
+    "lon": 50.2159818
+  },
+  "tags": {
+    "name": "Balıqçı Çimərlik",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1152015142,
+  "center": {
+    "lat": 40.5021588,
+    "lon": 50.2233191
+  },
+  "tags": {
+    "name": "Mayak Çimərlik",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1166221083,
+  "center": {
+    "lat": 40.5744158,
+    "lon": 49.7545510
+  },
+  "tags": {
+    "name": "Meduza Beach \\ Novxanı bağları",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1206862502,
+  "center": {
+    "lat": 40.2170610,
+    "lon": 49.5718320
+  },
+  "tags": {
+    "name": "Çimərlik Park \\ Sahil qəsəbəsi",
+    "natural": "beach",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 1206862505,
+  "center": {
+    "lat": 40.2209910,
+    "lon": 49.5776616
+  },
+  "tags": {
+    "name": "Çimərlik \\ Sahil qəsəbəsi",
+    "natural": "beach",
+    "surface": "sand"
+  }
+},
+{
+  "type": "way",
+  "id": 1208612048,
+  "center": {
+    "lat": 40.2998132,
+    "lon": 49.7734114
+  },
+  "tags": {
+    "name": "İctimai Çimətlik",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1209846696,
+  "center": {
+    "lat": 40.3030282,
+    "lon": 49.7826672
+  },
+  "tags": {
+    "name": "Şıxov çimərliyi",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1215821206,
+  "center": {
+    "lat": 41.7299209,
+    "lon": 48.7285089
+  },
+  "tags": {
+    "name": "El Faro Çimərlik",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1228289541,
+  "center": {
+    "lat": 40.7768703,
+    "lon": 49.5495803
+  },
+  "tags": {
+    "name": "Paul's Beach Club \\ Şorabad",
+    "natural": "beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1316123134,
+  "center": {
+    "lat": 40.5909805,
+    "lon": 49.9570921
+  },
+  "tags": {
+    "name": "Nikki Beach",
+    "natural": "beach"
+  }
+}
+
+  ]
+}

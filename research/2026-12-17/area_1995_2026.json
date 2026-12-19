@@ -1,0 +1,33 @@
+{
+ "years": [
+  1995,
+  2026
+ ],
+ "open_sea_km2": {
+  "1995": 380280.6,
+  "2026": 375875.2
+ },
+ "sea_not_seen_in_one_year_km2": 1127.6,
+ "exposed_km2": 22636.4,
+ "exposed_within_10km_km2": 22315.8,
+ "by_basin": {
+  "north": {
+   "sea": 87156.2,
+   "exposed": 18600.2,
+   "within_10km": 18280.7
+  },
+  "middle": {
+   "sea": 143252.9,
+   "exposed": 1131.1,
+   "within_10km": 1131.0
+  },
+  "south": {
+   "sea": 149871.5,
+   "exposed": 2905.1,
+   "within_10km": 2904.1
+  }
+ },
+ "our_coast_km2": 642.5,
+ "published_km2": 644.0,
+ "gate_2pct": true
+}

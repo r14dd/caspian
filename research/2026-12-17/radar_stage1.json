@@ -1,0 +1,82 @@
+{
+ "coregistration": {
+  "patches_tried": 208,
+  "patches_peak_ok": 148,
+  "residual_rms_rows_px": 0.016,
+  "residual_mad_rows_px": 0.017,
+  "fit_rows_px_range": [
+   568.12,
+   568.67
+  ],
+  "residual_rms_columns_px": 0.022,
+  "residual_mad_columns_px": 0.023,
+  "fit_columns_px_range": [
+   7.51,
+   9.03
+  ],
+  "patches_used": 137
+ },
+ "fringe": {
+  "fringe_patches": 672,
+  "fringe_patches_strong": 599,
+  "fringe_patches_used": 382,
+  "fringe_range_cycles_per_px": [
+   0.0922,
+   0.0581
+  ],
+  "fringe_residual_rms_cycles_per_px": 0.0009
+ },
+ "checks": {
+  "otsu_threshold": 0.422,
+  "otsu_cells": 3149446,
+  "open_sea_median_coherence": 0.163,
+  "open_sea_cells": 361190,
+  "open_sea_p95_coherence": 0.331,
+  "inland_median_coherence": 0.523,
+  "inland_median_coherence_by_worldcover_2021": {
+   "trees": {
+    "median": 0.249,
+    "cells": 350247
+   },
+   "shrub": {
+    "median": 0.638,
+    "cells": 113681
+   },
+   "grass": {
+    "median": 0.579,
+    "cells": 705853
+   },
+   "crops": {
+    "median": 0.551,
+    "cells": 834358
+   },
+   "built": {
+    "median": 0.535,
+    "cells": 59529
+   },
+   "bare/sparse": {
+    "median": 0.716,
+    "cells": 72176
+   },
+   "water": {
+    "median": 0.541,
+    "cells": 14484
+   },
+   "herbaceous wetland": {
+    "median": 0.369,
+    "cells": 62214
+   }
+  }
+ },
+ "planted_shift_test": {
+  "offset_m": 181.8,
+  "median_edge_distance_m": 180.0
+ },
+ "planted_inland_test_expect_3_-2": {
+  "shift_rows_px": 3.0,
+  "shift_cols_px": -2.0,
+  "tiles_matched": 101,
+  "reliable": true
+ },
+ "minutes": 1.5
+}

@@ -1,0 +1,80 @@
+{
+ "now_year": 2026,
+ "now_level_m": -28.48,
+ "steps": [
+  {
+   "level_m": -28.73,
+   "drop_m": 0.25,
+   "more_seabed_km2": 63.0,
+   "more_seabed_by_region": {
+    "coast": 63.4,
+    "absheron": 12.3,
+    "kura": 5.0,
+    "gizil": 27.5
+   },
+   "year_early": 2027,
+   "year_late": 2028
+  },
+  {
+   "level_m": -28.98,
+   "drop_m": 0.5,
+   "more_seabed_km2": 126.0,
+   "more_seabed_by_region": {
+    "coast": 126.2,
+    "absheron": 22.3,
+    "kura": 11.1,
+    "gizil": 53.2
+   },
+   "year_early": 2029,
+   "year_late": 2030
+  },
+  {
+   "level_m": -29.23,
+   "drop_m": 0.75,
+   "more_seabed_km2": 189.0,
+   "more_seabed_by_region": {
+    "coast": 189.1,
+    "absheron": 35.9,
+    "kura": 19.2,
+    "gizil": 71.8
+   },
+   "year_early": 2030,
+   "year_late": 2033
+  },
+  {
+   "level_m": -29.48,
+   "drop_m": 1,
+   "more_seabed_km2": 252.0,
+   "more_seabed_by_region": {
+    "coast": 251.6,
+    "absheron": 46.0,
+    "kura": 25.8,
+    "gizil": 94.1
+   },
+   "year_early": 2032,
+   "year_late": 2035
+  }
+ ],
+ "method": "A model trained on how this coast dried out between earlier years, and on the colour of the shallow water, marks where new land is most likely for each further fall in sea level; the total follows how much land each metre of fall has uncovered so far.",
+ "hindcast": {
+  "f1_range": [
+   0.59,
+   0.75
+  ],
+  "area_error_pct_range": [
+   -26.0,
+   29.0
+  ],
+  "shoreline_error_m_range": [
+   33.0,
+   476.0
+  ],
+  "tests": 15
+ },
+ "hidden": false,
+ "rate_m_per_year": [
+  0.111,
+  0.175
+ ],
+ "method_az": "\u018fvv\u0259lki ill\u0259rd\u0259 bu sahilin nec\u0259 qurudu\u011fu v\u0259 dayaz suyun r\u0259ngi \u0259sas\u0131nda \u00f6yr\u0259dilmi\u015f model d\u0259niz s\u0259viyy\u0259sinin h\u0259r n\u00f6vb\u0259ti eni\u015fi \u00fc\u00e7\u00fcn yeni qurunun \u0259n \u00e7ox ehtimal olunan yerl\u0259rini g\u00f6st\u0259rir; \u00fcmumi sah\u0259 indiy\u0259d\u0259k h\u0259r metr eni\u015fin n\u0259 q\u0259d\u0259r qurunu \u00fcz\u0259 \u00e7\u0131xard\u0131\u011f\u0131na \u0259saslan\u0131r."
+}

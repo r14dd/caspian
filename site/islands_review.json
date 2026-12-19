@@ -1,0 +1,223 @@
+{
+ "reviewed": "2026-12-15",
+ "method": "Sentinel-2 10 m true-colour chips, viewed one by one",
+ "islands": {
+  "636": {
+   "kind": "natural",
+   "lon": 49.3473,
+   "lat": 39.40556,
+   "note": "Soft-edged mud flat island of the delta coast in the 60 m pictures (1996, 2010), now part of the mainland; a straight shore embankment and salt ponds lie beside it, not on it. Viewed in 2016, the earliest good Sentinel-2 summer.",
+   "image_year": 2016
+  },
+  "653": {
+   "kind": "natural",
+   "lon": 49.43358,
+   "lat": 39.82977,
+   "note": "Irregular sand and shell spit complex with lagoons and sediment colours, grown from a thin bar chain in 1996; a few straight parallel bars on its flank, no structures.",
+   "image_year": 2026
+  },
+  "655": {
+   "kind": "natural",
+   "lon": 48.93086,
+   "lat": 39.07725,
+   "note": "Reed and marsh strip on the delta front, now joined to land; viewed in 2016, after it merged.",
+   "image_year": 2016
+  },
+  "4227": {
+   "kind": "natural",
+   "lon": 50.3881,
+   "lat": 40.35038,
+   "note": "Pale shell and sand bar with vegetated flats and curved, soft outline, in open shoal water.",
+   "image_year": 2026
+  },
+  "656": {
+   "kind": "natural",
+   "lon": 50.37507,
+   "lat": 40.23139,
+   "note": "Long curved sandy ridge off the coast, soft outline; a causeway crosses the neighbouring land tongue just beside the box, not the ridge itself. Viewed in 2018.",
+   "image_year": 2018
+  },
+  "677": {
+   "kind": "natural",
+   "lon": 49.43616,
+   "lat": 39.8244,
+   "note": "Small sand spit fragment in a chain of parallel sand bars; viewed in 2016 after it merged.",
+   "image_year": 2016
+  },
+  "767": {
+   "kind": "natural",
+   "lon": 49.02563,
+   "lat": 39.1981,
+   "note": "Vegetated mud island with irregular, soft outline between marsh lobes; viewed in 2018.",
+   "image_year": 2018
+  },
+  "4296": {
+   "kind": "natural",
+   "lon": 50.55405,
+   "lat": 40.36438,
+   "note": "Narrow sand spit with a small pond, curved outline, no structures.",
+   "image_year": 2026
+  },
+  "693": {
+   "kind": "natural",
+   "lon": 49.11815,
+   "lat": 38.94554,
+   "note": "Beach-ridge sand spit with curved ridges and a soft outline; viewed in 2016 after it merged.",
+   "image_year": 2016
+  },
+  "4341": {
+   "kind": "unclear",
+   "lon": 50.06443,
+   "lat": 40.30578,
+   "note": "Long thin white sand bar in deep dark water with hair-thin straight tails running past both ends; could be a barrier bar or a dredged-fill causeway, not decidable at 10 m.",
+   "image_year": 2026
+  },
+  "3952": {
+   "kind": "natural",
+   "lon": 49.07832,
+   "lat": 39.12546,
+   "note": "Triangular mud and reed island in turbid river-mouth water, soft outline.",
+   "image_year": 2020
+  },
+  "1931": {
+   "kind": "natural",
+   "lon": 49.1623,
+   "lat": 39.0322,
+   "note": "Gravel and mud edge of the delta coast with beach ridges, now joined to land; viewed in 2016.",
+   "image_year": 2016
+  },
+  "806": {
+   "kind": "unclear",
+   "lon": 49.46575,
+   "lat": 39.80182,
+   "note": "Sand spit with a thin straight finger and a small built-looking junction at one end; could be a pier or a natural spit tip.",
+   "image_year": 2026
+  },
+  "3955": {
+   "kind": "natural",
+   "lon": 49.05902,
+   "lat": 38.96863,
+   "note": "Vegetated mud island with soft, irregular edges next to turbid inflow; viewed in 2021.",
+   "image_year": 2021
+  },
+  "4247": {
+   "kind": "unclear",
+   "lon": 49.45167,
+   "lat": 39.94515,
+   "note": "Row of near-rectangular brown blocks with straight parallel gaps beside a sand spit, unchanged 2015-2020; next to a mud-volcano island complex, so could be mud flows or compartments.",
+   "image_year": 2020
+  },
+  "4363": {
+   "kind": "natural",
+   "lon": 49.53163,
+   "lat": 40.69942,
+   "note": "Narrow vegetated sand and mud spit with soft outline in turbid water.",
+   "image_year": 2026
+  },
+  "694": {
+   "kind": "natural",
+   "lon": 49.35183,
+   "lat": 39.40536,
+   "note": "Soft-edged mud flat on the delta coast (60 m pictures 1997, 2003), now part of the mainland; viewed in 2016.",
+   "image_year": 2016
+  },
+  "4358": {
+   "kind": "natural",
+   "lon": 50.36102,
+   "lat": 40.37537,
+   "note": "Vegetated sand and mud bar along a channel, soft elongated outline, no straight edges.",
+   "image_year": 2026
+  },
+  "3887": {
+   "kind": "natural",
+   "lon": 49.44335,
+   "lat": 39.81611,
+   "note": "Sand and shell spit fragment in a chain of parallel bars, soft outline.",
+   "image_year": 2026
+  },
+  "3979": {
+   "kind": "unclear",
+   "lon": 49.47669,
+   "lat": 39.9571,
+   "note": "Irregular crescent mud bank, but its lower part shows pale flat rectangular platforms; they start as soft round patches in 2012 and square off by 2018, same complex as 4247 and 33. Viewed in 2018.",
+   "image_year": 2018
+  },
+  "3794": {
+   "kind": "natural",
+   "lon": 49.16197,
+   "lat": 39.09842,
+   "note": "Gravel and sand tip on the edge of a mud flat, soft outline; viewed in 2016 after it joined the land.",
+   "image_year": 2016
+  },
+  "1": {
+   "kind": "natural",
+   "lon": 49.10705,
+   "lat": 38.98564,
+   "note": "Large sandy delta-front island with beach ridges and lagoons; natural.",
+   "image_year": 2026
+  },
+  "4300": {
+   "kind": "unclear",
+   "lon": 50.33919,
+   "lat": 40.43984,
+   "note": "Large island, natural land but heavily built over: a town, oil-field roads and pads, piers, and a road bridge to the mainland.",
+   "image_year": 2026
+  },
+  "6": {
+   "kind": "natural",
+   "lon": 50.58046,
+   "lat": 40.32043,
+   "note": "Large natural sand-spit island with a small village and one short pier.",
+   "image_year": 2026
+  },
+  "5": {
+   "kind": "unclear",
+   "lon": 50.33418,
+   "lat": 40.44576,
+   "note": "Same large built-over island as 4300 (town, oil-field structures, road bridge); viewed in 2016.",
+   "image_year": 2016
+  },
+  "9": {
+   "kind": "natural",
+   "lon": 49.42139,
+   "lat": 39.28739,
+   "note": "Vegetated delta land now joined to the mainland, next to a highway; viewed in 2016.",
+   "image_year": 2016
+  },
+  "33": {
+   "kind": "natural",
+   "lon": 49.46174,
+   "lat": 39.95015,
+   "note": "Spit with mud-volcano cone and mud-flow banks; a row of dark rectangular blocks hangs off its side.",
+   "image_year": 2026
+  },
+  "11": {
+   "kind": "natural",
+   "lon": 49.64138,
+   "lat": 39.99375,
+   "note": "Mud-volcano island with domes and ridged shoreline; a small harbour basin sits at one corner.",
+   "image_year": 2026
+  },
+  "21": {
+   "kind": "natural",
+   "lon": 48.94692,
+   "lat": 39.14511,
+   "note": "Reed and marsh margin on the delta front, now joined to land; viewed in 2016.",
+   "image_year": 2016
+  },
+  "10": {
+   "kind": "unclear",
+   "lon": 49.11898,
+   "lat": 38.95339,
+   "note": "Tiny shoal that went under water; nothing visible at 10 m in 2016.",
+   "image_year": 2016
+  },
+  "42": {
+   "kind": "natural",
+   "lon": 49.53163,
+   "lat": 39.83483,
+   "note": "Rounded pale sand and clay island with a thin sand tail, soft outline.",
+   "image_year": 2026
+  }
+ }
+}

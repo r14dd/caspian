@@ -1,0 +1,713 @@
+{
+ "years": [
+  1990,
+  1991,
+  1992,
+  1993,
+  1994,
+  1995,
+  1996,
+  1997,
+  1998,
+  1999,
+  2000,
+  2001,
+  2002,
+  2003,
+  2004,
+  2005,
+  2006,
+  2007,
+  2008,
+  2009,
+  2010,
+  2011,
+  2012,
+  2013,
+  2014,
+  2015,
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025,
+  2026
+ ],
+ "baseline_year": 1995,
+ "uncertainty_km2": 150,
+ "near_shore_km": 10,
+ "regions": [
+  {
+   "id": "coast",
+   "name": "Whole coast",
+   "width": 769,
+   "height": 1584,
+   "x0": 0,
+   "y0": 0,
+   "step": 4
+  },
+  {
+   "id": "absheron",
+   "name": "Absheron",
+   "width": 1425,
+   "height": 850,
+   "x0": 1220,
+   "y0": 2246,
+   "step": 1
+  },
+  {
+   "id": "kura",
+   "name": "Kura delta",
+   "width": 878,
+   "height": 940,
+   "x0": 752,
+   "y0": 4180,
+   "step": 1
+  },
+  {
+   "id": "gizil",
+   "name": "Gizil-Aghaj bay",
+   "width": 878,
+   "height": 573,
+   "x0": 308,
+   "y0": 5002,
+   "step": 1
+  }
+ ],
+ "series": [
+  {
+   "year": 1990,
+   "open_sea_km2": 47054.7,
+   "land_gained_km2": 213.7,
+   "by_region": {
+    "coast": 213.7,
+    "absheron": 21.7,
+    "kura": 88.2,
+    "gizil": 47.8
+   },
+   "level_m": null,
+   "level_change_m": null,
+   "seen_pct": 99.8
+  },
+  {
+   "year": 1991,
+   "open_sea_km2": 47278.4,
+   "land_gained_km2": 111.3,
+   "by_region": {
+    "coast": 111.3,
+    "absheron": 9.1,
+    "kura": 54.6,
+    "gizil": 23.2
+   },
+   "level_m": null,
+   "level_change_m": null,
+   "seen_pct": 100.0
+  },
+  {
+   "year": 1992,
+   "open_sea_km2": 47835.8,
+   "land_gained_km2": 64.7,
+   "by_region": {
+    "coast": 64.7,
+    "absheron": 5.9,
+    "kura": 32.5,
+    "gizil": 12.8
+   },
+   "level_m": null,
+   "level_change_m": null,
+   "seen_pct": 100.0
+  },
+  {
+   "year": 1993,
+   "open_sea_km2": 47318.5,
+   "land_gained_km2": 70.2,
+   "by_region": {
+    "coast": 70.2,
+    "absheron": 5.3,
+    "kura": 33.2,
+    "gizil": 14.4
+   },
+   "level_m": -26.22,
+   "level_change_m": -0.33,
+   "seen_pct": 100.0
+  },
+  {
+   "year": 1994,
+   "open_sea_km2": 47356.3,
+   "land_gained_km2": 33.5,
+   "by_region": {
+    "coast": 33.5,
+    "absheron": 3.3,
+    "kura": 15.6,
+    "gizil": 8.2
+   },
+   "level_m": -25.99,
+   "level_change_m": -0.1,
+   "seen_pct": 100.0
+  },
+  {
+   "year": 1995,
+   "open_sea_km2": 47371.8,
+   "land_gained_km2": 0.0,
+   "by_region": {
+    "coast": 0.0,
+    "absheron": 0.0,
+    "kura": 0.0,
+    "gizil": 0.0
+   },
+   "level_m": -25.89,
+   "level_change_m": 0.0,
+   "seen_pct": 100.0
+  },
+  {
+   "year": 1996,
+   "open_sea_km2": 47333.8,
+   "land_gained_km2": 44.5,
+   "by_region": {
+    "coast": 44.5,
+    "absheron": 4.2,
+    "kura": 26.2,
+    "gizil": 4.6
+   },
+   "level_m": -26.17,
+   "level_change_m": -0.28,
+   "seen_pct": 100.0
+  },
+  {
+   "year": 1997,
+   "open_sea_km2": 47322.0,
+   "land_gained_km2": 60.1,
+   "by_region": {
+    "coast": 60.1,
+    "absheron": 6.3,
+    "kura": 34.0,
+    "gizil": 5.2
+   },
+   "level_m": -26.23,
+   "level_change_m": -0.34,
+   "seen_pct": 100.0
+  },
+  {
+   "year": 1998,
+   "open_sea_km2": 47308.3,
+   "land_gained_km2": 73.2,
+   "by_region": {
+    "coast": 73.2,
+    "absheron": 6.7,
+    "kura": 42.5,
+    "gizil": 6.8
+   },
+   "level_m": -26.24,
+   "level_change_m": -0.35,
+   "seen_pct": 100.0
+  },
+  {
+   "year": 1999,
+   "open_sea_km2": 47285.2,
+   "land_gained_km2": 85.4,
+   "by_region": {
+    "coast": 85.4,
+    "absheron": 8.5,
+    "kura": 48.1,
+    "gizil": 8.8
+   },
+   "level_m": -26.26,
+   "level_change_m": -0.37,
+   "seen_pct": 100.0
+  },
+  {
+   "year": 2000,
+   "open_sea_km2": 47273.5,
+   "land_gained_km2": 99.8,
+   "by_region": {
+    "coast": 99.8,
+    "absheron": 8.9,
+    "kura": 55.6,
+    "gizil": 10.6
+   },
+   "level_m": -26.35,
+   "level_change_m": -0.46,
+   "seen_pct": 99.8
+  },
+  {
+   "year": 2001,
+   "open_sea_km2": 47262.8,
+   "land_gained_km2": 112.2,
+   "by_region": {
+    "coast": 112.2,
+    "absheron": 10.1,
+    "kura": 62.3,
+    "gizil": 13.8
+   },
+   "level_m": -26.4,
+   "level_change_m": -0.51,
+   "seen_pct": 100.0
+  },
+  {
+   "year": 2002,
+   "open_sea_km2": 47263.0,
+   "land_gained_km2": 112.4,
+   "by_region": {
+    "coast": 112.4,
+    "absheron": 10.0,
+    "kura": 61.8,
+    "gizil": 13.2
+   },
+   "level_m": -26.37,
+   "level_change_m": -0.48,
+   "seen_pct": 100.0
+  },
+  {
+   "year": 2003,
+   "open_sea_km2": 47251.4,
+   "land_gained_km2": 119.7,
+   "by_region": {
+    "coast": 119.7,
+    "absheron": 11.2,
+    "kura": 63.4,
+    "gizil": 15.3
+   },
+   "level_m": -26.35,
+   "level_change_m": -0.46,
+   "seen_pct": 95.6
+  },
+  {
+   "year": 2004,
+   "open_sea_km2": 47030.6,
+   "land_gained_km2": 117.2,
+   "by_region": {
+    "coast": 117.2,
+    "absheron": 9.8,
+    "kura": 64.9,
+    "gizil": 16.0
+   },
+   "level_m": -26.26,
+   "level_change_m": -0.37,
+   "seen_pct": 99.4
+  },
+  {
+   "year": 2005,
+   "open_sea_km2": 47147.9,
+   "land_gained_km2": 234.4,
+   "by_region": {
+    "coast": 234.4,
+    "absheron": 22.8,
+    "kura": 63.7,
+    "gizil": 13.9
+   },
+   "level_m": -26.17,
+   "level_change_m": -0.28,
+   "seen_pct": 100.0
+  },
+  {
+   "year": 2006,
+   "open_sea_km2": 47263.3,
+   "land_gained_km2": 129.5,
+   "by_region": {
+    "coast": 129.5,
+    "absheron": 11.4,
+    "kura": 70.3,
+    "gizil": 16.3
+   },
+   "level_m": -26.33,
+   "level_change_m": -0.44,
+   "seen_pct": 100.0
+  },
+  {
+   "year": 2007,
+   "open_sea_km2": 47281.4,
+   "land_gained_km2": 123.2,
+   "by_region": {
+    "coast": 123.2,
+    "absheron": 11.4,
+    "kura": 65.4,
+    "gizil": 15.9
+   },
+   "level_m": -26.28,
+   "level_change_m": -0.39,
+   "seen_pct": 100.0
+  },
+  {
+   "year": 2008,
+   "open_sea_km2": 47251.1,
+   "land_gained_km2": 133.0,
+   "by_region": {
+    "coast": 133.0,
+    "absheron": 12.1,
+    "kura": 72.6,
+    "gizil": 17.2
+   },
+   "level_m": -26.45,
+   "level_change_m": -0.56,
+   "seen_pct": 99.9
+  },
+  {
+   "year": 2009,
+   "open_sea_km2": 47225.1,
+   "land_gained_km2": 150.5,
+   "by_region": {
+    "coast": 150.5,
+    "absheron": 13.4,
+    "kura": 78.0,
+    "gizil": 22.7
+   },
+   "level_m": -26.49,
+   "level_change_m": -0.6,
+   "seen_pct": 99.9
+  },
+  {
+   "year": 2010,
+   "open_sea_km2": 47159.9,
+   "land_gained_km2": 151.5,
+   "by_region": {
+    "coast": 151.5,
+    "absheron": 14.4,
+    "kura": 78.0,
+    "gizil": 23.4
+   },
+   "level_m": -26.56,
+   "level_change_m": -0.67,
+   "seen_pct": 100.0
+  },
+  {
+   "year": 2011,
+   "open_sea_km2": 47114.4,
+   "land_gained_km2": 192.1,
+   "by_region": {
+    "coast": 192.1,
+    "absheron": 17.9,
+    "kura": 95.0,
+    "gizil": 34.1
+   },
+   "level_m": -26.79,
+   "level_change_m": -0.9,
+   "seen_pct": 100.0
+  },
+  {
+   "year": 2012,
+   "open_sea_km2": 47094.5,
+   "land_gained_km2": 203.4,
+   "by_region": {
+    "coast": 203.4,
+    "absheron": 19.6,
+    "kura": 100.7,
+    "gizil": 36.6
+   },
+   "level_m": -26.81,
+   "level_change_m": -0.92,
+   "seen_pct": 100.0
+  },
+  {
+   "year": 2013,
+   "open_sea_km2": 47071.0,
+   "land_gained_km2": 220.3,
+   "by_region": {
+    "coast": 220.3,
+    "absheron": 22.4,
+    "kura": 108.5,
+    "gizil": 39.8
+   },
+   "level_m": -26.84,
+   "level_change_m": -0.95,
+   "seen_pct": 99.5
+  },
+  {
+   "year": 2014,
+   "open_sea_km2": 46866.5,
+   "land_gained_km2": 260.0,
+   "by_region": {
+    "coast": 260.0,
+    "absheron": 26.9,
+    "kura": 120.8,
+    "gizil": 54.0
+   },
+   "level_m": -27.03,
+   "level_change_m": -1.14,
+   "seen_pct": 100.0
+  },
+  {
+   "year": 2015,
+   "open_sea_km2": 46996.9,
+   "land_gained_km2": 306.1,
+   "by_region": {
+    "coast": 306.1,
+    "absheron": 31.3,
+    "kura": 141.9,
+    "gizil": 70.9
+   },
+   "level_m": -27.22,
+   "level_change_m": -1.33,
+   "seen_pct": 100.0
+  },
+  {
+   "year": 2016,
+   "open_sea_km2": 46989.5,
+   "land_gained_km2": 311.5,
+   "by_region": {
+    "coast": 311.5,
+    "absheron": 30.0,
+    "kura": 146.9,
+    "gizil": 72.3
+   },
+   "level_m": -27.17,
+   "level_change_m": -1.28,
+   "seen_pct": 99.7
+  },
+  {
+   "year": 2017,
+   "open_sea_km2": 46981.1,
+   "land_gained_km2": 325.7,
+   "by_region": {
+    "coast": 325.7,
+    "absheron": 32.1,
+    "kura": 151.9,
+    "gizil": 78.2
+   },
+   "level_m": -27.19,
+   "level_change_m": -1.3,
+   "seen_pct": 100.0
+  },
+  {
+   "year": 2018,
+   "open_sea_km2": 46969.5,
+   "land_gained_km2": 335.1,
+   "by_region": {
+    "coast": 335.1,
+    "absheron": 32.8,
+    "kura": 156.4,
+    "gizil": 81.2
+   },
+   "level_m": -27.28,
+   "level_change_m": -1.39,
+   "seen_pct": 100.0
+  },
+  {
+   "year": 2019,
+   "open_sea_km2": 46907.2,
+   "land_gained_km2": 396.4,
+   "by_region": {
+    "coast": 396.4,
+    "absheron": 37.6,
+    "kura": 183.7,
+    "gizil": 113.4
+   },
+   "level_m": -27.46,
+   "level_change_m": -1.57,
+   "seen_pct": 99.9
+  },
+  {
+   "year": 2020,
+   "open_sea_km2": 46914.3,
+   "land_gained_km2": 391.1,
+   "by_region": {
+    "coast": 391.1,
+    "absheron": 37.6,
+    "kura": 184.6,
+    "gizil": 109.2
+   },
+   "level_m": -27.41,
+   "level_change_m": -1.52,
+   "seen_pct": 100.0
+  },
+  {
+   "year": 2021,
+   "open_sea_km2": 46860.4,
+   "land_gained_km2": 444.6,
+   "by_region": {
+    "coast": 444.6,
+    "absheron": 46.1,
+    "kura": 193.4,
+    "gizil": 127.1
+   },
+   "level_m": -27.68,
+   "level_change_m": -1.79,
+   "seen_pct": 100.0
+  },
+  {
+   "year": 2022,
+   "open_sea_km2": 46783.1,
+   "land_gained_km2": 520.2,
+   "by_region": {
+    "coast": 520.2,
+    "absheron": 55.7,
+    "kura": 208.2,
+    "gizil": 161.7
+   },
+   "level_m": -27.95,
+   "level_change_m": -2.06,
+   "seen_pct": 100.0
+  },
+  {
+   "year": 2023,
+   "open_sea_km2": 46737.6,
+   "land_gained_km2": 567.0,
+   "by_region": {
+    "coast": 567.0,
+    "absheron": 63.5,
+    "kura": 212.9,
+    "gizil": 181.8
+   },
+   "level_m": -28.19,
+   "level_change_m": -2.3,
+   "seen_pct": 100.0
+  },
+  {
+   "year": 2024,
+   "open_sea_km2": 46684.8,
+   "land_gained_km2": 620.3,
+   "by_region": {
+    "coast": 620.3,
+    "absheron": 70.1,
+    "kura": 217.5,
+    "gizil": 205.6
+   },
+   "level_m": -28.34,
+   "level_change_m": -2.45,
+   "seen_pct": 100.0
+  },
+  {
+   "year": 2025,
+   "open_sea_km2": 46646.7,
+   "land_gained_km2": 658.4,
+   "by_region": {
+    "coast": 658.4,
+    "absheron": 77.1,
+    "kura": 221.5,
+    "gizil": 221.7
+   },
+   "level_m": -28.48,
+   "level_change_m": -2.59,
+   "seen_pct": 100.0
+  },
+  {
+   "year": 2026,
+   "open_sea_km2": 46660.8,
+   "land_gained_km2": 644.0,
+   "by_region": {
+    "coast": 644.0,
+    "absheron": 77.1,
+    "kura": 221.4,
+    "gizil": 209.2
+   },
+   "level_m": -28.48,
+   "level_change_m": -2.59,
+   "seen_pct": 100.0
+  }
+ ],
+ "photos": true,
+ "rings": {
+  "photo_year": 2026,
+  "years": [
+   1995,
+   1996,
+   1997,
+   1998,
+   1999,
+   2000,
+   2001,
+   2002,
+   2003,
+   2004,
+   2005,
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "colors": {
+   "1995": "#fde0dd",
+   "1996": "#fdd8d9",
+   "1997": "#fcd1d5",
+   "1998": "#fcc9d1",
+   "1999": "#fbc1ce",
+   "2000": "#fbb9ca",
+   "2001": "#fbb2c6",
+   "2002": "#faaac2",
+   "2003": "#faa2be",
+   "2004": "#fa9aba",
+   "2005": "#f993b6",
+   "2006": "#f98bb2",
+   "2007": "#f883af",
+   "2008": "#f87bab",
+   "2009": "#f874a7",
+   "2010": "#f76ca3",
+   "2011": "#f365a0",
+   "2012": "#eb5e9d",
+   "2013": "#e3579a",
+   "2014": "#db5198",
+   "2015": "#d34a95",
+   "2016": "#cb4392",
+   "2017": "#c33d8f",
+   "2018": "#bb368d",
+   "2019": "#b2308a",
+   "2020": "#aa2987",
+   "2021": "#a22285",
+   "2022": "#9a1c82",
+   "2023": "#92157f",
+   "2024": "#8a0e7c",
+   "2025": "#82087a",
+   "2026": "#7a0177"
+  }
+ },
+ "photo_years": [
+  1990,
+  1991,
+  1992,
+  1993,
+  1994,
+  1995,
+  1996,
+  1997,
+  1998,
+  1999,
+  2000,
+  2001,
+  2002,
+  2003,
+  2004,
+  2005,
+  2006,
+  2007,
+  2008,
+  2009,
+  2010,
+  2011,
+  2012,
+  2013,
+  2014,
+  2015,
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025,
+  2026
+ ]
+}

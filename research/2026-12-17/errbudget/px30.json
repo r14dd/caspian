@@ -1,0 +1,38 @@
+{
+ "kura_30m_ties_water_False": 231.1,
+ "kura_30m_sub60_ties_water_False": 223.0,
+ "kura_30m_ties_water_True": 232.6,
+ "kura_30m_sub60_ties_water_True": 224.8,
+ "kura_60m_stored": 221.4,
+ "abs_tie_km2": 61.9,
+ "abs_tie_votes_hist": {
+  "2": 16992,
+  "4": 97,
+  "6": 116
+ },
+ "abs_tie_in_land_dist_m_pct": [
+  134,
+  1578,
+  3376
+ ],
+ "abs_tie_inside_near_domain_km2": 61.9,
+ "abs_tie_land2026_km2": 59.2,
+ "abs_tie_scene_water_share": {
+  "1995-08-28_166032": 0.3,
+  "1995-09-13_166032": 0.95,
+  "1995-08-12_166032": 0.05,
+  "1995-08-03_167032": 0.71,
+  "1995-09-04_167032": 0.26,
+  "1995-08-19_167032": 0.7
+ },
+ "abs_tie_bbox_px": [
+  4,
+  839,
+  46,
+  1365
+ ],
+ "abs_tie_median_rc": [
+  548,
+  702
+ ]
+}

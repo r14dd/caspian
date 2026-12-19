@@ -1,0 +1,572 @@
+{
+ "folds": [
+  [
+   1996,
+   1997,
+   1998
+  ],
+  [
+   1999,
+   2000,
+   2001
+  ],
+  [
+   2006,
+   2007,
+   2008
+  ],
+  [
+   2008,
+   2009,
+   2010
+  ],
+  [
+   2009,
+   2010,
+   2011
+  ]
+ ],
+ "depth_split": [
+  20.7156,
+  18.7944,
+  17.4804,
+  18.6804,
+  28.752
+ ],
+ "tries": [
+  {
+   "label": "start",
+   "params": {
+    "skip_years": false,
+    "snow": false,
+    "months": null,
+    "cloud": 80,
+    "smooth": 3,
+    "a_wet": 1.0,
+    "tol": 2.0,
+    "sigma": 0,
+    "wmin": 0.2
+   },
+   "folds": [
+    28.491600000000002,
+    15.5172,
+    22.575599999999998,
+    24.7248,
+    27.282
+   ],
+   "mean": 23.71824
+  },
+  {
+   "label": "snow=True",
+   "params": {
+    "skip_years": false,
+    "snow": true,
+    "months": null,
+    "cloud": 80,
+    "smooth": 3,
+    "a_wet": 1.0,
+    "tol": 2.0,
+    "sigma": 0,
+    "wmin": 0.2
+   },
+   "folds": [
+    28.405199999999997,
+    15.422400000000001,
+    23.347199999999997,
+    25.654799999999998,
+    28.270799999999998
+   ],
+   "mean": 24.220079999999996
+  },
+  {
+   "label": "skip_years=True",
+   "params": {
+    "skip_years": true,
+    "snow": false,
+    "months": null,
+    "cloud": 80,
+    "smooth": 3,
+    "a_wet": 1.0,
+    "tol": 2.0,
+    "sigma": 0,
+    "wmin": 0.2
+   },
+   "folds": [
+    22.8252,
+    16.576800000000002,
+    22.7988,
+    26.1396,
+    28.418400000000002
+   ],
+   "mean": 23.351760000000002
+  },
+  {
+   "label": "cloud=40",
+   "params": {
+    "skip_years": true,
+    "snow": false,
+    "months": null,
+    "cloud": 40,
+    "smooth": 3,
+    "a_wet": 1.0,
+    "tol": 2.0,
+    "sigma": 0,
+    "wmin": 0.2
+   },
+   "folds": [
+    22.962,
+    16.5804,
+    22.164,
+    25.7808,
+    28.2432
+   ],
+   "mean": 23.14608
+  },
+  {
+   "label": "cloud=60",
+   "params": {
+    "skip_years": true,
+    "snow": false,
+    "months": null,
+    "cloud": 60,
+    "smooth": 3,
+    "a_wet": 1.0,
+    "tol": 2.0,
+    "sigma": 0,
+    "wmin": 0.2
+   },
+   "folds": [
+    22.8252,
+    16.6056,
+    22.6524,
+    26.0976,
+    28.506
+   ],
+   "mean": 23.33736
+  },
+  {
+   "label": "months=(6, 7, 8, 9)",
+   "params": {
+    "skip_years": true,
+    "snow": false,
+    "months": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "cloud": 40,
+    "smooth": 3,
+    "a_wet": 1.0,
+    "tol": 2.0,
+    "sigma": 0,
+    "wmin": 0.2
+   },
+   "folds": [
+    22.885199999999998,
+    17.712,
+    19.214399999999998,
+    20.191200000000002,
+    22.9896
+   ],
+   "mean": 20.598480000000002
+  },
+  {
+   "label": "months=(5, 6, 7, 8, 9, 10)",
+   "params": {
+    "skip_years": true,
+    "snow": false,
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "cloud": 40,
+    "smooth": 3,
+    "a_wet": 1.0,
+    "tol": 2.0,
+    "sigma": 0,
+    "wmin": 0.2
+   },
+   "folds": [
+    22.746,
+    17.201999999999998,
+    21.025199999999998,
+    22.996799999999997,
+    26.204399999999996
+   ],
+   "mean": 22.034879999999994
+  },
+  {
+   "label": "smooth=0",
+   "params": {
+    "skip_years": true,
+    "snow": false,
+    "months": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "cloud": 40,
+    "smooth": 0,
+    "a_wet": 1.0,
+    "tol": 2.0,
+    "sigma": 0,
+    "wmin": 0.2
+   },
+   "folds": [
+    22.9524,
+    18.3,
+    19.02,
+    19.95,
+    22.960799999999995
+   ],
+   "mean": 20.63664
+  },
+  {
+   "label": "smooth=1",
+   "params": {
+    "skip_years": true,
+    "snow": false,
+    "months": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "cloud": 40,
+    "smooth": 1,
+    "a_wet": 1.0,
+    "tol": 2.0,
+    "sigma": 0,
+    "wmin": 0.2
+   },
+   "folds": [
+    22.9128,
+    17.9448,
+    19.0776,
+    20.0412,
+    22.986
+   ],
+   "mean": 20.592480000000002
+  },
+  {
+   "label": "smooth=6",
+   "params": {
+    "skip_years": true,
+    "snow": false,
+    "months": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "cloud": 40,
+    "smooth": 6,
+    "a_wet": 1.0,
+    "tol": 2.0,
+    "sigma": 0,
+    "wmin": 0.2
+   },
+   "folds": [
+    29.119199999999996,
+    17.9604,
+    19.4556,
+    21.0288,
+    23.618399999999998
+   ],
+   "mean": 22.23648
+  },
+  {
+   "label": "smooth=12",
+   "params": {
+    "skip_years": true,
+    "snow": false,
+    "months": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "cloud": 40,
+    "smooth": 12,
+    "a_wet": 1.0,
+    "tol": 2.0,
+    "sigma": 0,
+    "wmin": 0.2
+   },
+   "folds": [
+    30.4452,
+    17.9328,
+    20.7744,
+    22.2432,
+    25.3416
+   ],
+   "mean": 23.34744
+  },
+  {
+   "label": "a_wet=0.8",
+   "params": {
+    "skip_years": true,
+    "snow": false,
+    "months": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "cloud": 40,
+    "smooth": 3,
+    "a_wet": 0.8,
+    "tol": 2.0,
+    "sigma": 0,
+    "wmin": 0.2
+   },
+   "folds": [
+    24.498,
+    18.0684,
+    17.8284,
+    19.3008,
+    21.7452
+   ],
+   "mean": 20.288159999999998
+  },
+  {
+   "label": "a_wet=1.25",
+   "params": {
+    "skip_years": true,
+    "snow": false,
+    "months": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "cloud": 40,
+    "smooth": 3,
+    "a_wet": 1.25,
+    "tol": 2.0,
+    "sigma": 0,
+    "wmin": 0.2
+   },
+   "folds": [
+    22.290000000000003,
+    17.862,
+    20.4924,
+    20.9412,
+    23.544
+   ],
+   "mean": 21.02592
+  },
+  {
+   "label": "sigma=2",
+   "params": {
+    "skip_years": true,
+    "snow": false,
+    "months": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "cloud": 40,
+    "smooth": 3,
+    "a_wet": 0.8,
+    "tol": 2.0,
+    "sigma": 2,
+    "wmin": 0.2
+   },
+   "folds": [
+    24.0192,
+    17.847599999999996,
+    17.6208,
+    22.996799999999997,
+    29.5776
+   ],
+   "mean": 22.412399999999998
+  },
+  {
+   "label": "sigma=4",
+   "params": {
+    "skip_years": true,
+    "snow": false,
+    "months": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "cloud": 40,
+    "smooth": 3,
+    "a_wet": 0.8,
+    "tol": 2.0,
+    "sigma": 4,
+    "wmin": 0.2
+   },
+   "folds": [
+    24.1344,
+    17.851200000000002,
+    17.7792,
+    25.188,
+    36.0348
+   ],
+   "mean": 24.197520000000004
+  },
+  {
+   "label": "sigma=8",
+   "params": {
+    "skip_years": true,
+    "snow": false,
+    "months": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "cloud": 40,
+    "smooth": 3,
+    "a_wet": 0.8,
+    "tol": 2.0,
+    "sigma": 8,
+    "wmin": 0.2
+   },
+   "folds": [
+    24.384,
+    17.881199999999996,
+    17.9208,
+    25.872,
+    44.106
+   ],
+   "mean": 26.032799999999998
+  },
+  {
+   "label": "wmin=0.1",
+   "params": {
+    "skip_years": true,
+    "snow": false,
+    "months": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "cloud": 40,
+    "smooth": 3,
+    "a_wet": 0.8,
+    "tol": 2.0,
+    "sigma": 0,
+    "wmin": 0.1
+   },
+   "folds": [
+    24.498,
+    18.0684,
+    17.8284,
+    19.3008,
+    21.7452
+   ],
+   "mean": 20.288159999999998
+  },
+  {
+   "label": "wmin=0.4",
+   "params": {
+    "skip_years": true,
+    "snow": false,
+    "months": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "cloud": 40,
+    "smooth": 3,
+    "a_wet": 0.8,
+    "tol": 2.0,
+    "sigma": 0,
+    "wmin": 0.4
+   },
+   "folds": [
+    24.498,
+    18.0684,
+    17.8284,
+    19.3008,
+    21.7452
+   ],
+   "mean": 20.288159999999998
+  },
+  {
+   "label": "tol=1.0",
+   "params": {
+    "skip_years": true,
+    "snow": false,
+    "months": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "cloud": 40,
+    "smooth": 3,
+    "a_wet": 0.8,
+    "tol": 1.0,
+    "sigma": 0,
+    "wmin": 0.2
+   },
+   "folds": [
+    24.498,
+    18.0684,
+    17.8284,
+    19.3008,
+    21.7452
+   ],
+   "mean": 20.288159999999998
+  },
+  {
+   "label": "tol=4.0",
+   "params": {
+    "skip_years": true,
+    "snow": false,
+    "months": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "cloud": 40,
+    "smooth": 3,
+    "a_wet": 0.8,
+    "tol": 4.0,
+    "sigma": 0,
+    "wmin": 0.2
+   },
+   "folds": [
+    24.498,
+    18.0684,
+    17.8284,
+    19.3008,
+    21.7452
+   ],
+   "mean": 20.288159999999998
+  }
+ ],
+ "chosen": {
+  "skip_years": true,
+  "snow": false,
+  "months": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "cloud": 40,
+  "smooth": 3,
+  "a_wet": 0.8,
+  "tol": 2.0,
+  "sigma": 0,
+  "wmin": 0.2
+ },
+ "cv_mean": 20.288159999999998
+}

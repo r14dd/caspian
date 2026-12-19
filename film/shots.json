@@ -1,0 +1,25 @@
+{
+ "fps": 30, "size": [1920, 1080], "xfade_s": 1.0,
+ "note": "Each segment file lasts its slot plus a 1.0 s tail (held last frame) that the assembly cross-dissolves into the next segment. start_s is film time. Cue times are film time in seconds.",
+ "segments": [
+  {"id": "s1_flight95", "file": "out/film/v2/seg/s1_flight95.mp4", "start_s": 0.0,   "slot_s": 17.5, "file_s": 18.5, "owner": "coast",
+   "beats": "0 to 3 fade up from black on Gizil-Aghaj 1995 and hold; 3 to 17 one eased flight north to Absheron; hold to the end"},
+  {"id": "s2_method",   "file": "out/film/v2/seg/s2_method.mp4",   "start_s": 17.5,  "slot_s": 23.0, "file_s": 24.0, "owner": "method",
+   "beats": "17.5 to 24 push in on the Kura shoreline until pixels show; 24 to 27.5 one pixel ringed; 27.5 to 30 its values and the formula fade in; 30 to 32 score sweep; 32 to 36 three scenes stack and vote, one tick each at 34.8, 35.15, 35.5; 36 to 40.5 flood fill from the open sea"},
+  {"id": "s3_network",  "file": "out/film/v2/seg/s3_network.mp4",  "start_s": 40.5,  "slot_s": 13.5, "file_s": 14.5, "owner": "method",
+   "beats": "40.5 to 47.5 the network map draws over the held-out south; 47.5 the mono stats line fades in; hold"},
+  {"id": "s4_hero",     "file": "out/film/hero.mp4",               "start_s": 54.0,  "slot_s": 17.5, "file_s": 18.5, "owner": "done",
+   "beats": "the approved Gizil-Aghaj 1995 to 2026 shot, unchanged"},
+  {"id": "s5_neriman",  "file": "out/film/v2/seg/s5_neriman.mp4",  "start_s": 71.5,  "slot_s": 6.5,  "file_s": 7.5,  "owner": "coast",
+   "beats": "71.5 to 78 slow push on Nərimanabad; the 1.4 km bar draws 73.5 to 75; label fades in"},
+  {"id": "s6_flight26", "file": "out/film/v2/seg/s6_flight26.mp4", "start_s": 78.0,  "slot_s": 18.0, "file_s": 19.0, "owner": "coast",
+   "beats": "78 to 78.5 hold on Gizil-Aghaj 2026; 78.5 to 92.5 the same flight path and easing as s1, with the 1995 line and the fill; 640 km2 fades in at 87.5 and holds to the end"},
+  {"id": "s7_whole",    "file": "out/film/v2/seg/s7_whole.mp4",    "start_s": 96.0,  "slot_s": 21.0, "file_s": 22.0, "owner": "whole",
+   "beats": "96 to 117 one slow eased pull back over the whole Caspian; outline and fill fade in by 100; 22,600 km2 fades in at 110 and holds"},
+  {"id": "s8_close",    "file": "out/film/v2/seg/s8_close.mp4",    "start_s": 117.0, "slot_s": 6.0,  "file_s": 6.0,  "owner": "assembly",
+   "beats": "the approved closing card frame_c.png, fade to black over the last 1.5 s"}
+ ],
+ "voice_cues_s": {"1": 3.3, "2": 9.2, "3": 17.8, "4": 24.4, "5": 27.6, "6": 32.0, "7": 36.2, "8": 41.0, "9": 48.0, "10": 72.0, "11": 85.0, "12": 96.6, "13": 107.5},
+ "sfx_cues_s": {"tick": [34.8, 35.15, 35.5], "swell_short": [36.2], "swell": [78.5, 96.0], "year_ticks_in_hero": "one soft tick at each year change of s4, times from film/look/hero.py timeline plus 54.0", "sea": "whole film, low", "wind": "whole film, lower", "silence": "music dips to about -40 LUFS from 78.5 to 85.0"},
+ "total_s": 123.0
+}

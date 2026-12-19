@@ -1,0 +1,87 @@
+{
+ "year": 2021,
+ "root": "out/whole",
+ "pass_mark_offset_m": 60,
+ "sea_1995_in_box_root": "out/whole",
+ "sea_1995_in_box_km2": 0.0,
+ "coast_check": {
+  "our_only_km2": 13.2,
+  "their_only_km2": 44.2,
+  "net_km2": -31.0,
+  "iou": 0.9916,
+  "edge_km": 1029.2,
+  "band_valid_frac": 1.0,
+  "offset_m": -30.1,
+  "our_only_by_class_km2": {
+   "Tree cover": 0.0,
+   "Grassland": 0.1,
+   "Cropland": 0.0,
+   "Built-up": 0.4,
+   "Bare / sparse vegetation": 1.0,
+   "Herbaceous wetland": 11.7
+  },
+  "flag": false
+ },
+ "basins": {
+  "north": {
+   "our_only_km2": 580.7,
+   "their_only_km2": 994.1,
+   "net_km2": -413.4,
+   "iou": 0.9074,
+   "edge_km": 9730.3,
+   "band_valid_frac": 1.0,
+   "offset_m": -42.5,
+   "our_only_by_class_km2": {
+    "Tree cover": 0.2,
+    "Shrubland": 1.0,
+    "Grassland": 20.9,
+    "Cropland": 0.0,
+    "Built-up": 0.1,
+    "Bare / sparse vegetation": 395.4,
+    "Herbaceous wetland": 163.1
+   }
+  },
+  "middle": {
+   "our_only_km2": 75.3,
+   "their_only_km2": 85.2,
+   "net_km2": -9.9,
+   "iou": 0.9849,
+   "edge_km": 2026.6,
+   "band_valid_frac": 1.0,
+   "offset_m": -4.9,
+   "our_only_by_class_km2": {
+    "Tree cover": 0.0,
+    "Shrubland": 0.0,
+    "Grassland": 0.2,
+    "Cropland": 0.3,
+    "Built-up": 0.4,
+    "Bare / sparse vegetation": 48.1,
+    "Herbaceous wetland": 26.3
+   }
+  },
+  "south": {
+   "our_only_km2": 104.5,
+   "their_only_km2": 112.4,
+   "net_km2": -7.9,
+   "iou": 0.9844,
+   "edge_km": 2534.3,
+   "band_valid_frac": 1.0,
+   "offset_m": -3.1,
+   "our_only_by_class_km2": {
+    "Tree cover": 0.1,
+    "Shrubland": 0.1,
+    "Grassland": 1.2,
+    "Cropland": 0.3,
+    "Built-up": 0.2,
+    "Bare / sparse vegetation": 74.0,
+    "Herbaceous wetland": 28.6
+   }
+  }
+ },
+ "pass": {
+  "north": true,
+  "middle": true,
+  "south": true
+ },
+ "all_pass": true
+}

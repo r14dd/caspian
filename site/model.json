@@ -1,0 +1,21 @@
+{
+ "years": [
+  1990,
+  2026
+ ],
+ "train_tiles": 3330,
+ "test_tiles": 1480,
+ "tile_px": 128,
+ "parameters": 118913,
+ "baseline": {
+  "water_iou": 0.8189,
+  "accuracy": 0.869,
+  "near_shore_accuracy": 0.6513
+ },
+ "network": {
+  "water_iou": 0.8081,
+  "accuracy": 0.8517,
+  "near_shore_accuracy": 0.6537
+ },
+ "test_area": "south of the Kura delta, never seen in training"
+}

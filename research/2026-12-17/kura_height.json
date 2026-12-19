@@ -1,0 +1,113 @@
+{
+ "verdict": "FAIL",
+ "held_out_mean_km2": 36.6,
+ "pass_mark": 29.0,
+ "depth_py_mean_km2": 42.1,
+ "today": 42.1,
+ "best": 15.9,
+ "variants": {
+  "chosen": {
+   "held_out_mean_km2": 36.6,
+   "rows": [
+    {
+     "year": 2017,
+     "level": -27.19,
+     "wrong_km2": 42.0,
+     "depth_py_km2": 47.2,
+     "wrong_in_range_km2": 38.1,
+     "range_km2": 93.8
+    },
+    {
+     "year": 2018,
+     "level": -27.28,
+     "wrong_km2": 44.5,
+     "depth_py_km2": 49.1,
+     "wrong_in_range_km2": 41.1,
+     "range_km2": 93.8
+    },
+    {
+     "year": 2019,
+     "level": -27.46,
+     "wrong_km2": 23.4,
+     "depth_py_km2": 30.1,
+     "wrong_in_range_km2": 19.3,
+     "range_km2": 93.8
+    }
+   ],
+   "params": {
+    "skip_years": true,
+    "snow": false,
+    "months": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "cloud": 40,
+    "smooth": 3,
+    "a_wet": 0.8,
+    "tol": 2.0,
+    "sigma": 0,
+    "wmin": 0.2
+   },
+   "images_used": 682,
+   "pixels_never_wet_km2": 0.0,
+   "pixels_always_wet_km2": 0.0,
+   "pixels_unseen": 0,
+   "median_range_m": 0.29
+  },
+  "every_image": {
+   "held_out_mean_km2": 31.7,
+   "rows": [
+    {
+     "year": 2017,
+     "level": -27.19,
+     "wrong_km2": 29.3,
+     "depth_py_km2": 47.2,
+     "wrong_in_range_km2": 12.6,
+     "range_km2": 23.9
+    },
+    {
+     "year": 2018,
+     "level": -27.28,
+     "wrong_km2": 24.0,
+     "depth_py_km2": 49.1,
+     "wrong_in_range_km2": 13.8,
+     "range_km2": 44.0
+    },
+    {
+     "year": 2019,
+     "level": -27.46,
+     "wrong_km2": 41.8,
+     "depth_py_km2": 30.1,
+     "wrong_in_range_km2": 37.4,
+     "range_km2": 67.7
+    }
+   ],
+   "params": {
+    "skip_years": false,
+    "snow": false,
+    "months": null,
+    "cloud": 81,
+    "smooth": 3,
+    "a_wet": 0.8,
+    "tol": 2.0,
+    "sigma": 0,
+    "wmin": 0.2
+   },
+   "images_used": 2510,
+   "pixels_never_wet_km2": 0.1,
+   "pixels_always_wet_km2": 904.9,
+   "pixels_unseen": 0,
+   "median_range_m": 0.09
+  }
+ },
+ "images_listed": 3420,
+ "images_in_table": 3390,
+ "failed_images": 1,
+ "level_series": "Global Water Monitor 10-day altimeter, lake000270.10d, linear in time",
+ "near_px": 316414,
+ "near_km2": 1139.1,
+ "commit": "23329dfdb805fcc56edaaccb8029aef223a78ab9",
+ "date": "2026-12-18"
+}

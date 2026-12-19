@@ -1,0 +1,24 @@
+{
+ "1995": {
+  "scenes": 31,
+  "old_rule_pixels_differing_from_stored": 0,
+  "pixels_changed_by_fix": 1596
+ },
+ "2026": {
+  "scenes": 33,
+  "old_rule_pixels_differing_from_stored": 0,
+  "pixels_changed_by_fix": 266
+ },
+ "published_km2": {
+  "coast": 644.0,
+  "absheron": 77.1,
+  "kura": 221.4,
+  "gizil": 209.2
+ },
+ "with_fix_km2": {
+  "coast": 644.0,
+  "absheron": 77.2,
+  "kura": 221.4,
+  "gizil": 209.2
+ }
+}

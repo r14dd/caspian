@@ -1,0 +1,6 @@
+out/
+ml/.venv/
+qa/node_modules/
+qa/shots/
+__pycache__/
+.DS_Store

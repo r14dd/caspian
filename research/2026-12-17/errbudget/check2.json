@@ -1,0 +1,35 @@
+{
+ "2025-2026": [
+  43.1,
+  18.2
+ ],
+ "2016-2017": [
+  17.7,
+  34.9
+ ],
+ "2019-2020": [
+  33.2,
+  23.8
+ ],
+ "reverse_land95_water26_band": 142.0,
+ "tie_land2026_km2": 59.2,
+ "allscenes_votes_water": 1.7,
+ "allscenes_tie": 0.8,
+ "allscenes_land": 56.7,
+ "allscenes_nvotes_median": 4,
+ "water_in_1994": 1.6,
+ "sea_in_1994": 0.5,
+ "water_in_1996": 1.1,
+ "sea_in_1996": 0.3,
+ "ndwi1995_median_on_ties": -0.152,
+ "ndwi1995_share_gt0_on_ties": 0.01,
+ "nir1995_median_ties_vs_sea_vs_land": [
+  0.127,
+  0.024,
+  0.276
+ ],
+ "tie_median_lonlat": [
+  49.893,
+  40.36
+ ]
+}
