@@ -2,6 +2,8 @@
 
 **How far the Caspian Sea has pulled back from Azerbaijan's coast since 1995, measured from free Landsat images.**
 
+The page: [riad.cc/caspian](https://riad.cc/caspian/).
+
 <p align="center">
   <img src="film/preview.gif" width="720" alt="Gizil-Aghaj bay from 1995 to 2026: the water's edge runs back from the yellow 1995 shoreline and the uncovered seabed fills in behind it">
 </p>

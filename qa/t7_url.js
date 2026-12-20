@@ -22,11 +22,11 @@ const L = require('./lib'); const { check, sleep, D } = L;
     const page = await ctx.newPage(); await page.goto(L.URL); await sleep(1000);
     await page.click('.tab[data-id="kura"]'); await page.click('[data-view=photo]'); await page.uncheck('#shore'); await page.uncheck('#newisl');
     await page.evaluate(() => { const s = document.getElementById('slider'); s.value = 13; s.dispatchEvent(new Event('input', { bubbles: true })); });
-    const a = await state(page); await page.reload(); await sleep(1500); const c = await state(page);
+    await sleep(1500); const a = await state(page); await page.reload(); await sleep(1500); const c = await state(page);
     check('roundtrip past state (region,year,photo,shore=0,islands=0) via reload', JSON.stringify({ ...a, status: 0, photoHidden: 0 }) === JSON.stringify({ ...c, status: 0, photoHidden: 0 }), JSON.stringify([a, c]));
     await page.click('[data-mode=future]'); await sleep(300);
     await page.evaluate(() => { const s = document.getElementById('slider'); s.value = 6; s.dispatchEvent(new Event('input', { bubbles: true })); });
-    const a2 = await state(page); await page.reload(); await sleep(1500); const c2 = await state(page);
+    await sleep(1500); const a2 = await state(page); await page.reload(); await sleep(1500); const c2 = await state(page);
     check('roundtrip future state via reload', JSON.stringify({ ...a2, status: 0, photoHidden: 0 }) === JSON.stringify({ ...c2, status: 0, photoHidden: 0 }), JSON.stringify([a2, c2]));
     // back button / history
     await page.close();
